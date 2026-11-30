@@ -8,8 +8,8 @@ norme: ["cpc:429", "disp-att-cpc:150", "cc:1282", "cc:1224", "cc:1284", "cc:1194
 prassi: ["inps:circolare:2023:70"]
 numeri: []
 stato: "verificata"
-verificato_il: "2026-10-02"
-corpus_al: "2026-10-02T20:04Z"
+verificato_il: "2026-11-30"
+corpus_al: "2026-11-30T11:56Z"
 impronte: {"cpc:429": "43f4bd327711", "disp-att-cpc:150": "030a6c750466", "cc:1282": "18376e4bfc03", "cc:1224": "08cd13f13e89", "cc:1284": "11c91639ff41", "cc:1194": "2a3639fc7604", "cc:2948": "bc6f9787a72a", "cc:2120": "36ad7357bea7", "cpc:442": "de83a99a6dbd", "dpr-639-1970:47": "4a3a716141e7", "l-297-1982:2": "4c4a91fd059b", "ccii:153": "90c0b784cdad", "ccii:154": "271fb28d13ed", "cc:2749": "9a5bbf4d7c0c", "dlgs-231-2002:5": "0479ca78746e"}
 ---
 # Rivalutazione e interessi sui crediti di lavoro — mappa

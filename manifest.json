@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generato_il": "2026-11-30T11:56Z",
+ "generato_il": "2026-11-30T12:01Z",
  "formato_indice": 2,
  "repo": "piazzaed/apollo-corpus",
  "fonti": {
@@ -3404,16 +3404,16 @@
  "lavoro": {
   "file": {
    "ccnl/accordi.json": {
-    "sha256": "d618738c320c328a7020fcda5c1103a23f391e4d5fd3aec59ad613b3da5de184",
-    "byte": 1611173
+    "sha256": "3f7abdb0f3c7a08cc19a29a65aa9a30d50669e473349e25adb01cf3df2ad2862",
+    "byte": 1612995
    },
    "ccnl/indice.json": {
-    "sha256": "89843be9b43a97a11e7e788d6110a1c3ccc34dcbd56ab52aab2ea85aca75b54c",
-    "byte": 519101
+    "sha256": "feb543e967111dca5158404fa177a712f2bf2c98441b9fe8cdedebf699641331",
+    "byte": 519421
    },
    "ccnl/novita.json": {
-    "sha256": "815971fcc85a78733d1991a6406e753d85b42b534f21497f7489abaf5f273675",
-    "byte": 19462
+    "sha256": "39b279bf0d89a6c6ecb5a99549de7fdcb6ccf6336f0c3eb7bdeddd16b6043b07",
+    "byte": 20414
    },
    "dati/dati-lavoro.json": {
     "sha256": "45dff932a5e5ac109e5f59da1fccc886f39ae5ddce1d5c3403491494f11cb739",
@@ -3444,7 +3444,7 @@
     "byte": 11689
    },
    "memento/collaborazioni-coordinate.md": {
-    "sha256": "047eee46d6752f94c029953d7d6a32c0a8fcba38ede13c94d7515ea7dc5ef02d",
+    "sha256": "1ca47ec42e6cf9e132906b8e397455762e85ab09ff649d83303f9d4a2be473c3",
     "byte": 10126
    },
    "memento/conciliazione-arbitrato.md": {
@@ -3468,7 +3468,7 @@
     "byte": 12125
    },
    "memento/crediti-lavoro-accessori.md": {
-    "sha256": "be60e9029e4f55bb9e2d74983a9fa85c38dde73f1c972fd4961ed816090778b8",
+    "sha256": "0323b6b22f6a942f3ea44e4a0d28e7d087cf62a6401f677803b93b13c04b9ed5",
     "byte": 7769
    },
    "memento/danno-differenziale.md": {
@@ -3484,7 +3484,7 @@
     "byte": 9972
    },
    "memento/dimissioni.md": {
-    "sha256": "0824fa2796b143768b151283cf30d52aa7c03381f18b0a379d7e65f4f727a6e2",
+    "sha256": "bff9a8cfc83809988e09198205325351c35bbc2055dbbd9f7e741d6db156769d",
     "byte": 16291
    },
    "memento/dirigenti.md": {
@@ -3512,8 +3512,8 @@
     "byte": 8428
    },
    "memento/fondo-garanzia-inps.md": {
-    "sha256": "e19cf3835f524a11c52608ab85dbb6a704ea5092d4d19a0bcb03d8b7cdd77435",
-    "byte": 13728
+    "sha256": "f0500bc7225b6e62d16d68bdde4034abe901d74a6c4c65a470613360a75f5489",
+    "byte": 14007
    },
    "memento/idoneita-sorveglianza.md": {
     "sha256": "14194e788315a59ce8aeca8bab903333e16ad33e1de2d90fed2cb58f3f325efe",
@@ -3524,7 +3524,7 @@
     "byte": 5268
    },
    "memento/indice.json": {
-    "sha256": "33765ebc543f6ce38bb96ddd5a2df25e18891bd3bc1887abfa33a8c8d856f9ea",
+    "sha256": "a04fffe2927cee1076116cccc1b4c43aa0394f18f9e301291bd073f20355a50b",
     "byte": 96339
    },
    "memento/infortunio-malattia-professionale.md": {
@@ -3576,7 +3576,7 @@
     "byte": 10657
    },
    "memento/licenziamento-collettivo.md": {
-    "sha256": "079a605a206cf12a761c326aecc44fc5489e7f399dc24e0acad94377f293b7fc",
+    "sha256": "92180a7b65daed645d8aecf64cb36d166271d0024b28fd016154a3b256154c0a",
     "byte": 8305
    },
    "memento/licenziamento-disciplinare.md": {
@@ -3616,7 +3616,7 @@
     "byte": 16152
    },
    "memento/mensilita-aggiuntive.md": {
-    "sha256": "9434acc41fa0179e920b23f0eb61a995166b0113d726863c42aa528f1f5a16f1",
+    "sha256": "9cf4acab323b06d0377806ccd5339546c861601bd52d93c8343dc2a4baeb9855",
     "byte": 7990
    },
    "memento/mobbing-straining.md": {
@@ -3624,7 +3624,7 @@
     "byte": 8795
    },
    "memento/naspi.md": {
-    "sha256": "76bb811a3b16f4bcde32fc0594b67683a48ee3ef682b9f5660b1a51ab271869f",
+    "sha256": "d7eaf53e333a5afc3418529c91bfd873a55a84fdd2de180e4aa05b483ee6e4a8",
     "byte": 13463
    },
    "memento/obbligo-fedelta.md": {
@@ -3664,7 +3664,7 @@
     "byte": 9779
    },
    "memento/preavviso.md": {
-    "sha256": "f9f30b4ff6d4753302e0f4585bcb32a5d0690b671c51c012d261f29ce0e2ad4c",
+    "sha256": "901a417041576326a81f7514b91233bb5c4a318824e28038ae5f859437ccd09f",
     "byte": 8375
    },
    "memento/prescrizione-contributi.md": {
@@ -3740,7 +3740,7 @@
     "byte": 7468
    },
    "memento/trasferimento-azienda.md": {
-    "sha256": "30237fe0e1a6651c1047afa0c008f46fc9f335e973f02f159b06dd7195ee5d04",
+    "sha256": "eae2212d7ccd16a18f4d6e5a6bb1c698ef40349941880bb2b3b289be1815b61a",
     "byte": 8323
    },
    "memento/trasferimento-lavoratore.md": {
@@ -3760,12 +3760,12 @@
     "byte": 886
    },
    "prassi/indice.json": {
-    "sha256": "44daf2d7bfea6e125994c369ec7d180a3cbe03f19b06de485ab0e87554355d7f",
-    "byte": 4481322
+    "sha256": "aeac42d5304838c7449dd0889d73ed7a3ce403da2f4310dab8ed9a58dadceb25",
+    "byte": 4487036
    }
   },
   "descrizione": "stato del triage del memento",
-  "ultimo_triage": "2026-11-24"
+  "ultimo_triage": "2026-11-30"
  },
  "cassazione": {
   "file": {

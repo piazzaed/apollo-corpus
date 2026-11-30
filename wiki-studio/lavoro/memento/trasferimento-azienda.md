@@ -8,8 +8,8 @@ norme: ["cc:2112", "cc:2119", "cc:2113", "cpc:410", "cpc:411", "cpc:413", "l-183
 prassi: ["inps:circolare:2023:70", "inps:messaggio:2019:2272"]
 numeri: []
 stato: "verificata"
-verificato_il: "2026-10-02"
-corpus_al: "2026-10-02T20:04Z"
+verificato_il: "2026-11-30"
+corpus_al: "2026-11-30T11:56Z"
 impronte: {"cc:2112": "ef4bdca7de0f", "cc:2119": "8018617a3dce", "cc:2113": "5151b805b4dc", "cpc:410": "fdb6f553f035", "cpc:411": "db80026fb535", "cpc:413": "289b0fa488e6", "l-183-2010:32": "d6ed3efcd9aa", "l-604-1966:6": "c33ff551d5f6", "dlgs-276-2003:29": "133dfc2d4199", "ccii:191": "ebbf51bfefe7", "ccii:368": "597d88ddbfc5", "ccii:22": "5dc5b931b99c", "dlgs-165-2001:31": "1f2a9f34dd4b", "l-428-1990:47": "48aa4cf7df10"}
 ---
 # Trasferimento d'azienda — mappa

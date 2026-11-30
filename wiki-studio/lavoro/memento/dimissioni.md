@@ -8,8 +8,8 @@ norme: ["dlgs-151-2015:26", "l-203-2024:19", "cc:2113", "cc:2118", "cc:2119", "c
 prassi: ["minlav:circolare:2016:12", "minlav:circolare:2025:6", "inl:nota:2025:579", "inps:circolare:2025:154", "inps:circolare:2015:94", "inps:messaggio:2026:2540", "inps:circolare:2023:21", "inps:circolare:2023:32", "inl:nota:2020:749", "inl:nota:2024:862", "inps:circolare:2025:98"]
 numeri: []
 stato: "verificata"
-verificato_il: "2026-10-02"
-corpus_al: "2026-10-02T20:04Z"
+verificato_il: "2026-11-30"
+corpus_al: "2026-11-30T11:56Z"
 impronte: {"dlgs-151-2015:26": "330296d5632b", "l-203-2024:19": "9a713c411085", "cc:2113": "5151b805b4dc", "cc:2118": "ae6b9df54670", "cc:2119": "8018617a3dce", "cc:2096": "4129e415d2e1", "cc:2112": "ef4bdca7de0f", "dlgs-151-2001:54": "156bbedb3d99", "dlgs-151-2001:55": "45f72d9a563b", "dlgs-198-2006:35": "d3674d73a7e8", "ccii:189": "16f44fcac631", "ccii:190": "ce49e5f0f1d2", "dlgs-22-2015:3": "4b83a959d45d", "dlgs-22-2015:6": "322f2d00caba", "l-300-1970:7": "f2f4481e0c6b", "cc:1324": "c81039353ab7", "cc:428": "456f6999f4ec", "cc:1427": "1c4c004013b5", "cc:1434": "e15190300b81", "cc:1438": "23081ebc298b", "cc:1442": "6f303bfaf8fc", "l-604-1966:6": "c33ff551d5f6", "l-604-1966:7": "6e34f661c41d", "l-183-2010:32": "d6ed3efcd9aa"}
 ---
 # Dimissioni — mappa

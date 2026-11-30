@@ -8,8 +8,8 @@ norme: ["l-297-1982:2", "dlgs-80-1992:1", "dlgs-80-1992:2", "dlgs-80-1992:3", "d
 prassi: ["inps:circolare:2023:70", "inps:messaggio:2024:4429", "inps:messaggio:2025:3144", "inps:messaggio:2026:2601", "inps:messaggio:2016:2084", "inps:messaggio:2019:3854", "inps:messaggio:2020:1627"]
 numeri: ["cig_massimale_mensile"]
 stato: "verificata"
-verificato_il: "2026-10-02"
-corpus_al: "2026-10-02T20:04Z"
+verificato_il: "2026-11-30"
+corpus_al: "2026-11-30T11:56Z"
 impronte: {"l-297-1982:2": "4c4a91fd059b", "dlgs-80-1992:1": "e7ac25f171a5", "dlgs-80-1992:2": "c5d33eaa8e0d", "dlgs-80-1992:3": "dfd59f5f624e", "dlgs-80-1992:5": "ffa3579b7ecd", "l-1338-1962:13": "0b19310ac4c3", "l-428-1990:47": "48aa4cf7df10", "cc:2120": "36ad7357bea7", "cc:2751-bis": "87aadad60384", "cc:2776": "a2c504ab1c33", "cc:2946": "6541ac691e8b", "ccii:189": "16f44fcac631", "ccii:201": "cb64e6f41435", "ccii:204": "cd81dbfdc5f7", "ccii:207": "052a56bcdffb", "ccii:208": "78c317334fc2", "ccii:349": "ad6e4ef8f994", "ccii:390": "18fe0ba66193", "cpc:411": "db80026fb535", "cpc:647": "8a2dacc10c8d", "dlgs-124-2004:12": "c30c902ae95a", "dpr-639-1970:47": "4a3a716141e7", "dpr-602-1973:48-bis": "2fdb6a655ee0"}
 ---
 # Fondo di garanzia INPS per il TFR e le ultime retribuzioni — mappa
@@ -91,6 +91,9 @@ impronte: {"l-297-1982:2": "4c4a91fd059b", "dlgs-80-1992:1": "e7ac25f171a5", "dl
 ## Termini e decadenze
 - Domanda trascorsi 15 giorni dal deposito dello stato passivo esecutivo, o dalla decisione sulle opposizioni (art. 2 L. 297/1982); per l'INPS solo dopo la scadenza del termine per impugnare (circolare INPS n. 70/2023, par. 10).
 - Impugnazioni dello stato passivo entro 30 giorni dalla comunicazione (art. 207 D.Lgs. 14/2019).
+- A differenza del rito del lavoro, opposizione allo stato passivo e successivo ricorso per cassazione sono soggetti
+  alla sospensione feriale dei termini (art. 207, comma 16, D.Lgs. 14/2019, esteso al ricorso per cassazione a fine
+  novembre 2026: leggere il testo alla data).
 - Ammissione al passivo: ricorso almeno 30 giorni prima dell'udienza di verifica (art. 201 D.Lgs. 14/2019).
 - Domande tardive entro 6 mesi dal decreto di esecutività dello stato passivo, prorogabili fino a 12 mesi (art. 208 D.Lgs. 14/2019).
 - Oltre quel termine: solo per causa non imputabile e entro 60 giorni dalla sua cessazione (art. 208 D.Lgs. 14/2019).

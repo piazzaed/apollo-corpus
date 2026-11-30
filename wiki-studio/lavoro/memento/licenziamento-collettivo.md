@@ -8,8 +8,8 @@ norme: ["l-223-1991:4", "l-223-1991:5", "l-223-1991:24", "dlgs-23-2015:1", "dlgs
 prassi: []
 numeri: []
 stato: "verificata"
-verificato_il: "2026-10-02"
-corpus_al: "2026-10-02T20:04Z"
+verificato_il: "2026-11-30"
+corpus_al: "2026-11-30T11:56Z"
 impronte: {"l-223-1991:4": "0a933f75b178", "l-223-1991:5": "7dfe7c80b92e", "l-223-1991:24": "ac4b5cbed4c9", "dlgs-23-2015:1": "25d2e1d8e06d", "dlgs-23-2015:2": "aaf348e8bef7", "dlgs-23-2015:3": "33a2dd5321ce", "dlgs-23-2015:10": "912fa9370eb4", "l-300-1970:18": "306d02af77ea", "l-604-1966:6": "c33ff551d5f6", "dlgs-151-2001:54": "156bbedb3d99", "l-68-1999:10": "3f6e63e10925", "ccii:189": "16f44fcac631"}
 ---
 # Licenziamento collettivo — mappa

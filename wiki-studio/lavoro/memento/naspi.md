@@ -8,8 +8,8 @@ norme: ["dlgs-22-2015:1", "dlgs-22-2015:2", "dlgs-22-2015:3", "dlgs-22-2015:4", 
 prassi: ["inps:circolare:2015:94", "inps:circolare:2022:2", "inps:circolare:2025:98", "inps:circolare:2025:154", "inps:messaggio:2026:2540", "inps:circolare:2023:21", "inps:circolare:2023:32", "inps:messaggio:2019:4211", "inps:messaggio:2024:750", "inps:messaggio:2024:1414", "inps:circolare:2025:36", "inps:messaggio:2026:1215", "inps:messaggio:2024:4254", "inps:circolare:2026:4"]
 numeri: ["naspi_massimale_mensile", "naspi_retribuzione_riferimento"]
 stato: "verificata"
-verificato_il: "2026-10-02"
-corpus_al: "2026-10-02T20:04Z"
+verificato_il: "2026-11-30"
+corpus_al: "2026-11-30T11:56Z"
 impronte: {"dlgs-22-2015:1": "678b006d9f48", "dlgs-22-2015:2": "6df998bace7b", "dlgs-22-2015:3": "4b83a959d45d", "dlgs-22-2015:4": "386d36ef19a2", "dlgs-22-2015:5": "4081967e9ddb", "dlgs-22-2015:6": "322f2d00caba", "dlgs-22-2015:7": "e7c23244140a", "dlgs-22-2015:8": "bb81c6a01fba", "dlgs-22-2015:9": "b064c6034a69", "dlgs-22-2015:10": "136e86327893", "dlgs-22-2015:11": "5a5f245ec79e", "dlgs-22-2015:12": "cd09b5a42d20", "dlgs-22-2015:14": "bcfd143bf2ae", "dlgs-22-2015:15": "53e510742686", "l-604-1966:7": "6e34f661c41d", "dlgs-151-2001:55": "45f72d9a563b", "ccii:190": "ce49e5f0f1d2", "cc:2116": "5efd50331f7b", "dpr-639-1970:47": "4a3a716141e7", "cpc:442": "de83a99a6dbd", "cpc:443": "69f20f5c5301"}
 ---
 # NASpI — mappa
