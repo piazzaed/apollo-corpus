@@ -1,11 +1,24 @@
 {
  "_meta": {
   "descrizione": "stato del triage del memento",
-  "ultimo_triage": "2026-11-24"
+  "ultimo_triage": "2026-11-30"
  },
- "ultimo_triage": "2026-11-24",
+ "ultimo_triage": "2026-11-30",
  "movimento_visti": [
   "cc:1677-bis",
+  "ccii:153",
+  "ccii:154",
+  "ccii:189",
+  "ccii:190",
+  "ccii:191",
+  "ccii:201",
+  "ccii:204",
+  "ccii:207",
+  "ccii:208",
+  "ccii:22",
+  "ccii:349",
+  "ccii:368",
+  "ccii:390",
   "cp:583",
   "cp:590",
   "cp:603-bis",
