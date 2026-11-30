@@ -55,24 +55,6 @@
   ],
   "stato": "in_movimento"
  },
- "dlgs-152-2006": {
-  "dal": "2026-11-16",
-  "atti_gu": [
-   {
-    "codice_gu": "26G00222",
-    "data_gu": "2026-11-09",
-    "titolo": "LEGGE 6 novembre 2026, n. 202 — Conversione in legge, con modificazioni, del decreto-legge 10 settembre 2026, n. 157, recante disposizioni urgenti in materia di prezzi petroliferi connessi al protrarsi della nuova crisi dei mercati internazionali e di infrastrutture e attivita' energetiche strategic",
-    "articoli": [
-     "184-bis"
-    ],
-    "tutto_l_atto": false,
-    "dentro_virgolettato": true,
-    "url": "https://www.gazzettaufficiale.it/eli/id/2026/11/09/26G00222/sg",
-    "rilevato_il": "2026-11-16"
-   }
-  ],
-  "stato": "in_movimento"
- },
  "dlgs-81-2008": {
   "dal": "2026-11-16",
   "atti_gu": [
@@ -121,6 +103,118 @@
     "tutto_l_atto": false,
     "url": "https://www.gazzettaufficiale.it/eli/id/2026/11/14/26G00224/sg",
     "rilevato_il": "2026-11-16"
+   }
+  ],
+  "stato": "in_movimento"
+ },
+ "l-633-1941": {
+  "dal": "2026-11-30",
+  "atti_gu": [
+   {
+    "codice_gu": "26G00230",
+    "data_gu": "2026-11-24",
+    "titolo": "LEGGE 6 novembre 2026, n. 214 — Disposizioni in materia di cinema. (26G00230) Pag. 1",
+    "articoli": [
+     "103"
+    ],
+    "tutto_l_atto": false,
+    "dentro_virgolettato": true,
+    "url": "https://www.gazzettaufficiale.it/eli/id/2026/11/24/26G00230/sg",
+    "rilevato_il": "2026-11-30"
+   }
+  ],
+  "stato": "in_movimento"
+ },
+ "dlgs-150-2011": {
+  "dal": "2026-11-30",
+  "atti_gu": [
+   {
+    "codice_gu": "26G00239",
+    "data_gu": "2026-11-27",
+    "titolo": "LEGGE 27 novembre 2026, n. 218 — Conversione in legge, con modificazioni, del decreto-legge 29 settembre 2026, n. 168, recante misure urgenti in materia di giustizia, di funzionalita' del Ministero dell'interno e di impianti di interesse strategico nazionale. (26G00239) Pag. 1",
+    "articoli": [
+     "15"
+    ],
+    "tutto_l_atto": false,
+    "dentro_virgolettato": true,
+    "url": "https://www.gazzettaufficiale.it/eli/id/2026/11/27/26G00239/sg",
+    "rilevato_il": "2026-11-30"
+   }
+  ],
+  "stato": "in_movimento"
+ },
+ "ord-giud": {
+  "dal": "2026-11-30",
+  "atti_gu": [
+   {
+    "codice_gu": "26G00239",
+    "data_gu": "2026-11-27",
+    "titolo": "LEGGE 27 novembre 2026, n. 218 — Conversione in legge, con modificazioni, del decreto-legge 29 settembre 2026, n. 168, recante misure urgenti in materia di giustizia, di funzionalita' del Ministero dell'interno e di impianti di interesse strategico nazionale. (26G00239) Pag. 1",
+    "articoli": [
+     "194"
+    ],
+    "tutto_l_atto": false,
+    "dentro_virgolettato": true,
+    "url": "https://www.gazzettaufficiale.it/eli/id/2026/11/27/26G00239/sg",
+    "rilevato_il": "2026-11-30"
+   }
+  ],
+  "stato": "in_movimento"
+ },
+ "ccii": {
+  "dal": "2026-11-30",
+  "atti_gu": [
+   {
+    "codice_gu": "26G00239",
+    "data_gu": "2026-11-27",
+    "titolo": "LEGGE 27 novembre 2026, n. 218 — Conversione in legge, con modificazioni, del decreto-legge 29 settembre 2026, n. 168, recante misure urgenti in materia di giustizia, di funzionalita' del Ministero dell'interno e di impianti di interesse strategico nazionale. (26G00239) Pag. 1",
+    "articoli": [
+     "64-bis",
+     "207",
+     "206"
+    ],
+    "tutto_l_atto": true,
+    "dentro_virgolettato": true,
+    "url": "https://www.gazzettaufficiale.it/eli/id/2026/11/27/26G00239/sg",
+    "rilevato_il": "2026-11-30"
+   }
+  ],
+  "stato": "in_movimento"
+ },
+ "dlgs-25-2008": {
+  "dal": "2026-11-30",
+  "atti_gu": [
+   {
+    "codice_gu": "26G00239",
+    "data_gu": "2026-11-27",
+    "titolo": "LEGGE 27 novembre 2026, n. 218 — Conversione in legge, con modificazioni, del decreto-legge 29 settembre 2026, n. 168, recante misure urgenti in materia di giustizia, di funzionalita' del Ministero dell'interno e di impianti di interesse strategico nazionale. (26G00239) Pag. 1",
+    "articoli": [
+     "26",
+     "26-ter",
+     "28"
+    ],
+    "tutto_l_atto": true,
+    "dentro_virgolettato": true,
+    "url": "https://www.gazzettaufficiale.it/eli/id/2026/11/27/26G00239/sg",
+    "rilevato_il": "2026-11-30"
+   }
+  ],
+  "stato": "in_movimento"
+ },
+ "l-104-1992": {
+  "dal": "2026-11-30",
+  "atti_gu": [
+   {
+    "codice_gu": "26G00242",
+    "data_gu": "2026-11-27",
+    "titolo": "LEGGE 27 novembre 2026, n. 219 — Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n. 170, recante misure urgenti per garantire il regolare avvio dell'anno scolastico 2026/2027, per l'accompagnamento delle misure del Piano nazionale di ripresa e resilienza (PNRR) di compe",
+    "articoli": [
+     "15"
+    ],
+    "tutto_l_atto": false,
+    "dentro_virgolettato": true,
+    "url": "https://www.gazzettaufficiale.it/eli/id/2026/11/27/26G00242/sg",
+    "rilevato_il": "2026-11-30"
    }
   ],
   "stato": "in_movimento"

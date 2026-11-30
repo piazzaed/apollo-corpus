@@ -2,10 +2,10 @@
  "_meta": {
   "codice": "dlgs-152-2006",
   "nome": "Codice dell'ambiente (D.Lgs. 152/2006)",
-  "snapshot": "2026-11-02",
+  "snapshot": "2026-11-30",
   "formato": 2,
-  "consolidato_normattiva": "2026-10-31",
-  "articoli": 443,
+  "consolidato_normattiva": "2026-11-12",
+  "articoli": 452,
   "file": [
    "dlgs-152-2006.md"
   ],
@@ -1232,20 +1232,29 @@
     "data": "2026-10-16",
     "evento": "rp251",
     "atto_modificante": "D.Lgs. 25 settembre 2026, n. 186"
+   },
+   {
+    "data": "2026-10-26",
+    "evento": "rp252",
+    "atto_modificante": "L. 23 ottobre 2026, n. 196"
+   },
+   {
+    "data": "2026-10-28",
+    "evento": "rp253",
+    "atto_modificante": "D.Lgs. 28 settembre 2026, n. 197"
    }
   ],
-  "ultima_versione": "2026-10-16",
+  "ultima_versione": "2026-10-28",
   "doppi_esclusi": [
    "298-bis"
   ],
   "datazione": {
-   "monoblocco": 443,
-   "api": 22,
-   "riportati": 420,
+   "monoblocco": 452,
+   "api": 40,
+   "riportati": 411,
    "ignota": 1,
    "testo_diverso": 1,
-   "stima_anteriore": 1,
-   "chiamate": 23,
+   "chiamate": 41,
    "fonte": "API Open Data normattiva (articoloDataInizioVigenza), validata sul testo"
   }
  },
@@ -1316,30 +1325,30 @@
   "4": {
    "file": "dlgs-152-2006.md",
    "rubrica": "Finalita'",
-   "vigore_da": "2017-07-21",
+   "vigore_da": "2026-11-12",
    "datazione": "api",
-   "h": "48f8c6748a46"
+   "h": "6871b46a076e"
   },
   "5": {
    "file": "dlgs-152-2006.md",
    "rubrica": "Definizioni",
-   "vigore_da": "2020-07-17",
+   "vigore_da": "2026-11-12",
    "datazione": "api",
-   "h": "a8a7164d6be1"
+   "h": "0347bbdaa4f9"
   },
   "6": {
    "file": "dlgs-152-2006.md",
    "rubrica": "Oggetto della disciplina",
-   "vigore_da": "2025-07-20",
+   "vigore_da": "2026-11-12",
    "datazione": "api",
-   "h": "bf9bca39563e"
+   "h": "e9e03ade3e70"
   },
   "7": {
    "file": "dlgs-152-2006.md",
    "rubrica": "Competenze in materia di VAS e di AIA",
-   "vigore_da": "2026-09-26",
+   "vigore_da": "2026-11-12",
    "datazione": "api",
-   "h": "3acaf129fc32"
+   "h": "09d55bfae402"
   },
   "7-bis": {
    "file": "dlgs-152-2006.md",
@@ -1357,24 +1366,24 @@
   },
   "8-bis": {
    "file": "dlgs-152-2006.md",
-   "rubrica": "Commissione istruttoria per l'autorizzazione integrata ambientale - IPPC",
-   "vigore_da": "2010-08-26",
+   "rubrica": "Commissione istruttoria per l'autorizzazione integrata ambientale-IPPC",
+   "vigore_da": "2026-11-12",
    "datazione": "api",
-   "h": "28aa3d528aa3"
+   "h": "428257ca0758"
   },
   "9": {
    "file": "dlgs-152-2006.md",
    "rubrica": "Norme procedurali generali",
-   "vigore_da": "2020-09-15",
+   "vigore_da": "2026-11-12",
    "datazione": "api",
-   "h": "3cd636d12241"
+   "h": "fda608b609ad"
   },
   "10": {
    "file": "dlgs-152-2006.md",
    "rubrica": "Coordinamento delle procedure di VAS, VIA, Verifica di assoggettabilita' a VIA, Valutazione di incidenza e Autorizzazione integrata ambientale",
-   "vigore_da": "2017-07-21",
+   "vigore_da": "2026-11-12",
    "datazione": "api",
-   "h": "bffeff40a159"
+   "h": "616d181110e5"
   },
   "11": {
    "file": "dlgs-152-2006.md",
@@ -1491,9 +1500,9 @@
   "26": {
    "file": "dlgs-152-2006.md",
    "rubrica": "Integrazione del provvedimento di VIA negli atti autorizzatori",
-   "vigore_da": "2017-07-21",
+   "vigore_da": "2026-11-12",
    "datazione": "api",
-   "h": "35ee055fe5fe"
+   "h": "95d52846b2e5"
   },
   "26-bis": {
    "file": "dlgs-152-2006.md",
@@ -1540,93 +1549,149 @@
   "29-bis": {
    "file": "dlgs-152-2006.md",
    "rubrica": "Individuazione e utilizzo delle migliori tecniche disponibili",
-   "vigore_da": "2014-04-11",
+   "vigore_da": "2026-11-12",
    "datazione": "api",
-   "h": "f46fc8e195e7"
+   "h": "42f69ad8ac36"
   },
   "29-ter": {
    "file": "dlgs-152-2006.md",
    "rubrica": "Domanda di autorizzazione integrata ambientale",
-   "vigore_da": "2017-12-12",
+   "vigore_da": "2026-11-12",
    "datazione": "api",
-   "h": "8eea4a62eea4"
+   "h": "aeb4a79fed4f"
   },
   "29-quater": {
    "file": "dlgs-152-2006.md",
    "rubrica": "Procedura per il rilascio dell'autorizzazione integrata ambientale",
-   "vigore_da": "2017-12-12",
+   "vigore_da": "2026-11-12",
    "datazione": "api",
-   "h": "99201dc4feff"
+   "h": "318465e68886"
   },
   "29-quinquies": {
    "file": "dlgs-152-2006.md",
    "rubrica": "Coordinamento per l'uniforme applicazione sul territorio nazionale",
-   "vigore_da": "2014-04-11",
+   "vigore_da": "2026-11-12",
    "datazione": "api",
-   "h": "67b535065baf"
+   "h": "fb898fc0d2b8"
   },
   "29-sexies": {
    "file": "dlgs-152-2006.md",
    "rubrica": "Autorizzazione integrata ambientale",
-   "vigore_da": "2024-12-17",
+   "vigore_da": "2026-11-12",
    "datazione": "api",
-   "h": "7860b511f8f0"
+   "h": "81025e0124ce"
   },
   "29-septies": {
    "file": "dlgs-152-2006.md",
    "rubrica": "Migliori tecniche disponibili e norme di qualita' ambientale",
-   "vigore_da": "2014-04-11",
+   "vigore_da": "2026-11-12",
    "datazione": "api",
-   "h": "a8d7669dd8f0"
+   "h": "9f3fb8dfb0d8"
   },
   "29-octies": {
    "file": "dlgs-152-2006.md",
    "rubrica": "Rinnovo e riesame",
-   "vigore_da": "2014-04-11",
+   "vigore_da": "2026-11-12",
    "datazione": "api",
-   "h": "809a598e6417"
+   "h": "10fce728106b"
   },
   "29-novies": {
    "file": "dlgs-152-2006.md",
    "rubrica": "Modifica degli impianti o variazione del gestore",
-   "vigore_da": "2014-04-11",
+   "vigore_da": "2026-11-12",
    "datazione": "api",
-   "h": "365fa202b5c7"
+   "h": "f10669509b3b"
   },
   "29-decies": {
    "file": "dlgs-152-2006.md",
    "rubrica": "Rispetto delle condizioni dell'autorizzazione integrata ambientale",
-   "vigore_da": "2017-12-12",
+   "vigore_da": "2026-11-12",
    "datazione": "api",
-   "h": "c3e78219fb38"
+   "h": "78b283cb6320"
   },
   "29-undecies": {
    "file": "dlgs-152-2006.md",
    "rubrica": "Incidenti o imprevisti",
-   "vigore_da": "2014-04-11",
+   "vigore_da": "2026-11-12",
    "datazione": "api",
-   "h": "00b1d3ab4371"
+   "h": "2573c0a526e8"
   },
   "29-duodecies": {
    "file": "dlgs-152-2006.md",
    "rubrica": "Comunicazioni",
-   "vigore_da": "2014-04-11",
+   "vigore_da": "2026-11-12",
    "datazione": "api",
-   "h": "24a304fbbdc9"
+   "h": "28e073f08474"
   },
   "29-terdecies": {
    "file": "dlgs-152-2006.md",
    "rubrica": "Scambio di informazioni",
-   "vigore_da": "2014-04-11",
+   "vigore_da": "2026-11-12",
    "datazione": "api",
-   "h": "f21b3c97d24b"
+   "h": "726211a63611"
   },
   "29-quaterdecies": {
    "file": "dlgs-152-2006.md",
    "rubrica": "Sanzioni",
-   "vigore_da": "2014-04-11",
+   "vigore_da": "2026-11-12",
    "datazione": "api",
-   "h": "56ee6086bc0a"
+   "h": "b7f7b2a6d751"
+  },
+  "29-quinquiesdecies": {
+   "file": "dlgs-152-2006.md",
+   "rubrica": "Ambito di applicazione",
+   "vigore_da": "2026-11-12",
+   "datazione": "api",
+   "h": "3dfaa10d9e0f"
+  },
+  "29-sexiesdecies": {
+   "file": "dlgs-152-2006.md",
+   "rubrica": "Norme sul cumulo",
+   "vigore_da": "2026-11-12",
+   "datazione": "api",
+   "h": "23fead164aae"
+  },
+  "29-septiesdecies": {
+   "file": "dlgs-152-2006.md",
+   "rubrica": "Autorizzazioni e registrazioni",
+   "vigore_da": "2026-11-12",
+   "datazione": "api",
+   "h": "ed14a68de5d1"
+  },
+  "29-duodevicies": {
+   "file": "dlgs-152-2006.md",
+   "rubrica": "Obblighi del gestore",
+   "vigore_da": "2026-11-12",
+   "datazione": "api",
+   "h": "86477c1e968e"
+  },
+  "29-undevicies": {
+   "file": "dlgs-152-2006.md",
+   "rubrica": "Controllo",
+   "vigore_da": "2026-11-12",
+   "datazione": "api",
+   "h": "e9497fcf6858"
+  },
+  "29-vicies": {
+   "file": "dlgs-152-2006.md",
+   "rubrica": "Inadempienza",
+   "vigore_da": "2026-11-12",
+   "datazione": "api",
+   "h": "20c253748bef"
+  },
+  "29-viciessemel": {
+   "file": "dlgs-152-2006.md",
+   "rubrica": "Informazione e partecipazione del pubblico",
+   "vigore_da": "2026-11-12",
+   "datazione": "api",
+   "h": "b4658c552564"
+  },
+  "29-viciesbis": {
+   "file": "dlgs-152-2006.md",
+   "rubrica": "Norme operative per condizioni uniformi",
+   "vigore_da": "2026-11-12",
+   "datazione": "api",
+   "h": "8b2170bcb40c"
   },
   "30": {
    "file": "dlgs-152-2006.md",
@@ -1652,23 +1717,30 @@
   "32-bis": {
    "file": "dlgs-152-2006.md",
    "rubrica": "Effetti transfrontalieri",
-   "vigore_da": "2017-12-12",
+   "vigore_da": "2026-11-12",
    "datazione": "api",
-   "h": "e01105d950db"
+   "h": "fbfb047c30e5"
   },
   "33": {
    "file": "dlgs-152-2006.md",
    "rubrica": "Oneri istruttori",
-   "vigore_da": "2017-07-21",
+   "vigore_da": "2026-11-12",
    "datazione": "api",
-   "h": "80c1bf6851da"
+   "h": "4494130afb78"
+  },
+  "33-bis": {
+   "file": "dlgs-152-2006.md",
+   "rubrica": "Risarcimento in caso di danno alla salute umana",
+   "vigore_da": "2026-11-12",
+   "datazione": "api",
+   "h": "2c507ecce50e"
   },
   "34": {
    "file": "dlgs-152-2006.md",
    "rubrica": "Norme tecniche, organizzative e integrative",
-   "vigore_da": "2021-04-30",
+   "vigore_da": "2026-11-12",
    "datazione": "api",
-   "h": "99f1f9e35114"
+   "h": "8a0f176ce350"
   },
   "35": {
    "file": "dlgs-152-2006.md",
@@ -3164,9 +3236,9 @@
   "208": {
    "file": "dlgs-152-2006.md",
    "rubrica": "autorizzazione unica per i nuovi impianti di smaltimento e di recupero dei rifiuti",
-   "vigore_da": "2026-08-29",
+   "vigore_da": "2026-10-27",
    "datazione": "api",
-   "h": "01fa154061bc"
+   "h": "88304725a05a"
   },
   "209": {
    "file": "dlgs-152-2006.md",
@@ -3199,9 +3271,9 @@
   "213": {
    "file": "dlgs-152-2006.md",
    "rubrica": "autorizzazioni integrate ambientali",
-   "vigore_da": "2010-12-25",
+   "vigore_da": "2026-11-12",
    "datazione": "api",
-   "h": "d05b7f0e7dca"
+   "h": "22226162ef14"
   },
   "214": {
    "file": "dlgs-152-2006.md",
@@ -3479,16 +3551,16 @@
   "237-quater": {
    "file": "dlgs-152-2006.md",
    "rubrica": "Ambito di applicazione ed esclusioni",
-   "vigore_da": "2014-04-11",
+   "vigore_da": "2026-11-12",
    "datazione": "api",
-   "h": "9dedde5aaaaa"
+   "h": "babc0b25f9a6"
   },
   "237-quinquies": {
    "file": "dlgs-152-2006.md",
    "rubrica": "Domanda di autorizzazione",
-   "vigore_da": "2014-04-11",
+   "vigore_da": "2026-11-12",
    "datazione": "api",
-   "h": "9bf7b0fcb3f8"
+   "h": "5743dc2349c3"
   },
   "237-sexies": {
    "file": "dlgs-152-2006.md",
@@ -3549,9 +3621,9 @@
   "237-quaterdecies": {
    "file": "dlgs-152-2006.md",
    "rubrica": "Campionamento ed analisi delle emissioni in atmosfera degli impianti di incenerimento e di coincenerimento",
-   "vigore_da": "2014-04-11",
+   "vigore_da": "2026-11-12",
    "datazione": "api",
-   "h": "d2477d2b3b53"
+   "h": "e060451f276c"
   },
   "237-septiesdecies": {
    "file": "dlgs-152-2006.md",
@@ -3969,9 +4041,9 @@
   "273": {
    "file": "dlgs-152-2006.md",
    "rubrica": "grandi impianti di combustione",
-   "vigore_da": "2017-12-19",
+   "vigore_da": "2026-11-12",
    "datazione": "api",
-   "h": "5ce2128f3c8d"
+   "h": "6b76748e5cc6"
   },
   "273-bis": {
    "file": "dlgs-152-2006.md",
@@ -3990,9 +4062,9 @@
   "275": {
    "file": "dlgs-152-2006.md",
    "rubrica": "emissioni di cov",
-   "vigore_da": "2017-12-19",
+   "vigore_da": "2026-11-12",
    "datazione": "api",
-   "h": "dd2cfaaeacdf"
+   "h": "ab550dcb29f2"
   },
   "276": {
    "file": "dlgs-152-2006.md",
