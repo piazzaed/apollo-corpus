@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generato_il": "2026-11-30T12:02Z",
+ "generato_il": "2026-11-30T12:12Z",
  "versione_sentinelle": 2,
  "aree": {
   "successioni": {
@@ -94,13 +94,13 @@
   "normativa": {
    "file": {
     "wiki-studio/normativa/changelog-riforme.md": {
-     "sha256": "ec2ed6538f3893437df5928c3d8c990b38be12c36736b5917291507a04b6a606",
-     "byte": 86082,
+     "sha256": "81c52ce2b042960bbc86aaf2283ec970bf22fa00af5845f0279e22a28c4d709c",
+     "byte": 87530,
      "proprietario": "action"
     },
     "wiki-studio/normativa/changelog-riforme.meta.json": {
-     "sha256": "8bbd3a9c11cb3749032ce50984849a5b8fce1efd6ace492cf58bf6f747daa664",
-     "byte": 48564,
+     "sha256": "f925f2999c6180c721c0bdb243caf5c9946477029b0ed07b20a9633b49e7e269",
+     "byte": 48886,
      "proprietario": "action"
     },
     "wiki-studio/normativa/drift-reports/2026-10-11.md": {
@@ -223,9 +223,14 @@
      "byte": 6671,
      "proprietario": "action"
     },
+    "wiki-studio/normativa/drift-reports/2026-11-30.md": {
+     "sha256": "f3b2d8a8a20502062d648672eb68595039f39ddc598877567244176bf5bad716",
+     "byte": 16056,
+     "proprietario": "action"
+    },
     "wiki-studio/normativa/sentinella-debito.json": {
-     "sha256": "3d2a0481214275ddee00f5d2d0dc252b244548b4f91435cb72273c35b8219ed5",
-     "byte": 128144,
+     "sha256": "008ed9ff2aba5b806086011f851debb03878e6365e36dfd8304c4590b805ba32",
+     "byte": 131360,
      "proprietario": "action"
     },
     "wiki-studio/normativa/stato-orientamenti.md": {
@@ -240,7 +245,7 @@
     }
    },
    "stato": {
-    "ultimo_giro": "2026-11-25",
+    "ultimo_giro": "2026-11-30",
     "esito": "ok",
     "da_ricontrollare": [
      "immigrazione_37_2025",
@@ -1469,7 +1474,7 @@
      "proprietario": "action"
     },
     "wiki-studio/sentinelle/stato.json": {
-     "sha256": "76e830b279ef8b5d9ef59486a97ef7406793b1500081a526d0c42a254ac2558b",
+     "sha256": "4a191923e85e90eb33bc979fbc29a6e49c49fc60cadba5b9584914ad70b1df24",
      "byte": 801,
      "proprietario": "action"
     },
