@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generato_il": "2026-12-02T00:34Z",
+ "generato_il": "2026-12-02T00:38Z",
  "versione_sentinelle": 2,
  "aree": {
   "successioni": {
@@ -11,7 +11,7 @@
      "proprietario": "action"
     },
     "wiki-studio/sentinelle/successioni-specifiche.json": {
-     "sha256": "431e6dd3222b8789bf8ccf9554922679ac7b7b6373b4f6d3ea860453bed3c292",
+     "sha256": "00d44e806e3c4ee9144eed8e01b5096bcc0f877af6dfd15c4c1e88b7d5571867",
      "byte": 2155,
      "proprietario": "action"
     },
@@ -47,7 +47,7 @@
     }
    },
    "stato": {
-    "ultimo_giro": "2026-11-30",
+    "ultimo_giro": "2026-12-02",
     "esito": "ok",
     "da_ricontrollare": []
    }
@@ -1479,12 +1479,12 @@
      "proprietario": "action"
     },
     "wiki-studio/sentinelle/stato.json": {
-     "sha256": "3ee7dc443640cad127d3a464f8cad2c509a19d3823f821647090bc0d80c23691",
+     "sha256": "4acb79ab5c76c90d08885d4da07ec65d06be6d4cb7c46c6ec5a66728f7471948",
      "byte": 801,
      "proprietario": "action"
     },
     "wiki-studio/sentinelle/successioni.json": {
-     "sha256": "65c197335f61570741bdf157c719924a4f0ff434adfde77ca38610a5b5632e07",
+     "sha256": "2a4fc5e4bc87cd6cd51d9c4ce2a6fb91c7037deb7d6a67c1efa4e2d3b0bb1b47",
      "byte": 395,
      "proprietario": "action"
     }
