@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generato_il": "2026-11-30T12:01Z",
+ "generato_il": "2026-12-02T00:21Z",
  "formato_indice": 2,
  "repo": "piazzaed/apollo-corpus",
  "fonti": {
@@ -3404,15 +3404,15 @@
  "lavoro": {
   "file": {
    "ccnl/accordi.json": {
-    "sha256": "3f7abdb0f3c7a08cc19a29a65aa9a30d50669e473349e25adb01cf3df2ad2862",
+    "sha256": "6a9775a416a3c8ab9034ea0838ef027d82c626e141e7b03d5d1f230188af50db",
     "byte": 1612995
    },
    "ccnl/indice.json": {
-    "sha256": "feb543e967111dca5158404fa177a712f2bf2c98441b9fe8cdedebf699641331",
-    "byte": 519421
+    "sha256": "0e5065b28d494f4488dbb9fe12a6ff7111bb5c1902595639887d7a7a0e62a8b1",
+    "byte": 519329
    },
    "ccnl/novita.json": {
-    "sha256": "39b279bf0d89a6c6ecb5a99549de7fdcb6ccf6336f0c3eb7bdeddd16b6043b07",
+    "sha256": "7fb28c55f4bb737b82ca0f5672532834f07e7f5960788ff0671ec5bc9f8957fe",
     "byte": 20414
    },
    "dati/dati-lavoro.json": {
@@ -3524,7 +3524,7 @@
     "byte": 5268
    },
    "memento/indice.json": {
-    "sha256": "a04fffe2927cee1076116cccc1b4c43aa0394f18f9e301291bd073f20355a50b",
+    "sha256": "60023af26a6c867a3eb5db6bc349e98200cb41a19d5d27909dfbf950356fcb43",
     "byte": 96339
    },
    "memento/infortunio-malattia-professionale.md": {
@@ -3760,12 +3760,12 @@
     "byte": 886
    },
    "prassi/indice.json": {
-    "sha256": "aeac42d5304838c7449dd0889d73ed7a3ce403da2f4310dab8ed9a58dadceb25",
+    "sha256": "feea83202df7cbe53e4f7b3e4ebb0f725603370c7dc4b2fde50bcf16c0de593d",
     "byte": 4487036
    }
   },
   "descrizione": "stato del triage del memento",
-  "ultimo_triage": "2026-11-30"
+  "ultimo_triage": "2026-12-02"
  },
  "cassazione": {
   "file": {
