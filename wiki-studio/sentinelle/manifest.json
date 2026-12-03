@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generato_il": "2026-12-03T02:54Z",
+ "generato_il": "2026-12-03T03:04Z",
  "versione_sentinelle": 2,
  "aree": {
   "successioni": {
@@ -99,8 +99,8 @@
      "proprietario": "action"
     },
     "wiki-studio/normativa/changelog-riforme.meta.json": {
-     "sha256": "300910c5667371b401b09cb03fc50a2ff3dba8049b2b7757d36529b15d27aae3",
-     "byte": 49324,
+     "sha256": "a395520d64ae7661295372f817243d78ed57bc07f67430248f8f5707a0a1a08c",
+     "byte": 49372,
      "proprietario": "action"
     },
     "wiki-studio/normativa/drift-reports/2026-10-11.md": {
@@ -233,9 +233,14 @@
      "byte": 14282,
      "proprietario": "action"
     },
+    "wiki-studio/normativa/drift-reports/2026-12-03.md": {
+     "sha256": "5bc97bbe0afd454a42dee29b74502d5b8420d97a841072561fe190da7dd86cdb",
+     "byte": 11096,
+     "proprietario": "action"
+    },
     "wiki-studio/normativa/sentinella-debito.json": {
-     "sha256": "36c42807185ea92b0597450b64f64a9fd6e4e4bfc34939dd604bcc5bb4e6a141",
-     "byte": 133917,
+     "sha256": "002216fb0af33b1ff6a64d42bbfa3900c62cefca681af54fd9ff0e5ce1b4eec5",
+     "byte": 134901,
      "proprietario": "action"
     },
     "wiki-studio/normativa/stato-orientamenti.md": {
@@ -250,7 +255,7 @@
     }
    },
    "stato": {
-    "ultimo_giro": "2026-12-02",
+    "ultimo_giro": "2026-12-03",
     "esito": "ok",
     "da_ricontrollare": [
      "immigrazione_37_2025",
@@ -1479,7 +1484,7 @@
      "proprietario": "action"
     },
     "wiki-studio/sentinelle/stato.json": {
-     "sha256": "a822b09c567da3e18e82c838f2893969c864bd77c6b724105426261753ed931b",
+     "sha256": "1fc3a3f7050f217f2a4946f173b60d7416f187ccb78be6b8c2d2bff9ce7cedd6",
      "byte": 801,
      "proprietario": "action"
     },
