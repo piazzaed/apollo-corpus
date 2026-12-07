@@ -7,11 +7,10 @@ parole_chiave: ["piattaforme digitali", "ciclo-fattorini", "rider", "consegna di
 norme: ["dlgs-81-2015:2", "cc:2094", "cpc:409", "dlgs-81-2015:47-bis", "dlgs-81-2015:47-ter", "dlgs-81-2015:47-quater", "dlgs-81-2015:47-quinquies", "dlgs-81-2015:47-sexies", "dlgs-81-2015:47-septies", "dlgs-81-2015:13", "dlgs-104-2022:1", "l-300-1970:4", "l-300-1970:28", "dpr-1124-1965:52", "l-604-1966:6", "l-183-2010:32", "dlgs-152-1997:1-bis", "dl-62-2026:11-bis", "dl-62-2026:12", "dl-62-2026:13", "dl-62-2026:14", "dl-62-2026:15", "dlgs-81-2008:2"]
 prassi: ["inl:circolare:2020:7", "inail:circolare:2025:40", "minlav:interpello:2026:1"]
 numeri: ["minimale_retributivo_giornaliero"]
-stato: "da_ricontrollare"
-motivi: ["norma dlgs-81-2015:2: testo cambiato (triage del 2026-12-07)", "norma dlgs-81-2015:47-bis: testo cambiato (triage del 2026-12-07)", "norma dlgs-81-2015:47-ter: testo cambiato (triage del 2026-12-07)", "norma dlgs-81-2015:47-quinquies: testo cambiato (triage del 2026-12-07)", "norma dlgs-81-2015:47-sexies: testo cambiato (triage del 2026-12-07)"]
-verificato_il: "2026-11-16"
-corpus_al: "2026-11-16T10:00Z"
-impronte: {"dlgs-81-2015:2": "f30cf736d55b", "cc:2094": "ee64834613a4", "cpc:409": "1d89895ecc22", "dlgs-81-2015:47-bis": "a0b306550a0c", "dlgs-81-2015:47-ter": "ede3a395f281", "dlgs-81-2015:47-quater": "59cb14c53ecb", "dlgs-81-2015:47-quinquies": "f822bc63f4d6", "dlgs-81-2015:47-sexies": "b60de687c78e", "dlgs-81-2015:47-septies": "d9e723d6e6e5", "dlgs-81-2015:13": "03f2c72e3efb", "dlgs-104-2022:1": "47ae561b3fb0", "l-300-1970:4": "830124320e4a", "l-300-1970:28": "0e7fb5c75781", "dpr-1124-1965:52": "66045b00692b", "l-604-1966:6": "c33ff551d5f6", "l-183-2010:32": "d6ed3efcd9aa", "dlgs-152-1997:1-bis": "a832189efdc2", "dl-62-2026:11-bis": "0b90532c9c6a", "dl-62-2026:12": "d229396d1e1b", "dl-62-2026:13": "b8840edb2420", "dl-62-2026:14": "a628259d4bb0", "dl-62-2026:15": "c673146ef3c0", "dlgs-81-2008:2": "e8517f96227c"}
+stato: "verificata"
+verificato_il: "2026-12-07"
+corpus_al: "2026-12-07T11:49Z"
+impronte: {"dlgs-81-2015:2": "a365bd3d64fa", "cc:2094": "ee64834613a4", "cpc:409": "1d89895ecc22", "dlgs-81-2015:47-bis": "bb454a375b66", "dlgs-81-2015:47-ter": "159a182c7398", "dlgs-81-2015:47-quater": "59cb14c53ecb", "dlgs-81-2015:47-quinquies": "641d91ddc0aa", "dlgs-81-2015:47-sexies": "6ec0da27635d", "dlgs-81-2015:47-septies": "d9e723d6e6e5", "dlgs-81-2015:13": "03f2c72e3efb", "dlgs-104-2022:1": "47ae561b3fb0", "l-300-1970:4": "830124320e4a", "l-300-1970:28": "0e7fb5c75781", "dpr-1124-1965:52": "66045b00692b", "l-604-1966:6": "c33ff551d5f6", "l-183-2010:32": "d6ed3efcd9aa", "dlgs-152-1997:1-bis": "a832189efdc2", "dl-62-2026:11-bis": "0b90532c9c6a", "dl-62-2026:12": "d229396d1e1b", "dl-62-2026:13": "b8840edb2420", "dl-62-2026:14": "a628259d4bb0", "dl-62-2026:15": "c673146ef3c0", "dlgs-81-2008:2": "e8517f96227c"}
 ---
 # Lavoro tramite piattaforme digitali — mappa
 
@@ -64,10 +63,15 @@ impronte: {"dlgs-81-2015:2": "f30cf736d55b", "cc:2094": "ee64834613a4", "cpc:409
   informazioni sui sistemi automatizzati; supervisione umana; spiegazione scritta, riesame e rettifica delle decisioni
   automatizzate su account, compensi e situazione contrattuale; valutazione dei rischi dei sistemi automatizzati;
   canali di segnalazione; divieto di ritorsioni.
-- Coordinamento disposto dallo stesso decreto, dal 2 dicembre 2026 (il corpus riporta ancora il testo anteriore):
-  l'art. 2 D.Lgs. 81/2015 comprende le piattaforme di lavoro digitali; il Capo V-bis richiama le nuove definizioni e
-  regole (artt. 47-bis, 47-ter, 47-quinquies e 47-sexies D.Lgs. 81/2015); l'art. 1-bis D.Lgs. 152/1997 obbliga
-  anche le piattaforme; ai fini della sicurezza, lavoratore e datore di lavoro comprendono chi lavora mediante
+- Coordinamento disposto dallo stesso decreto, dal 2 dicembre 2026, già nel testo consolidato del D.Lgs. 81/2015:
+  l'art. 2 D.Lgs. 81/2015 comprende le piattaforme come definite dal nuovo decreto; il Capo V-bis vale fatti salvi
+  l'art. 2 D.Lgs. 81/2015, l'art. 12 D.L. 62/2026 e l'art. 5 del nuovo decreto, e la definizione di piattaforma digitale
+  comprende quelle del nuovo decreto (art. 47-bis D.Lgs. 81/2015); alle piattaforme si applicano gli obblighi
+  informativi del nuovo decreto (art. 47-ter, comma 1-bis, D.Lgs. 81/2015); divieto di discriminazione ed esclusione salva la
+  disciplina del nuovo decreto (art. 47-quinquies D.Lgs. 81/2015); dati personali trattati anche secondo il nuovo
+  decreto (art. 47-sexies D.Lgs. 81/2015).
+- Coordinamento non ancora riportato nel corpus (leggere il testo vigente in Gazzetta): l'art. 1-bis D.Lgs. 152/1997
+  obbliga anche le piattaforme; ai fini della sicurezza, lavoratore e datore di lavoro comprendono chi lavora mediante
   piattaforme digitali (art. 2 D.Lgs. 81/2008).
 
 ## Cosa cercare nel CCNL

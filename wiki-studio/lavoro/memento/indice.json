@@ -2,7 +2,7 @@
  "_meta": {
   "descrizione": "schede del memento lavoro: mappe, non fonti",
   "schede": 82,
-  "aggiornato_il": "2026-12-02"
+  "aggiornato_il": "2026-12-07"
  },
  "schede": {
   "altri-congedi": {
@@ -349,7 +349,7 @@
     "massimale_contributivo_annuo"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-11-30"
+   "verificato_il": "2026-12-07"
   },
   "conciliazione-arbitrato": {
    "titolo": "Conciliazione e arbitrato",
@@ -512,7 +512,7 @@
     "minlav:circolare:2025:6"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-11-16"
+   "verificato_il": "2026-12-07"
   },
   "contributi-omessi": {
    "titolo": "Contributi omessi e risarcimento",
@@ -1101,14 +1101,15 @@
     "l-335-1995:3",
     "dlgs-276-2003:79",
     "dlgs-152-1997:1",
-    "dlgs-152-1997:1-bis"
+    "dlgs-152-1997:1-bis",
+    "dl-62-2026:12"
    ],
    "prassi": [
     "inl:circolare:2020:7",
     "inail:circolare:2025:40"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-11-16"
+   "verificato_il": "2026-12-07"
   },
   "ferie": {
    "titolo": "Ferie",
@@ -1656,7 +1657,7 @@
     "minimale_retributivo_giornaliero"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-11-16"
+   "verificato_il": "2026-12-07"
   },
   "lavoro-notturno-festivo": {
    "titolo": "Lavoro notturno, domenicale e festivo",
@@ -1756,7 +1757,7 @@
     "inl:nota:2022:29"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-11-16"
+   "verificato_il": "2026-12-07"
   },
   "lavoro-piattaforma": {
    "titolo": "Lavoro tramite piattaforme digitali",
@@ -1812,7 +1813,7 @@
     "minimale_retributivo_giornaliero"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-11-16"
+   "verificato_il": "2026-12-07"
   },
   "lavoro-straordinario": {
    "titolo": "Lavoro straordinario",
@@ -3873,7 +3874,7 @@
     "inl:circolare:2020:7"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-11-16"
+   "verificato_il": "2026-12-07"
   },
   "superminimo-assorbimento": {
    "titolo": "Superminimo e assorbimento",
