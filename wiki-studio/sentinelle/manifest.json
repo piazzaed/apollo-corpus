@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generato_il": "2026-12-03T03:07Z",
+ "generato_il": "2026-12-07T11:55Z",
  "versione_sentinelle": 2,
  "aree": {
   "successioni": {
@@ -60,7 +60,7 @@
      "proprietario": "action"
     },
     "dati/tassi.json": {
-     "sha256": "4cf3ebaf46012fcebd6688f94ec20e61c674f97e946380418535ed1bdae0980b",
+     "sha256": "1b228b6d75f68d923276e3a65a54fd77e46187706bceefbb2dbe5ba42f84bb56",
      "byte": 315200,
      "proprietario": "action"
     },
@@ -70,7 +70,7 @@
      "proprietario": "action"
     },
     "wiki-studio/normativa/limiti-dm-110-2023.json": {
-     "sha256": "46f26c5e715bee4feda8fbe287394deb9442408fc825de1420da9cbb691ad5ac",
+     "sha256": "fe0409aea3faeb893a7c2a3cae87862195eebd5d1aebef693553b9644cbfd00d",
      "byte": 7636,
      "proprietario": "action"
     },
@@ -86,7 +86,7 @@
     }
    },
    "stato": {
-    "ultimo_giro": "2026-12-03",
+    "ultimo_giro": "2026-12-07",
     "esito": "ok",
     "da_ricontrollare": []
    }
@@ -1484,7 +1484,7 @@
      "proprietario": "action"
     },
     "wiki-studio/sentinelle/stato.json": {
-     "sha256": "4ad56991dfa741f2067e529c8841a5395f5b4f1a91b779c9ad79436f56a65836",
+     "sha256": "9ddb25add6d5653827052839b7f1cb144c9943bc2b953c0d2c4698c939c1478f",
      "byte": 801,
      "proprietario": "action"
     },
