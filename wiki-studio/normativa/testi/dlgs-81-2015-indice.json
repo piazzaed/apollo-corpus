@@ -2,9 +2,9 @@
  "_meta": {
   "codice": "dlgs-81-2015",
   "nome": "Disciplina organica dei contratti di lavoro (D.Lgs. 81/2015)",
-  "snapshot": "2026-09-23",
+  "snapshot": "2026-12-07",
   "formato": 2,
-  "consolidato_normattiva": "2026-06-28",
+  "consolidato_normattiva": "2026-12-02",
   "articoli": 66,
   "file": [
    "dlgs-81-2015.md"
@@ -307,17 +307,20 @@
     "data": "2026-06-27",
     "evento": "rp59",
     "atto_modificante": "L. 25 giugno 2026, n. 112"
+   },
+   {
+    "data": "2026-11-14",
+    "evento": "rp60",
+    "atto_modificante": "D.Lgs. 2 novembre 2026, n. 208"
    }
   ],
-  "ultima_versione": "2026-06-27",
+  "ultima_versione": "2026-11-14",
   "datazione": {
    "monoblocco": 66,
-   "api": 60,
-   "riportati": 6,
+   "api": 6,
+   "riportati": 60,
    "ignota": 0,
-   "stima_anteriore": 48,
-   "stima_posteriore": 1,
-   "chiamate": 60,
+   "chiamate": 6,
    "fonte": "API Open Data normattiva (articoloDataInizioVigenza), validata sul testo"
   }
  },
@@ -332,9 +335,9 @@
   "2": {
    "file": "dlgs-81-2015.md",
    "rubrica": "Collaborazioni organizzate dal committente",
-   "vigore_da": "2023-02-28",
+   "vigore_da": "2026-12-02",
    "datazione": "api",
-   "h": "296ba6d345fa"
+   "h": "12c5f97e5714"
   },
   "2-bis": {
    "file": "dlgs-81-2015.md",
@@ -668,16 +671,16 @@
   "47-bis": {
    "file": "dlgs-81-2015.md",
    "rubrica": "Scopo, oggetto e ambito di applicazione",
-   "vigore_da": "2026-06-28",
+   "vigore_da": "2026-12-02",
    "datazione": "api",
-   "h": "148a82ea3189"
+   "h": "418fcb6dc801"
   },
   "47-ter": {
    "file": "dlgs-81-2015.md",
    "rubrica": "Forma contrattuale e informazioni",
-   "vigore_da": "2022-08-13",
+   "vigore_da": "2026-12-02",
    "datazione": "api",
-   "h": "24b815b1f577"
+   "h": "906b5956f706"
   },
   "47-quater": {
    "file": "dlgs-81-2015.md",
@@ -689,16 +692,16 @@
   "47-quinquies": {
    "file": "dlgs-81-2015.md",
    "rubrica": "Divieto di discriminazione",
-   "vigore_da": "2019-11-03",
+   "vigore_da": "2026-12-02",
    "datazione": "api",
-   "h": "6b48df44513d"
+   "h": "917f8d4d1b1f"
   },
   "47-sexies": {
    "file": "dlgs-81-2015.md",
    "rubrica": "Protezione dei dati personali",
-   "vigore_da": "2019-11-03",
+   "vigore_da": "2026-12-02",
    "datazione": "api",
-   "h": "78f1c948ea94"
+   "h": "9b73c9960d06"
   },
   "47-septies": {
    "file": "dlgs-81-2015.md",
@@ -710,9 +713,9 @@
   "47-octies": {
    "file": "dlgs-81-2015.md",
    "rubrica": "Osservatorio",
-   "vigore_da": "2019-11-03",
+   "vigore_da": "2026-12-02",
    "datazione": "api",
-   "h": "cf51d15fdb3c"
+   "h": "984173900e69"
   },
   "48": {
    "file": "dlgs-81-2015.md",

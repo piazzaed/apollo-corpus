@@ -1,11 +1,22 @@
 # Changelog automatico del corpus normativo
 
-<!-- generato da scripts/corpus_diff.py il 2026-11-30 · 682 modifiche · file di DATI, non si modifica a mano -->
+<!-- generato da scripts/corpus_diff.py il 2026-12-07 · 688 modifiche · file di DATI, non si modifica a mano -->
 
 > Differenze rilevate fra snapshot successivi degli atti del corpus locale (`codici.json`), articolo per
 > articolo. **Non è una fonte**: dice che un articolo è cambiato fra due date e per quale atto (dal
 > lifecycle dell'export Akoma Ntoso di normattiva). Il Livello 0 lo usa come trappola con gate
 > intertemporale; la Sentinella come drift-report già pronto; il testo si legge sempre sul primario datato.
+
+## Disciplina organica dei contratti di lavoro (D.Lgs. 81/2015) (`dlgs-81-2015`)
+
+| articolo | tipo | vigore_da prima → dopo | atto modificante | snapshot |
+|---|---|---|---|---|
+| Art. 47-octies — Osservatorio | modificato | 2019-11-03 → 2026-12-02 | D.Lgs. 2 novembre 2026, n. 208 | 2026-09-23 → 2026-12-07 |
+| Art. 47-sexies — Protezione dei dati personali | modificato | 2019-11-03 → 2026-12-02 | D.Lgs. 2 novembre 2026, n. 208 | 2026-09-23 → 2026-12-07 |
+| Art. 47-quinquies — Divieto di discriminazione | modificato | 2019-11-03 → 2026-12-02 | D.Lgs. 2 novembre 2026, n. 208 | 2026-09-23 → 2026-12-07 |
+| Art. 47-ter — Forma contrattuale e informazioni | modificato | 2022-08-13 → 2026-12-02 | D.Lgs. 2 novembre 2026, n. 208 | 2026-09-23 → 2026-12-07 |
+| Art. 47-bis — Scopo, oggetto e ambito di applicazione | modificato | 2026-06-28 → 2026-12-02 | D.Lgs. 2 novembre 2026, n. 208 | 2026-09-23 → 2026-12-07 |
+| Art. 2 — Collaborazioni organizzate dal committente | modificato | 2023-02-28 → 2026-12-02 | D.Lgs. 2 novembre 2026, n. 208 | 2026-09-23 → 2026-12-07 |
 
 ## Codice dell'ambiente (D.Lgs. 152/2006) (`dlgs-152-2006`)
 
