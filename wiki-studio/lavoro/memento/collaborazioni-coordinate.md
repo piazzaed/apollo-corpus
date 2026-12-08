@@ -8,8 +8,8 @@ norme: ["cpc:409", "l-81-2017:15", "cpc:413", "dlgs-81-2015:2", "dlgs-81-2015:52
 prassi: ["inps:circolare:2026:8", "inps:circolare:2022:3", "inps:messaggio:2026:1129", "inl:circolare:2020:7", "inps:messaggio:2026:3575"]
 numeri: ["massimale_contributivo_annuo"]
 stato: "verificata"
-verificato_il: "2026-12-07"
-corpus_al: "2026-12-07T11:49Z"
+verificato_il: "2026-12-08"
+corpus_al: "2026-12-07T11:53Z"
 impronte: {"cpc:409": "1d89895ecc22", "l-81-2017:15": "35134f22b20d", "cpc:413": "289b0fa488e6", "dlgs-81-2015:2": "a365bd3d64fa", "dlgs-81-2015:52": "99edf8067b38", "l-81-2017:1": "e327184b3f21", "l-81-2017:3": "f3b8f5bd5a78", "l-81-2017:14": "0f398459f83c", "l-81-2017:8": "a2367ce73738", "dlgs-151-2001:64": "a0f1d410cdf4", "dlgs-104-2022:1": "47ae561b3fb0", "l-335-1995:2": "19bb6551edac", "dlgs-22-2015:15": "53e510742686", "dlgs-38-2000:5": "8c0f0189f48a", "dlgs-81-2008:3": "8b702f787fb8", "l-183-2010:32": "d6ed3efcd9aa", "l-604-1966:6": "c33ff551d5f6", "cc:2113": "5151b805b4dc", "cc:2948": "bc6f9787a72a", "l-335-1995:3": "8b17222b970a", "dpr-1124-1965:52": "66045b00692b", "cc:2094": "ee64834613a4", "dlgs-152-1997:1": "494387466111", "dlgs-152-1997:1-bis": "a832189efdc2"}
 ---
 # Collaborazioni coordinate e continuative — mappa

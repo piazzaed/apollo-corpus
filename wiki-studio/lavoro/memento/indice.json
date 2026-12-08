@@ -2,7 +2,7 @@
  "_meta": {
   "descrizione": "schede del memento lavoro: mappe, non fonti",
   "schede": 82,
-  "aggiornato_il": "2026-12-07"
+  "aggiornato_il": "2026-12-08"
  },
  "schede": {
   "altri-congedi": {
@@ -349,7 +349,7 @@
     "massimale_contributivo_annuo"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-12-07"
+   "verificato_il": "2026-12-08"
   },
   "conciliazione-arbitrato": {
    "titolo": "Conciliazione e arbitrato",
@@ -1109,7 +1109,7 @@
     "inail:circolare:2025:40"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-12-07"
+   "verificato_il": "2026-12-08"
   },
   "ferie": {
    "titolo": "Ferie",
@@ -1657,7 +1657,7 @@
     "minimale_retributivo_giornaliero"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-12-07"
+   "verificato_il": "2026-12-08"
   },
   "lavoro-notturno-festivo": {
    "titolo": "Lavoro notturno, domenicale e festivo",
@@ -1757,7 +1757,7 @@
     "inl:nota:2022:29"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-12-07"
+   "verificato_il": "2026-12-08"
   },
   "lavoro-piattaforma": {
    "titolo": "Lavoro tramite piattaforme digitali",
@@ -1813,7 +1813,7 @@
     "minimale_retributivo_giornaliero"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-12-07"
+   "verificato_il": "2026-12-08"
   },
   "lavoro-straordinario": {
    "titolo": "Lavoro straordinario",
@@ -3874,7 +3874,7 @@
     "inl:circolare:2020:7"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-12-07"
+   "verificato_il": "2026-12-08"
   },
   "superminimo-assorbimento": {
    "titolo": "Superminimo e assorbimento",

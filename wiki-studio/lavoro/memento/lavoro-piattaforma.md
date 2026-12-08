@@ -8,8 +8,8 @@ norme: ["dlgs-81-2015:2", "cc:2094", "cpc:409", "dlgs-81-2015:47-bis", "dlgs-81-
 prassi: ["inl:circolare:2020:7", "inail:circolare:2025:40", "minlav:interpello:2026:1"]
 numeri: ["minimale_retributivo_giornaliero"]
 stato: "verificata"
-verificato_il: "2026-12-07"
-corpus_al: "2026-12-07T11:49Z"
+verificato_il: "2026-12-08"
+corpus_al: "2026-12-07T11:53Z"
 impronte: {"dlgs-81-2015:2": "a365bd3d64fa", "cc:2094": "ee64834613a4", "cpc:409": "1d89895ecc22", "dlgs-81-2015:47-bis": "bb454a375b66", "dlgs-81-2015:47-ter": "159a182c7398", "dlgs-81-2015:47-quater": "59cb14c53ecb", "dlgs-81-2015:47-quinquies": "641d91ddc0aa", "dlgs-81-2015:47-sexies": "6ec0da27635d", "dlgs-81-2015:47-septies": "d9e723d6e6e5", "dlgs-81-2015:13": "03f2c72e3efb", "dlgs-104-2022:1": "47ae561b3fb0", "l-300-1970:4": "830124320e4a", "l-300-1970:28": "0e7fb5c75781", "dpr-1124-1965:52": "66045b00692b", "l-604-1966:6": "c33ff551d5f6", "l-183-2010:32": "d6ed3efcd9aa", "dlgs-152-1997:1-bis": "a832189efdc2", "dl-62-2026:11-bis": "0b90532c9c6a", "dl-62-2026:12": "d229396d1e1b", "dl-62-2026:13": "b8840edb2420", "dl-62-2026:14": "a628259d4bb0", "dl-62-2026:15": "c673146ef3c0", "dlgs-81-2008:2": "e8517f96227c"}
 ---
 # Lavoro tramite piattaforme digitali — mappa

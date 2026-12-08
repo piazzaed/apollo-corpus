@@ -8,8 +8,8 @@ norme: ["dlgs-81-2015:2", "cc:2094", "cpc:409", "dlgs-276-2003:76", "dlgs-276-20
 prassi: ["inl:circolare:2020:7", "inail:circolare:2025:40"]
 numeri: []
 stato: "verificata"
-verificato_il: "2026-12-07"
-corpus_al: "2026-12-07T11:49Z"
+verificato_il: "2026-12-08"
+corpus_al: "2026-12-07T11:53Z"
 impronte: {"dlgs-81-2015:2": "a365bd3d64fa", "cc:2094": "ee64834613a4", "cpc:409": "1d89895ecc22", "dlgs-276-2003:76": "86b8e9fe9796", "dlgs-276-2003:80": "394a15c8b1f3", "dlgs-104-2022:1": "47ae561b3fb0", "dlgs-81-2008:3": "8b702f787fb8", "dlgs-81-2015:47-bis": "bb454a375b66", "dlgs-124-2004:12": "c30c902ae95a", "l-604-1966:6": "c33ff551d5f6", "l-183-2010:32": "d6ed3efcd9aa", "cc:2113": "5151b805b4dc", "cc:2948": "bc6f9787a72a", "l-335-1995:3": "8b17222b970a", "dlgs-276-2003:79": "53ad41b5d229", "dlgs-152-1997:1": "494387466111", "dlgs-152-1997:1-bis": "a832189efdc2", "dl-62-2026:12": "d229396d1e1b"}
 ---
 # Collaborazioni etero-organizzate — mappa
