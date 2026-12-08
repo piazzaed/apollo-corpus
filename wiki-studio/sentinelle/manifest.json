@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generato_il": "2026-12-07T12:04Z",
+ "generato_il": "2026-12-08T17:14Z",
  "versione_sentinelle": 2,
  "aree": {
   "successioni": {
@@ -86,7 +86,7 @@
     }
    },
    "stato": {
-    "ultimo_giro": "2026-12-07",
+    "ultimo_giro": "2026-12-08",
     "esito": "ok",
     "da_ricontrollare": []
    }
@@ -1489,7 +1489,7 @@
      "proprietario": "action"
     },
     "wiki-studio/sentinelle/stato.json": {
-     "sha256": "5aa8a62346d217bc2f0f2a7a5c2976be0d0909495c41e84ec6837a85e4e57ded",
+     "sha256": "15a9ec094eaee0c5ab5e34c7211019879de3690398bec9726841d85aa5d255d7",
      "byte": 801,
      "proprietario": "action"
     },
