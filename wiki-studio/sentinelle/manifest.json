@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generato_il": "2026-12-08T17:14Z",
+ "generato_il": "2026-12-08T17:26Z",
  "versione_sentinelle": 2,
  "aree": {
   "successioni": {
@@ -94,13 +94,13 @@
   "normativa": {
    "file": {
     "wiki-studio/normativa/changelog-riforme.md": {
-     "sha256": "81c52ce2b042960bbc86aaf2283ec970bf22fa00af5845f0279e22a28c4d709c",
-     "byte": 87530,
+     "sha256": "7a7487797ced18a3223bb6a6aff041b0973ad7ec3db903c87a6f4727932e4c43",
+     "byte": 87987,
      "proprietario": "action"
     },
     "wiki-studio/normativa/changelog-riforme.meta.json": {
-     "sha256": "fe970f1677447cf00b760d4b164a1efc56ae93ed1cf93c6ffa47f18197afa5ba",
-     "byte": 49688,
+     "sha256": "b4eb4a91f606814f0d386277037dc2bafe5783f86167c6a70cbc9db93225aabf",
+     "byte": 50032,
      "proprietario": "action"
     },
     "wiki-studio/normativa/drift-reports/2026-10-11.md": {
@@ -243,9 +243,14 @@
      "byte": 13063,
      "proprietario": "action"
     },
+    "wiki-studio/normativa/drift-reports/2026-12-08.md": {
+     "sha256": "595ac6339e082312d2d1c901bb5bea6cfb8fbfe7c480ede57737c7b09cb9e146",
+     "byte": 10899,
+     "proprietario": "action"
+    },
     "wiki-studio/normativa/sentinella-debito.json": {
-     "sha256": "404a45490e3bb9f9629aef457887d64769d3385b6f85a0a6c49d192218680682",
-     "byte": 137820,
+     "sha256": "a51bde464be781dfbedcb0895301d26d382fe0ca504f89e9deb3db03748ba205",
+     "byte": 139226,
      "proprietario": "action"
     },
     "wiki-studio/normativa/stato-orientamenti.md": {
@@ -260,9 +265,10 @@
     }
    },
    "stato": {
-    "ultimo_giro": "2026-12-07",
+    "ultimo_giro": "2026-12-08",
     "esito": "ok",
     "da_ricontrollare": [
+     "ccii",
      "immigrazione_37_2025",
      "imposta_successione_donazione",
      "paesi_origine_sicuri",
@@ -1489,8 +1495,8 @@
      "proprietario": "action"
     },
     "wiki-studio/sentinelle/stato.json": {
-     "sha256": "15a9ec094eaee0c5ab5e34c7211019879de3690398bec9726841d85aa5d255d7",
-     "byte": 801,
+     "sha256": "7e1773ce8386c1f15709448e61f2b1fc16ed736e4cde14b2eb76108ba601d74f",
+     "byte": 813,
      "proprietario": "action"
     },
     "wiki-studio/sentinelle/successioni.json": {
