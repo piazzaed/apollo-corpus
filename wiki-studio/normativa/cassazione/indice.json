@@ -17,7 +17,7 @@
    "OI": "Ordinanza Interlocutoria",
    "S": "Sentenza"
   },
-  "verificato_il": "2026-11-25"
+  "verificato_il": "2026-12-12"
  },
  "anni": {
   "2021": {
@@ -48,13 +48,13 @@
    "aggiornato_il": "2026-09-25",
    "righe": 35009,
    "sha256": "a35ac761b59792edd6627a048123d894bf9aca16b6b2ce4ba2aa9ad0e160cb36",
-   "verificato_il": "2026-11-25"
+   "verificato_il": "2026-12-12"
   },
   "2026": {
-   "aggiornato_il": "2026-11-25",
-   "righe": 29655,
-   "sha256": "dd070ec8b0455f36005d3b291906040e134913ea358216ff4f847c9b9b8a6472",
-   "verificato_il": "2026-11-25"
+   "aggiornato_il": "2026-12-12",
+   "righe": 31516,
+   "sha256": "1b48fa6ce5184b5de3157ba5a50013b63b6eb154c0f8992fd103eb3271e36194",
+   "verificato_il": "2026-12-12"
   }
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generato_il": "2026-12-08T17:13Z",
+ "generato_il": "2026-12-12T15:21Z",
  "formato_indice": 2,
  "repo": "piazzaed/apollo-corpus",
  "fonti": {
@@ -3770,7 +3770,7 @@
  "cassazione": {
   "file": {
    "indice.json": {
-    "sha256": "0c87e00105bb9598897352e28c1bebbdb34ea18dbb729661cc5a22d5d20e8156",
+    "sha256": "f965661ed40e084762db5ca3bdfff2101a163b2acb9af75bf924ca4efc6caa34",
     "byte": 1533
    },
    "snciv-2021.tsv.gz": {
@@ -3794,8 +3794,8 @@
     "byte": 215786
    },
    "snciv-2026.tsv.gz": {
-    "sha256": "dd070ec8b0455f36005d3b291906040e134913ea358216ff4f847c9b9b8a6472",
-    "byte": 186282
+    "sha256": "1b48fa6ce5184b5de3157ba5a50013b63b6eb154c0f8992fd103eb3271e36194",
+    "byte": 197301
    }
   },
   "colonne": [
@@ -3815,6 +3815,6 @@
    "OI": "Ordinanza Interlocutoria",
    "S": "Sentenza"
   },
-  "verificato_il": "2026-11-25"
+  "verificato_il": "2026-12-12"
  }
 }
