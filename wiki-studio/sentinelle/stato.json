@@ -1,13 +1,15 @@
 {
  "_meta": {
   "descrizione": "Stato dell'ultimo giro delle sentinelle automatiche (GitHub Action «sentinelle» del corpus pubblico), per area.",
-  "aggiornato_il": "2026-12-09T17:24Z"
+  "aggiornato_il": "2026-12-14T17:49Z"
  },
  "aree": {
   "dati": {
-   "ultimo_giro": "2026-12-09",
+   "ultimo_giro": "2026-12-14",
    "esito": "ok",
-   "da_ricontrollare": []
+   "da_ricontrollare": [
+    "dati:competenza-materia-gdp.json"
+   ]
   },
   "normativa": {
    "ultimo_giro": "2026-12-09",
