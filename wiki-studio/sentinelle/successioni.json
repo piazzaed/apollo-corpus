@@ -2,11 +2,13 @@
  "_meta": {
   "descrizione": "Esito dell'ultimo giro della sentinella delle successioni (Action «sentinelle» del corpus). Il gate di freschezza del plugin vale come data di controllo se l'esito non è «parziale»."
  },
- "verificato_il": "2026-12-09",
- "ultimo_giro": "2026-12-09",
+ "verificato_il": "2026-12-14",
+ "ultimo_giro": "2026-12-14",
  "esito": "invariato",
  "deas_versione": "2.25s",
- "claude_il": "2026-12-02",
+ "claude_il": "2026-12-14",
  "novita": 0,
- "segnali": []
+ "segnali": [
+  "Testo unico imposta sulle successioni e donazioni (D.Lgs. 346/1990) art. 53 modificato (atto modificante: n.d.)"
+ ]
 }
