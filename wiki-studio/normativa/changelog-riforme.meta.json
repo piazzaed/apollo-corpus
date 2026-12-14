@@ -87,11 +87,11 @@
     "concordato"
    ],
    "estremi": "14/2019",
-   "verificato_il": "2026-06-17",
-   "prossima_verifica": "2027-06-17",
+   "verificato_il": "2026-12-14",
+   "prossima_verifica": "2027-12-14",
    "volatilita": "media",
    "fonte_primaria_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14",
-   "stato": "da_ricontrollare",
+   "stato": "congelato",
    "vigente_da": "2022-07-15",
    "vigente_a": null,
    "nota": "Procedure aperte prima del 2022-07-15 seguono il R.D. 267/1942 (regime transitorio).",
@@ -103,7 +103,8 @@
      "verificato_il": "2026-12-08"
     }
    ],
-   "ultimo_controllo_sentinelle": "sentinelle (Action del corpus), 2026-12-09: Nessun atto nuovo dopo la L. 218/2026 (art. 2-quinquies D.L. 168/2026, già rilevato: tra l'altro nuovo art. 272 co. 3-ter sull'unica autovettura del debitore): la scheda del CCII resta al 27/11/2026. La modifica resta da recepire. (https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14)"
+   "ultimo_controllo_sentinelle": "sentinelle (Action del corpus), 2026-12-09: Nessun atto nuovo dopo la L. 218/2026 (art. 2-quinquies D.L. 168/2026, già rilevato: tra l'altro nuovo art. 272 co. 3-ter sull'unica autovettura del debitore): la scheda del CCII resta al 27/11/2026. La modifica resta da recepire. (https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14)",
+   "recepita_il": "2026-12-14"
   },
   {
    "voce_id": "terzo_correttivo_ccii",
