@@ -1,6 +1,6 @@
 # Testo unico imposta sulle successioni e donazioni (D.Lgs. 346/1990) — Testo unico imposta sulle successioni e donazioni (D.Lgs. 346/1990)
 
-<!-- codice: tus · snapshot: 2026-11-02 · consolidato-normattiva: 2026-08-12 · fonte: normattiva caricaAKN (urn:nir:stato:decreto.legislativo:1990-10-31;346) -->
+<!-- codice: tus · snapshot: 2026-12-14 · consolidato-normattiva: 2026-08-12 · fonte: normattiva caricaAKN (urn:nir:stato:decreto.legislativo:1990-10-31;346) -->
 
 > **File di DATI, generato da macchina** (`scripts/codice_locale.py`): testo
 > ufficiale normattiva, letterale, con la data di vigenza di ciascun articolo.
@@ -918,12 +918,13 @@ Il D.Lgs. 18 settembre 2024, n. 139, ha disposto (con l'art. 9, comma 3) che "Le
 ### Art. 53 — Altre violazioni
 <!-- vigore_da: 2024-06-29 -->
 
-1. L'erede o il legatario, al quale sono stati devoluti beni culturali, e' punito, nei casi previsti nell'articolo 13, comma 4, con la sanzione amministrativa ((pari all'ottanta)) per cento dell'imposta o della maggiore imposta dovuta ai sensi dell'articolo 32 o dell'articolo 25, in dipendenza della inclusione dei beni nell'attivo ereditario o della esclusione della riduzione d'imposta di cui all'articolo 25, comma 2. ((48))
+1. L'erede o il legatario, al quale sono stati devoluti beni culturali, e' punito, nei casi previsti nell'articolo 13, comma 4, con la sanzione amministrativa ((pari all'ottanta)) per cento dell'imposta o della maggiore imposta dovuta ai sensi dell'articolo 32 o dell'articolo 35, in dipendenza della inclusione dei beni nell'attivo ereditario o della esclusione della riduzione d'imposta di cui all'articolo 25, comma 2. ((48))
 2. Chi viola i divieti stabiliti dall'articolo 48, commi da 2 a 4, o non adempie all'obbligo di cui al comma 5 dello stesso articolo, e' punito con la sazione amministrativa ((pari all'ottanta)) percento dell'imposta o della maggior imposta dovuta in relazione ai beni e ai diritti ai quali si riferisce la violazione. ((48))
 3. In caso di violazione delle disposizioni di cui all'articolo 48, comma 6, i soggetti ivi indicati ovvero quelli indicati nel successivo comma 7, nonche' i concedenti o i depositari, sono puniti con la sanzione amministrativa da ((euro 250 a euro 2000)), del pari applicabile a chi:
 a) non ottempera alle richieste dell'ufficio o comunica dati incompleti o infedeli;
 b) dichiara di non possedere, rifiuta di esibire o sottrae all'ispezione documenti o scritture, ancorche' non obbligatori, dei quali risulti con certezza l'esistenza;
-c) rifiuta di sottoscrivere l'attestazione di cui all'articolo 23, comma 3, di consegnare agli obbligati alla dichiarazione i titoli delle passivita' o non permette che ne sia fatta copia autentica, di autentiche di cui all'articolo 23 e all'articolo 30, comma 1. ((48)) 4. La sanzione indicata nei commi 2 e 3 e' raddoppiata per la violazione di obblighi o di divieti posti a carico di pubblici ufficiali o di pubblici impiegati, ovvero di banche, societa' di credito o di intermediazione o dell'Ente poste italiane. ((PERIODO SOPPRESSO DAL D.LGS. 14 GIUGNO 2024, N. 87)). ((48))
+c) rifiuta di sottoscrivere l'attestazione di cui all'articolo 23, comma 3, di consegnare agli obbligati alla dichiarazione i titoli delle passivita' o non permette che ne sia fatta copia autentica, di consegnare o di rilasciare agli stessi gli estratti e le copie autentiche di cui all'articolo 23 e all'articolo 30, comma 1. ((48)).
+4. La sanzione indicata nei commi 2 e 3 e' raddoppiata per la violazione di obblighi o di divieti posti a carico di pubblici ufficiali o di pubblici impiegati, ovvero di banche, societa' di credito o di intermediazione o dell'Ente poste italiane. ((PERIODO SOPPRESSO DAL D.LGS. 14 GIUGNO 2024, N. 87)). ((48))
 
 --------------
 AGGIORNAMENTO (48)

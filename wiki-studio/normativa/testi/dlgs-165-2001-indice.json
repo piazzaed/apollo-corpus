@@ -2,7 +2,7 @@
  "_meta": {
   "codice": "dlgs-165-2001",
   "nome": "Testo unico del pubblico impiego (D.Lgs. 165/2001)",
-  "snapshot": "2026-10-23",
+  "snapshot": "2026-12-14",
   "formato": 2,
   "consolidato_normattiva": "2026-10-07",
   "articoli": 106,
@@ -962,12 +962,11 @@
   "ultima_versione": "2026-10-06",
   "datazione": {
    "monoblocco": 106,
-   "api": 3,
-   "riportati": 101,
+   "api": 1,
+   "riportati": 103,
    "ignota": 2,
    "testo_diverso": 2,
-   "stima_anteriore": 2,
-   "chiamate": 5,
+   "chiamate": 3,
    "fonte": "API Open Data normattiva (articoloDataInizioVigenza), validata sul testo"
   }
  },
@@ -1229,7 +1228,7 @@
    "rubrica": "Passaggio diretto di personale tra amministrazioni diverse (Art. 33 del d. lgs n. 29 del 1993, come sostituito prima dall'art. 13 del d.lgs n. 470 del 1993 e poi dall'art. 18 del d.lgs n. 80 del 1998 e successivamente modificato dall'art.20, comma 2 della Legge n.488 del 1999)",
    "vigore_da": "2025-05-14",
    "datazione": "api",
-   "h": "faaede8b7787"
+   "h": "6869d5ad7a3c"
   },
   "31": {
    "file": "dlgs-165-2001.md",

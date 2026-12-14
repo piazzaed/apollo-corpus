@@ -2,9 +2,9 @@
  "_meta": {
   "codice": "dlgs-25-2008",
   "nome": "Procedure per il riconoscimento della protezione internazionale (D.Lgs. 25/2008)",
-  "snapshot": "2026-09-23",
+  "snapshot": "2026-12-14",
   "formato": 2,
-  "consolidato_normattiva": "2026-07-16",
+  "consolidato_normattiva": "2026-11-28",
   "articoli": 55,
   "file": [
    "dlgs-25-2008.md"
@@ -157,17 +157,26 @@
     "data": "2026-07-01",
     "evento": "rp28",
     "atto_modificante": "D.Lgs. 12 giugno 2026, n. 115"
+   },
+   {
+    "data": "2026-09-29",
+    "evento": "rp29",
+    "atto_modificante": "D.L. 29 settembre 2026, n. 168"
+   },
+   {
+    "data": "2026-11-27",
+    "evento": "rp30",
+    "atto_modificante": "L. 27 novembre 2026, n. 218"
    }
   ],
-  "ultima_versione": "2026-07-01",
+  "ultima_versione": "2026-11-27",
   "datazione": {
    "monoblocco": 55,
-   "api": 46,
-   "riportati": 7,
+   "api": 3,
+   "riportati": 50,
    "ignota": 2,
    "testo_diverso": 2,
-   "stima_anteriore": 13,
-   "chiamate": 48,
+   "chiamate": 5,
    "fonte": "API Open Data normattiva (articoloDataInizioVigenza), validata sul testo"
   }
  },
@@ -371,9 +380,9 @@
   "26": {
    "file": "dlgs-25-2008.md",
    "rubrica": "Presentazione della domanda di protezione internazionale",
-   "vigore_da": "2026-06-12",
+   "vigore_da": "2026-11-28",
    "datazione": "api",
-   "h": "437e2bc86655"
+   "h": "1e283fd6c777"
   },
   "26-bis": {
    "file": "dlgs-25-2008.md",
@@ -385,9 +394,9 @@
   "26-ter": {
    "file": "dlgs-25-2008.md",
    "rubrica": "Formalizzazione della domanda di protezione internazionale",
-   "vigore_da": "2026-06-12",
+   "vigore_da": "2026-11-28",
    "datazione": "api",
-   "h": "222ca79c7279"
+   "h": "2e221b18ba48"
   },
   "27": {
    "file": "dlgs-25-2008.md",
@@ -399,9 +408,9 @@
   "28": {
    "file": "dlgs-25-2008.md",
    "rubrica": "Esame prioritario",
-   "vigore_da": "2026-06-12",
+   "vigore_da": "2026-11-28",
    "datazione": "api",
-   "h": "a2dc1fe5f930"
+   "h": "4c13374dab40"
   },
   "28-bis": {
    "file": "dlgs-25-2008.md",

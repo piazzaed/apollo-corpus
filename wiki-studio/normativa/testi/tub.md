@@ -1,6 +1,6 @@
 # Testo unico bancario (D.Lgs. 385/1993) — Testo unico bancario (D.Lgs. 385/1993)
 
-<!-- codice: tub · snapshot: 2026-11-02 · consolidato-normattiva: 2026-10-30 · fonte: normattiva caricaAKN (urn:nir:stato:decreto.legislativo:1993-09-01;385) -->
+<!-- codice: tub · snapshot: 2026-12-14 · consolidato-normattiva: 2026-10-30 · fonte: normattiva caricaAKN (urn:nir:stato:decreto.legislativo:1993-09-01;385) -->
 
 > **File di DATI, generato da macchina** (`scripts/codice_locale.py`): testo
 > ufficiale normattiva, letterale, con la data di vigenza di ciascun articolo.
@@ -6351,7 +6351,7 @@ b) se il rimborso anticipato riguarda un contratto di apertura di credito;
 c) se il rimborso anticipato ha luogo in un periodo in cui non si applica un tasso di interesse espresso da una percentuale specifica fissa predeterminata nel contratto;
 
 d) se l'importo rimborsato anticipatamente corrisponde all'intero debito residuo ed e' pari o inferiore a 10.000 euro.
-(94) (106) (107)
+(94) (106) (109)
 
 ---------------
 AGGIORNAMENTO (94)
@@ -6362,10 +6362,10 @@ AGGIORNAMENTO (106)
 
 Successivamente la Corte Costituzionale, con sentenza 8 novembre - 22 dicembre 2022, n. 263 (in G.U. 1ª s.s. 28/12/2022, n. 52) ha dichiarato l'illegittimita' costituzionale dell'art. 11-octies, comma 2, del D.L. 25 maggio 2021, n. 73, convertito con modificazioni dalla L. 23 luglio 2021, n. 106, (che ha modificato il presente articolo) "limitatamente alle parole «e le norme secondarie contenute nelle disposizioni di trasparenza e di vigilanza della Banca d'Italia»".
 --------------
-AGGIORNAMENTO (107)
+AGGIORNAMENTO (109)
 
-Il D.L. 25 maggio 2021, n. 73, convertito con modificazioni dalla L. 23 luglio 2021, n. 106, come modificato dal D.L. 13 giugno 2023, n. 69, convertito con modificazioni dalla L. 10 agosto 2023, n. 103, ha disposto (con l'art. 11-octies, comma 2) che "L'articolo 125-sexies del testo unico delle leggi in materia bancaria e creditizia, di cui al decreto legislativo 1° settembre 1993, n. 385, come sostituito dal comma 1, lettera c), del presente articolo, si applica ai contratti sottoscritti successivamente alla data di entrata in vigore della legge di conversione del presente decreto.
-Nel rispetto del diritto dell'Unione europea, come interpretato dalle pronunce della Corte di giustizia dell'Unione europea, in caso di estinzioni anticipate dei contratti sottoscritti prima della data di entrata in vigore della legge di conversione del presente decreto continuano ad applicarsi, fatte salve le disposizioni del codice civile in materia di indebito oggettivo e di arricchimento senza causa, le disposizioni dell'articolo 125-sexies del testo unico di cui al decreto legislativo 1° settembre 1993, n. 385, vigenti alla data della sottoscrizione dei contratti; non sono comunque soggetti a riduzione le imposte e i costi sostenuti per la conclusione dei medesimi contratti. Ove non sia diversamente indicato dalle parti, la riduzione del costo totale del credito avviene in conformita' al criterio del costo ammortizzato".
+Il D.L. 25 maggio 2021, n. 73, convertito con modificazioni dalla L. 23 luglio 2021, n. 106, come modificato dal D.L. 10 agosto 2023, n. 104, ha disposto (con l'art. 11-octies, comma 2) che "L'articolo 125-sexies del testo unico delle leggi in materia bancaria e creditizia, di cui al decreto legislativo 1° settembre 1993, n. 385, come sostituito dal comma 1, lettera c), del presente articolo, si applica ai contratti sottoscritti successivamente alla data di entrata in vigore della legge di conversione del presente decreto.
+Nel rispetto del diritto dell'Unione europea, come interpretato dalle pronunce della Corte di Giustizia dell'Unione europea, in caso di estinzioni anticipate dei contratti sottoscritti prima della data di entrata in vigore della legge di conversione del presente decreto continuano ad applicarsi, fatte salve le disposizioni del codice civile in materia di indebito oggettivo e di arricchimento senza causa, le disposizioni dell'articolo 125-sexies del testo unico delle leggi in materia bancaria e creditizia di cui al decreto legislativo 1° settembre 1993, n. 385, vigenti alla data della sottoscrizione dei contratti; non sono comunque soggette a riduzione le imposte".
 ---------------
 AGGIORNAMENTO (120)
 

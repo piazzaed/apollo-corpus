@@ -1,11 +1,56 @@
 # Changelog automatico del corpus normativo
 
-<!-- generato da scripts/corpus_diff.py il 2026-12-07 · 688 modifiche · file di DATI, non si modifica a mano -->
+<!-- generato da scripts/corpus_diff.py il 2026-12-14 · 700 modifiche · file di DATI, non si modifica a mano -->
 
 > Differenze rilevate fra snapshot successivi degli atti del corpus locale (`codici.json`), articolo per
 > articolo. **Non è una fonte**: dice che un articolo è cambiato fra due date e per quale atto (dal
 > lifecycle dell'export Akoma Ntoso di normattiva). Il Livello 0 lo usa come trappola con gate
 > intertemporale; la Sentinella come drift-report già pronto; il testo si legge sempre sul primario datato.
+
+## Testo unico imposta sulle successioni e donazioni (D.Lgs. 346/1990) (`tus`)
+
+| articolo | tipo | vigore_da prima → dopo | atto modificante | snapshot |
+|---|---|---|---|---|
+| Art. 53 — Altre violazioni | modificato | 2024-06-29 → 2024-06-29 | non indicato nell’AKN | 2026-11-02 → 2026-12-14 |
+| Art. 15 — Aziende, navi e aeromoboli | modificato | 2024-10-03 → 2024-10-03 | non indicato nell’AKN | 2026-09-23 → 2026-11-02 |
+
+## Testo unico bancario (D.Lgs. 385/1993) (`tub`)
+
+| articolo | tipo | vigore_da prima → dopo | atto modificante | snapshot |
+|---|---|---|---|---|
+| Art. 125-sexies — Rimborso anticipato | note | 2026-01-10 → 2026-01-10 | non indicato nell’AKN | 2026-11-02 → 2026-12-14 |
+| Art. 145-ter — Comunicazione all'ABE e all'ESAP sulle sanzioni applicate | modificato | 2015-06-27 → 2026-10-30 | D.Lgs. 25 settembre 2026, n. 184 | 2026-09-23 → 2026-11-02 |
+| Art. 1 — Definizioni | modificato | 2026-01-09 → 2026-10-30 | D.Lgs. 25 settembre 2026, n. 184 | 2026-09-23 → 2026-11-02 |
+
+## Procedure per il riconoscimento della protezione internazionale (D.Lgs. 25/2008) (`dlgs-25-2008`)
+
+| articolo | tipo | vigore_da prima → dopo | atto modificante | snapshot |
+|---|---|---|---|---|
+| Art. 28 — Esame prioritario | modificato | 2026-06-12 → 2026-11-28 | D.L. 29 settembre 2026, n. 168; L. 27 novembre 2026, n. 218 | 2026-09-23 → 2026-12-14 |
+| Art. 26-ter — Formalizzazione della domanda di protezione internazionale | modificato | 2026-06-12 → 2026-11-28 | D.L. 29 settembre 2026, n. 168; L. 27 novembre 2026, n. 218 | 2026-09-23 → 2026-12-14 |
+| Art. 26 — Presentazione della domanda di protezione internazionale | modificato | 2026-06-12 → 2026-11-28 | D.L. 29 settembre 2026, n. 168; L. 27 novembre 2026, n. 218 | 2026-09-23 → 2026-12-14 |
+
+## Testo unico del pubblico impiego (D.Lgs. 165/2001) (`dlgs-165-2001`)
+
+| articolo | tipo | vigore_da prima → dopo | atto modificante | snapshot |
+|---|---|---|---|---|
+| Art. 30 — Passaggio diretto di personale tra amministrazioni diverse (Art. 33 del d. lgs n. 29 del 1993, come sostituito prima dall'art. 13 del d.lgs n. 470 del 1993 e poi dall'art. 18 del d.lgs n. 80 del 1998 e successivamente modificato dall'art.20, comma 2 della Legge n.488 del 1999) | modificato | 2025-05-14 → 2025-05-14 | non indicato nell’AKN | 2026-10-23 → 2026-12-14 |
+| Art. 60 — Controllo del costo del lavoro (Art. 65 del d.lgs. n. 29 del 1993, come sostituito dall'art. 32 del d.lgs. n. 546 del 1993) | modificato | 2017-06-22 → 2026-10-07 | L. 5 ottobre 2026, n. 174 | 2026-10-02 → 2026-10-23 |
+| Art. 28-bis — Accesso alla qualifica di dirigente della prima fascia | note | 2026-08-08 → 2026-10-07 | L. 5 ottobre 2026, n. 174 | 2026-10-02 → 2026-10-23 |
+| Art. 28 — Accesso alla qualifica di dirigente della seconda fascia | note | 2026-08-08 → 2026-10-07 | L. 5 ottobre 2026, n. 174 | 2026-10-02 → 2026-10-23 |
+
+## Codice della crisi d'impresa e dell'insolvenza (D.Lgs. 14/2019) (`ccii`)
+
+| articolo | tipo | vigore_da prima → dopo | atto modificante | snapshot |
+|---|---|---|---|---|
+| Art. 283 — Esdebitazione del sovraindebitato incapiente | modificato | 2024-09-28 → 2026-11-28 | D.L. 29 settembre 2026, n. 168; L. 27 novembre 2026, n. 218 | 2026-09-25 → 2026-12-14 |
+| Art. 272 — Elenco dei creditori, inventario dei beni e programma di liquidazione | modificato | 2024-09-28 → 2026-11-28 | D.L. 29 settembre 2026, n. 168; L. 27 novembre 2026, n. 218 | 2026-09-25 → 2026-12-14 |
+| Art. 230 — Pagamento ai creditori | modificato | 2022-07-15 → 2026-11-28 | D.L. 29 settembre 2026, n. 168; L. 27 novembre 2026, n. 218 | 2026-09-25 → 2026-12-14 |
+| Art. 207 — Procedimento | modificato | 2024-09-28 → 2026-11-28 | D.L. 29 settembre 2026, n. 168; L. 27 novembre 2026, n. 218 | 2026-09-25 → 2026-12-14 |
+| Art. 67 — Procedura di ristrutturazione dei debiti | note | 2024-09-28 → 2026-11-28 | D.L. 29 settembre 2026, n. 168; L. 27 novembre 2026, n. 218 | 2026-09-25 → 2026-12-14 |
+| Art. 64-bis — Piano di ristrutturazione soggetto a omologazione | modificato | 2026-08-12 → 2026-11-28 | D.L. 29 settembre 2026, n. 168; L. 27 novembre 2026, n. 218 | 2026-09-25 → 2026-12-14 |
+| Art. 39 — Obblighi del debitore che chiede l'accesso a uno strumento di regolazione della crisi e dell'insolvenza o a una procedura di insolvenza | datazione | — → 2024-09-28 | non indicato nell’AKN | 2026-09-23 → 2026-09-25 |
+| Art. 37 — Iniziativa per l'accesso agli strumenti di regolazione della crisi e dell'insolvenza e alla liquidazione giudiziale | datazione | — → 2024-09-28 | non indicato nell’AKN | 2026-09-23 → 2026-09-25 |
 
 ## Disciplina organica dei contratti di lavoro (D.Lgs. 81/2015) (`dlgs-81-2015`)
 
@@ -277,19 +322,6 @@
 | articolo | tipo | vigore_da prima → dopo | atto modificante | snapshot |
 |---|---|---|---|---|
 | Art. 9 — Divieto di pubblicita' giochi e scommesse | note | 2020-01-01 → 2026-10-22 | atto modificante non indicato (rp12) | 2026-10-02 → 2026-11-09 |
-
-## Testo unico imposta sulle successioni e donazioni (D.Lgs. 346/1990) (`tus`)
-
-| articolo | tipo | vigore_da prima → dopo | atto modificante | snapshot |
-|---|---|---|---|---|
-| Art. 15 — Aziende, navi e aeromoboli | modificato | 2024-10-03 → 2024-10-03 | non indicato nell’AKN | 2026-09-23 → 2026-11-02 |
-
-## Testo unico bancario (D.Lgs. 385/1993) (`tub`)
-
-| articolo | tipo | vigore_da prima → dopo | atto modificante | snapshot |
-|---|---|---|---|---|
-| Art. 145-ter — Comunicazione all'ABE e all'ESAP sulle sanzioni applicate | modificato | 2015-06-27 → 2026-10-30 | D.Lgs. 25 settembre 2026, n. 184 | 2026-09-23 → 2026-11-02 |
-| Art. 1 — Definizioni | modificato | 2026-01-09 → 2026-10-30 | D.Lgs. 25 settembre 2026, n. 184 | 2026-09-23 → 2026-11-02 |
 
 ## Codice delle comunicazioni elettroniche (D.Lgs. 259/2003) (`dlgs-259-2003`)
 
@@ -824,14 +856,6 @@
 | Art. 40 — Atti relativi ad operazioni soggette all'imposta sul valore aggiunto | modificato | 2017-01-01 → 2017-01-01 | non indicato nell’AKN | 2026-09-23 → 2026-09-28 |
 | Art. 5 — Registrazione in termine fisso e registrazione in caso d'uso | modificato | 2017-01-01 → 2017-01-01 | non indicato nell’AKN | 2026-09-23 → 2026-09-28 |
 
-## Testo unico del pubblico impiego (D.Lgs. 165/2001) (`dlgs-165-2001`)
-
-| articolo | tipo | vigore_da prima → dopo | atto modificante | snapshot |
-|---|---|---|---|---|
-| Art. 60 — Controllo del costo del lavoro (Art. 65 del d.lgs. n. 29 del 1993, come sostituito dall'art. 32 del d.lgs. n. 546 del 1993) | modificato | 2017-06-22 → 2026-10-07 | L. 5 ottobre 2026, n. 174 | 2026-10-02 → 2026-10-23 |
-| Art. 28-bis — Accesso alla qualifica di dirigente della prima fascia | note | 2026-08-08 → 2026-10-07 | L. 5 ottobre 2026, n. 174 | 2026-10-02 → 2026-10-23 |
-| Art. 28 — Accesso alla qualifica di dirigente della seconda fascia | note | 2026-08-08 → 2026-10-07 | L. 5 ottobre 2026, n. 174 | 2026-10-02 → 2026-10-23 |
-
 ## Testo unico degli enti locali (D.Lgs. 267/2000) (`tuel`)
 
 | articolo | tipo | vigore_da prima → dopo | atto modificante | snapshot |
@@ -897,11 +921,4 @@
 | articolo | tipo | vigore_da prima → dopo | atto modificante | snapshot |
 |---|---|---|---|---|
 | Art. 17 — Risorse, regime tributario e indennita' | modificato | 2025-01-25 → 2025-01-25 | non indicato nell’AKN | 2026-09-23 → 2026-09-25 |
-
-## Codice della crisi d'impresa e dell'insolvenza (D.Lgs. 14/2019) (`ccii`)
-
-| articolo | tipo | vigore_da prima → dopo | atto modificante | snapshot |
-|---|---|---|---|---|
-| Art. 39 — Obblighi del debitore che chiede l'accesso a uno strumento di regolazione della crisi e dell'insolvenza o a una procedura di insolvenza | datazione | — → 2024-09-28 | non indicato nell’AKN | 2026-09-23 → 2026-09-25 |
-| Art. 37 — Iniziativa per l'accesso agli strumenti di regolazione della crisi e dell'insolvenza e alla liquidazione giudiziale | datazione | — → 2024-09-28 | non indicato nell’AKN | 2026-09-23 → 2026-09-25 |
 

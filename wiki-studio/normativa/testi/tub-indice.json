@@ -2,7 +2,7 @@
  "_meta": {
   "codice": "tub",
   "nome": "Testo unico bancario (D.Lgs. 385/1993)",
-  "snapshot": "2026-11-02",
+  "snapshot": "2026-12-14",
   "formato": 2,
   "consolidato_normattiva": "2026-10-30",
   "articoli": 388,
@@ -580,83 +580,84 @@
    },
    {
     "data": "2023-08-10",
-    "evento": "rp114",
-    "atto_modificante": "L. 10 agosto 2023, n. 103"
+    "evento": "rp114+rp115",
+    "atto_modificante": "L. 10 agosto 2023, n. 103; D.L. 10 agosto 2023, n. 104"
    },
    {
     "data": "2023-12-27",
-    "evento": "rp115",
+    "evento": "rp116",
     "atto_modificante": "D.Lgs. 7 dicembre 2023, n. 207"
    },
    {
     "data": "2023-12-30",
-    "evento": "rp116",
+    "evento": "rp117",
     "atto_modificante": "D.L. 30 dicembre 2023, n. 215"
    },
    {
     "data": "2024-03-12",
-    "evento": "rp117",
+    "evento": "rp118",
     "atto_modificante": "L. 5 marzo 2024, n. 21"
    },
    {
     "data": "2024-08-13",
-    "evento": "rp118",
+    "evento": "rp119",
     "atto_modificante": "D.Lgs. 30 luglio 2024, n. 116"
    },
    {
     "data": "2024-09-13",
-    "evento": "rp119",
+    "evento": "rp120",
     "atto_modificante": "D.Lgs. 5 settembre 2024, n. 129"
    },
    {
     "data": "2024-12-27",
-    "evento": "rp120",
+    "evento": "rp121",
     "atto_modificante": "D.L. 27 dicembre 2024, n. 202"
    },
    {
     "data": "2025-02-24",
-    "evento": "rp121",
+    "evento": "rp122",
     "atto_modificante": "L. 21 febbraio 2025, n. 15"
    },
    {
     "data": "2025-03-11",
-    "evento": "rp122",
+    "evento": "rp123",
     "atto_modificante": "D.Lgs. 10 marzo 2025, n. 23"
    },
    {
     "data": "2025-03-20",
-    "evento": "rp123",
+    "evento": "rp124",
     "atto_modificante": "L. 11 marzo 2025, n. 28"
    },
    {
     "data": "2026-01-08",
-    "evento": "rp124+rp125",
+    "evento": "rp125+rp126",
     "atto_modificante": "D.Lgs. 31 dicembre 2025, n. 209; D.Lgs. 31 dicembre 2025, n. 208"
    },
    {
     "data": "2026-01-09",
-    "evento": "rp126",
+    "evento": "rp127",
     "atto_modificante": "D.Lgs. 31 dicembre 2025, n. 212"
    },
    {
     "data": "2026-04-14",
-    "evento": "rp127",
+    "evento": "rp128",
     "atto_modificante": "D.Lgs. 27 marzo 2026, n. 47"
    },
    {
     "data": "2026-10-15",
-    "evento": "rp128",
+    "evento": "rp129",
     "atto_modificante": "D.Lgs. 25 settembre 2026, n. 184"
    }
   ],
   "ultima_versione": "2026-10-15",
   "datazione": {
    "monoblocco": 388,
-   "api": 2,
-   "riportati": 361,
+   "api": 1,
+   "riportati": 362,
    "ignota": 25,
    "testo_diverso": 25,
-   "chiamate": 27,
+   "stima_anteriore": 1,
+   "chiamate": 26,
    "fonte": "API Open Data normattiva (articoloDataInizioVigenza), validata sul testo"
   }
  },
@@ -2614,7 +2615,7 @@
    "rubrica": "Rimborso anticipato",
    "vigore_da": "2026-01-10",
    "datazione": "api",
-   "h": "d612b318577d"
+   "h": "ae683bd756c5"
   },
   "125-septies": {
    "file": "tub.md",
