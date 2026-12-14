@@ -5,11 +5,11 @@ area: "previdenza"
 istituti: ["cassa integrazione ordinaria", "cassa integrazione straordinaria", "contratto di solidarietà", "assegno di integrazione salariale del FIS e dei fondi bilaterali", "misura e massimale", "pagamento diretto", "compatibilità con attività lavorativa", "consultazione sindacale e criteri di scelta", "domanda tardiva o omessa del datore"]
 parole_chiave: ["integrazione salariale", "cassa integrazione", "CIGO", "CIGS", "fondo di integrazione salariale", "assegno di integrazione salariale", "contratto di solidarietà"]
 norme: ["dlgs-148-2015:1", "dlgs-148-2015:2", "dlgs-148-2015:2-bis", "dlgs-148-2015:3", "dlgs-148-2015:4", "dlgs-148-2015:6", "dlgs-148-2015:7", "dlgs-148-2015:8", "l-203-2024:6", "dlgs-148-2015:10", "dlgs-148-2015:11", "dlgs-148-2015:12", "dlgs-148-2015:14", "dlgs-148-2015:15", "dlgs-148-2015:16", "dlgs-148-2015:17", "dlgs-148-2015:20", "dlgs-148-2015:21", "dlgs-148-2015:22", "dlgs-148-2015:24", "dlgs-148-2015:25", "dlgs-148-2015:25-ter", "dlgs-148-2015:26", "dlgs-148-2015:29", "dlgs-148-2015:30", "cc:2120", "dpr-639-1970:47", "cpc:442", "cpc:443"]
-prassi: ["inps:circolare:2022:18", "inps:circolare:2026:4", "inps:messaggio:2025:2130", "inps:circolare:2015:94", "inps:messaggio:2024:4254"]
+prassi: ["inps:circolare:2022:18", "inps:circolare:2026:4", "inps:messaggio:2025:2130", "inps:circolare:2015:94", "inps:messaggio:2024:4254", "inps:messaggio:2026:4123"]
 numeri: ["cig_massimale_mensile"]
 stato: "verificata"
-verificato_il: "2026-10-02"
-corpus_al: "2026-10-02T20:04Z"
+verificato_il: "2026-12-14"
+corpus_al: "2026-12-14T17:42Z"
 impronte: {"dlgs-148-2015:1": "ead3b700c7c4", "dlgs-148-2015:2": "ad22ea520313", "dlgs-148-2015:2-bis": "cd4b5ee6742d", "dlgs-148-2015:3": "dde489962aa0", "dlgs-148-2015:4": "cd51ae7b6fcd", "dlgs-148-2015:6": "f178852e080c", "dlgs-148-2015:7": "080fafd90b56", "dlgs-148-2015:8": "305d9ba9693e", "l-203-2024:6": "dc068d148b13", "dlgs-148-2015:10": "26e869401308", "dlgs-148-2015:11": "34e516082761", "dlgs-148-2015:12": "7ae5b6de64b0", "dlgs-148-2015:14": "7e0cdf9e3582", "dlgs-148-2015:15": "e0c3f5d24d76", "dlgs-148-2015:16": "678a365d6571", "dlgs-148-2015:17": "de2b25c89f66", "dlgs-148-2015:20": "b38797310046", "dlgs-148-2015:21": "01edfd7b8025", "dlgs-148-2015:22": "d9cfabca3444", "dlgs-148-2015:24": "41c898156613", "dlgs-148-2015:25": "40dfca44ac4c", "dlgs-148-2015:25-ter": "4eb61f1150da", "dlgs-148-2015:26": "8f91b6d83762", "dlgs-148-2015:29": "1318d8663b95", "dlgs-148-2015:30": "7786e54c3279", "cc:2120": "36ad7357bea7", "dpr-639-1970:47": "4a3a716141e7", "cpc:442": "de83a99a6dbd", "cpc:443": "69f20f5c5301"}
 ---
 # Cassa integrazione — mappa
@@ -64,6 +64,11 @@ impronte: {"dlgs-148-2015:1": "ead3b700c7c4", "dlgs-148-2015:2": "ad22ea520313",
 - NASpI dopo la cassa: i periodi di cassa a zero ore ampliano il quadriennio di osservazione (circolare INPS
   n. 94/2015); se tutto il quadriennio è in cassa a zero ore la NASpI si calcola sull'imponibile figurativo
   (messaggio INPS n. 4254/2024).
+- Integrazione al reddito eccezionale per l'indotto di stabilimenti di interesse strategico nazionale in
+  amministrazione straordinaria: mai insieme alla cassa per gli stessi periodi e lavoratori; il datore deve far
+  annullare la domanda non ancora autorizzata o rinunciare alle mensilità non concluse del trattamento già
+  autorizzato; prestazione entro un limite di spesa, oltre il quale le domande non si accolgono (messaggio INPS
+  n. 4123/2026).
 
 ## Numeri
 - cig_massimale_mensile: importo massimo mensile lordo del trattamento, unico dal 2022 e rivalutato ogni anno (art. 3 D.Lgs. 148/2015).

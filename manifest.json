@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generato_il": "2026-12-14T17:42Z",
+ "generato_il": "2026-12-14T17:47Z",
  "formato_indice": 2,
  "repo": "piazzaed/apollo-corpus",
  "fonti": {
@@ -3403,16 +3403,16 @@
  "lavoro": {
   "file": {
    "ccnl/accordi.json": {
-    "sha256": "005c6bb84cffd3e16617d8f85deb075f779beaa27e4b3b6b375b3d6f24ac03fb",
-    "byte": 1613177
+    "sha256": "39ed90d8e73d7ed89b5336200ee1d65b14a103a613708e61162cad6cafe48b65",
+    "byte": 1614493
    },
    "ccnl/indice.json": {
-    "sha256": "ab8d2027d4b67baa99aa94017cdcd0fcc790d6c9981d4de019a657e6fe2f0cb0",
-    "byte": 519349
+    "sha256": "59278665e3d152206943ce634c7a6da8e6bc4c7c42a6bf15114735a2ef7310d8",
+    "byte": 519599
    },
    "ccnl/novita.json": {
-    "sha256": "10c3b4a71177147c446b205b0920e98fba19b36cf3b02804da75f84e4e816545",
-    "byte": 20788
+    "sha256": "6f5086f29c2047a2861bd0ada13d3bb08384156306dfaf127a946d7852d3693f",
+    "byte": 21927
    },
    "dati/dati-lavoro.json": {
     "sha256": "45dff932a5e5ac109e5f59da1fccc886f39ae5ddce1d5c3403491494f11cb739",
@@ -3431,7 +3431,7 @@
     "byte": 8000
    },
    "memento/aspettative.md": {
-    "sha256": "bae792589d3a9e32b1eac4b38d901c4a5e44bcf893af0993e750e3f3c6d645eb",
+    "sha256": "663e87c6f17dc6f418103c950cc981a38f788a9d908fd979d66a30c892531872",
     "byte": 11374
    },
    "memento/busta-paga.md": {
@@ -3439,8 +3439,8 @@
     "byte": 7480
    },
    "memento/cassa-integrazione.md": {
-    "sha256": "0edf356eb98700ffcf21157e91bf2da99abc0d32f2a1bfe32a0031dbe49e6714",
-    "byte": 11689
+    "sha256": "dddada2159bcd26d85ad94d6988cf89afd42d0c6c7ba00b92949abcf252e5c3c",
+    "byte": 12172
    },
    "memento/collaborazioni-coordinate.md": {
     "sha256": "d4ffe40163f6cd9535f2f7b2cf8285c32da24e0b0cd0883a648d4a822e7cdd4d",
@@ -3511,8 +3511,8 @@
     "byte": 8428
    },
    "memento/fondo-garanzia-inps.md": {
-    "sha256": "f0500bc7225b6e62d16d68bdde4034abe901d74a6c4c65a470613360a75f5489",
-    "byte": 14007
+    "sha256": "f3361d24c38ff1ecad81aea296e8ea36810b90c8f4880d439c8ea8b0a1aa24d7",
+    "byte": 14058
    },
    "memento/idoneita-sorveglianza.md": {
     "sha256": "14194e788315a59ce8aeca8bab903333e16ad33e1de2d90fed2cb58f3f325efe",
@@ -3523,8 +3523,8 @@
     "byte": 5268
    },
    "memento/indice.json": {
-    "sha256": "6b762533e0a5e6a6a045f5bae228837fa8a1b92667223b37564fee0988b3ea86",
-    "byte": 96360
+    "sha256": "1069b7f62eb27b8780e707d86211f0cb50b6048963055aab45d5c14b0fa063c3",
+    "byte": 96479
    },
    "memento/infortunio-malattia-professionale.md": {
     "sha256": "ee5ecf84a7056f13f76e9203bd87d4f1802d729e18616b08a35b367b1e6841b9",
@@ -3571,8 +3571,8 @@
     "byte": 11409
    },
    "memento/legge-104.md": {
-    "sha256": "ab2ceb6cf573f6d6ea3e179063f1e0f7af3961c90b1940f47d95f663b3dafbcc",
-    "byte": 10657
+    "sha256": "a9442aa659f27c6e5a4adca2ef63cc45f6b58dee16af08d51119c60e0481ed6f",
+    "byte": 11317
    },
    "memento/licenziamento-collettivo.md": {
     "sha256": "92180a7b65daed645d8aecf64cb36d166271d0024b28fd016154a3b256154c0a",
@@ -3591,7 +3591,7 @@
     "byte": 10640
    },
    "memento/licenziamento-nullo.md": {
-    "sha256": "16ea9586b29c63e8a905cf7c0fe68c96133fa259948ae7a7c5a9b7bee63f84cc",
+    "sha256": "a662a9e3c277e1a52332428b784acdc943b790c9f441e54ce0a3d4654eebd943",
     "byte": 12897
    },
    "memento/licenziamento-orale-inefficace.md": {
@@ -3611,8 +3611,8 @@
     "byte": 8102
    },
    "memento/maternita-paternita.md": {
-    "sha256": "bf808169134338d7391c0e4457b32cba107b445387e211e222fd11686f4ba4e2",
-    "byte": 16152
+    "sha256": "0da51942b1bffd43cec42127399660a91d70f3d43bd7c170b09f28ca1118ab38",
+    "byte": 16962
    },
    "memento/mensilita-aggiuntive.md": {
     "sha256": "9cf4acab323b06d0377806ccd5339546c861601bd52d93c8343dc2a4baeb9855",
@@ -3623,7 +3623,7 @@
     "byte": 8795
    },
    "memento/naspi.md": {
-    "sha256": "d7eaf53e333a5afc3418529c91bfd873a55a84fdd2de180e4aa05b483ee6e4a8",
+    "sha256": "2d880a79e8455bf312f17bd80604abff5cdc1b92b4f2322f3433aea46055bf6f",
     "byte": 13463
    },
    "memento/obbligo-fedelta.md": {
@@ -3759,12 +3759,12 @@
     "byte": 886
    },
    "prassi/indice.json": {
-    "sha256": "f5e15c138fbd70adeeca1c0d40f9c983d81b5ca5513fc90535becad27ab153d6",
-    "byte": 4487799
+    "sha256": "6c97c884da8e37c11510525e762c4ed01e00bc4c189c9bad350f1b6d48c058f8",
+    "byte": 4496537
    }
   },
   "descrizione": "stato del triage del memento",
-  "ultimo_triage": "2026-12-08"
+  "ultimo_triage": "2026-12-14"
  },
  "cassazione": {
   "file": {

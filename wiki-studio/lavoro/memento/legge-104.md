@@ -5,11 +5,11 @@ area: "tempo-e-assenze"
 istituti: ["permessi mensili per assistenza al familiare", "permessi del lavoratore con disabilità grave", "riposi orari per figli con disabilità grave", "prolungamento del congedo parentale", "scelta della sede e divieto di trasferimento", "priorità per lavoro agile e part-time", "esonero dal lavoro notturno", "accomodamenti ragionevoli", "riconoscimento della disabilità"]
 parole_chiave: ["legge 104", "permessi", "disabilità", "handicap", "situazione di gravità", "assistenza", "articolo 33", "familiari disabili", "referente unico"]
 norme: ["l-104-1992:3", "l-104-1992:4", "l-104-1992:33", "dlgs-151-2001:33", "dlgs-151-2001:34", "dlgs-151-2001:42", "dlgs-151-2001:43", "dlgs-151-2001:44", "dlgs-151-2001:53", "dlgs-81-2015:8", "l-81-2017:18", "dlgs-216-2003:3", "l-183-2010:32"]
-prassi: ["inps:circolare:2023:39", "inps:circolare:2026:100", "inps:messaggio:2023:4143", "inps:circolare:2021:45", "inps:circolare:2022:36"]
+prassi: ["inps:circolare:2023:39", "inps:circolare:2026:100", "inps:messaggio:2023:4143", "inps:circolare:2021:45", "inps:circolare:2022:36", "inps:messaggio:2026:4115"]
 numeri: []
 stato: "verificata"
-verificato_il: "2026-11-24"
-corpus_al: "2026-11-24T15:29Z"
+verificato_il: "2026-12-14"
+corpus_al: "2026-12-14T17:42Z"
 impronte: {"l-104-1992:3": "1280dd8e7be9", "l-104-1992:4": "eadfafd5ff04", "l-104-1992:33": "d82b71bd23fc", "dlgs-151-2001:33": "8c18c785c61a", "dlgs-151-2001:34": "488935d1b454", "dlgs-151-2001:42": "efd257ce9f8b", "dlgs-151-2001:43": "d09d92e0179b", "dlgs-151-2001:44": "9ba4198b6b68", "dlgs-151-2001:53": "54ee8023eae8", "dlgs-81-2015:8": "a84268bd68d6", "l-81-2017:18": "7067c0846e3e", "dlgs-216-2003:3": "390a6b1f7b17", "l-183-2010:32": "d6ed3efcd9aa"}
 ---
 # Permessi e agevolazioni della L. 104/1992 — mappa
@@ -67,6 +67,10 @@ impronte: {"l-104-1992:3": "1280dd8e7be9", "l-104-1992:4": "eadfafd5ff04", "l-10
   interi; fino alla metà: riproporzionati; formule per la fruizione a ore (circolare INPS n. 45/2021).
 - Unione civile: benefici anche verso i parenti dell'altra parte dell'unione; non per il convivente di fatto verso i
   parenti dell'altro (circolare INPS n. 36/2022).
+- Riconoscimento della disabilità: dal 1° gennaio 2027 la valutazione di base vale in tutto il territorio e si avvia
+  con il solo certificato medico introduttivo trasmesso all'INPS, senza domanda amministrativa; nelle province fuori
+  dalla sperimentazione i certificati redatti fino al 31 dicembre 2026 vanno abbinati alla domanda entro il
+  31 dicembre 2026, altrimenti non si possono più usare (messaggio INPS n. 4115/2026).
 
 ## Numeri
 - Nessun numero annuale.
@@ -108,6 +112,8 @@ impronte: {"l-104-1992:3": "1280dd8e7be9", "l-104-1992:4": "eadfafd5ff04", "l-10
 - Part-time: controllare che il datore non riproporzioni i permessi fuori dai casi ammessi.
 - Permessi chiesti al solo datore senza domanda all'INPS: manca il provvedimento che li riconosce.
 - Verbale con data di revisione: controllarla e muoversi per tempo.
+- Certificato medico rilasciato a fine 2026 in una provincia fuori dalla sperimentazione: senza domanda entro il
+  31 dicembre 2026 il certificato si perde e va rifatto (messaggio INPS n. 4115/2026).
 
 ## Documenti e domande al cliente
 - Verbale di accertamento della disabilità (gravità o sostegno intensivo), con data e scadenza di revisione.

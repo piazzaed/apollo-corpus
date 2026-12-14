@@ -2,7 +2,7 @@
  "_meta": {
   "descrizione": "schede del memento lavoro: mappe, non fonti",
   "schede": 82,
-  "aggiornato_il": "2026-12-08"
+  "aggiornato_il": "2026-12-14"
  },
  "schede": {
   "altri-congedi": {
@@ -181,7 +181,7 @@
     "inps:circolare:2025:152"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-10-02"
+   "verificato_il": "2026-12-14"
   },
   "busta-paga": {
    "titolo": "Busta paga (prospetto paga)",
@@ -286,13 +286,14 @@
     "inps:circolare:2026:4",
     "inps:messaggio:2025:2130",
     "inps:circolare:2015:94",
-    "inps:messaggio:2024:4254"
+    "inps:messaggio:2024:4254",
+    "inps:messaggio:2026:4123"
    ],
    "numeri": [
     "cig_massimale_mensile"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-10-02"
+   "verificato_il": "2026-12-14"
   },
   "collaborazioni-coordinate": {
    "titolo": "Collaborazioni coordinate e continuative",
@@ -1214,7 +1215,7 @@
     "cig_massimale_mensile"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-11-30"
+   "verificato_il": "2026-12-14"
   },
   "idoneita-sorveglianza": {
    "titolo": "Idoneità alla mansione e sorveglianza sanitaria",
@@ -1921,10 +1922,11 @@
     "inps:circolare:2026:100",
     "inps:messaggio:2023:4143",
     "inps:circolare:2021:45",
-    "inps:circolare:2022:36"
+    "inps:circolare:2022:36",
+    "inps:messaggio:2026:4115"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-11-24"
+   "verificato_il": "2026-12-14"
   },
   "licenziamento-collettivo": {
    "titolo": "Licenziamento collettivo",
@@ -2166,7 +2168,7 @@
     "inl:nota:2024:862"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-11-16"
+   "verificato_il": "2026-12-14"
   },
   "licenziamento-orale-inefficace": {
    "titolo": "Licenziamento orale e inefficace",
@@ -2433,7 +2435,8 @@
     "l-81-2017:18",
     "cost:37",
     "cc:2110",
-    "dpr-639-1970:47"
+    "dpr-639-1970:47",
+    "dlgs-151-2001:25"
    ],
    "prassi": [
     "inps:circolare:2022:106",
@@ -2445,13 +2448,14 @@
     "inps:circolare:2023:32",
     "inl:nota:2024:862",
     "inl:nota:2020:749",
-    "minlav:interpello:2019:2"
+    "minlav:interpello:2019:2",
+    "inps:circolare:2026:120"
    ],
    "numeri": [
     "trattamento_minimo_mensile"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-11-16"
+   "verificato_il": "2026-12-14"
   },
   "mensilita-aggiuntive": {
    "titolo": "Tredicesima e mensilità aggiuntive",
@@ -2623,7 +2627,7 @@
     "naspi_retribuzione_riferimento"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-11-30"
+   "verificato_il": "2026-12-14"
   },
   "obbligo-fedelta": {
    "titolo": "Obbligo di fedeltà",

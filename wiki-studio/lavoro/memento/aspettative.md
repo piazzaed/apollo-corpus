@@ -8,8 +8,8 @@ norme: ["cost:51", "l-300-1970:31", "tuel:81", "tuel:86", "dlgs-151-2001:42", "l
 prassi: ["inps:messaggio:2025:3505", "inps:circolare:2017:153", "inps:circolare:2026:22", "inps:circolare:2025:152"]
 numeri: []
 stato: "verificata"
-verificato_il: "2026-10-02"
-corpus_al: "2026-10-02T20:04Z"
+verificato_il: "2026-12-14"
+corpus_al: "2026-12-14T17:42Z"
 impronte: {"cost:51": "4cb706ff07ea", "l-300-1970:31": "f0615440cb33", "tuel:81": "f8c4e594b482", "tuel:86": "229683b96412", "dlgs-151-2001:42": "efd257ce9f8b", "l-53-2000:4": "cb7bb917f8ec", "l-53-2000:5": "781c0c55b537", "l-106-2025:1": "3c2b11e01621", "l-106-2025:2": "9df3e05655e2", "l-68-1999:10": "3f6e63e10925", "cc:2110": "a80628491e3d", "l-183-2010:18": "0f23320855f0", "dlgs-165-2001:23-bis": "b031b3e86633", "cc:2105": "52e48595567e", "dlgs-104-2022:8": "11aa16c2ae49", "cc:1375": "ab3b88fbed80", "dlgs-151-2015:26": "330296d5632b", "cc:2120": "36ad7357bea7", "l-604-1966:6": "c33ff551d5f6"}
 ---
 # Aspettative — mappa
