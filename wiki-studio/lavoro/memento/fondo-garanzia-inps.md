@@ -7,7 +7,8 @@ parole_chiave: ["Fondo di garanzia", "TFR", "crediti di lavoro", "ultime tre men
 norme: ["l-297-1982:2", "dlgs-80-1992:1", "dlgs-80-1992:2", "dlgs-80-1992:3", "dlgs-80-1992:5", "l-1338-1962:13", "l-428-1990:47", "cc:2120", "cc:2751-bis", "cc:2776", "cc:2946", "ccii:189", "ccii:201", "ccii:204", "ccii:207", "ccii:208", "ccii:349", "ccii:390", "cpc:411", "cpc:647", "dlgs-124-2004:12", "dpr-639-1970:47", "dpr-602-1973:48-bis"]
 prassi: ["inps:circolare:2023:70", "inps:messaggio:2024:4429", "inps:messaggio:2025:3144", "inps:messaggio:2026:2601", "inps:messaggio:2016:2084", "inps:messaggio:2019:3854", "inps:messaggio:2020:1627"]
 numeri: ["cig_massimale_mensile"]
-stato: "verificata"
+stato: "da_ricontrollare"
+motivi: ["norma ccii:207: testo cambiato (triage del 2026-12-14)"]
 verificato_il: "2026-11-30"
 corpus_al: "2026-11-30T11:56Z"
 impronte: {"l-297-1982:2": "4c4a91fd059b", "dlgs-80-1992:1": "e7ac25f171a5", "dlgs-80-1992:2": "c5d33eaa8e0d", "dlgs-80-1992:3": "dfd59f5f624e", "dlgs-80-1992:5": "ffa3579b7ecd", "l-1338-1962:13": "0b19310ac4c3", "l-428-1990:47": "48aa4cf7df10", "cc:2120": "36ad7357bea7", "cc:2751-bis": "87aadad60384", "cc:2776": "a2c504ab1c33", "cc:2946": "6541ac691e8b", "ccii:189": "16f44fcac631", "ccii:201": "cb64e6f41435", "ccii:204": "cd81dbfdc5f7", "ccii:207": "052a56bcdffb", "ccii:208": "78c317334fc2", "ccii:349": "ad6e4ef8f994", "ccii:390": "18fe0ba66193", "cpc:411": "db80026fb535", "cpc:647": "8a2dacc10c8d", "dlgs-124-2004:12": "c30c902ae95a", "dpr-639-1970:47": "4a3a716141e7", "dpr-602-1973:48-bis": "2fdb6a655ee0"}
