@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generato_il": "2026-12-16T14:52Z",
+ "generato_il": "2026-12-16T14:54Z",
  "versione_sentinelle": 2,
  "aree": {
   "successioni": {
@@ -1511,13 +1511,13 @@
      "proprietario": "action"
     },
     "wiki-studio/sentinelle/stato.json": {
-     "sha256": "a25b9823d0470ff5f3eb2b2fcfd09dd9638704b7c22fc3b54fc38450d5067912",
+     "sha256": "16a58b2ef1cb0b0e0ec7a4b9ec36a894f2686fdd6fd5c3f254344ad45a2c976d",
      "byte": 844,
      "proprietario": "action"
     },
     "wiki-studio/sentinelle/successioni.json": {
-     "sha256": "e350560e4df47f5a8daa363b4e091e16836b24202d5beace0f7a3e089063836e",
-     "byte": 446,
+     "sha256": "f32795ebdf6a30b356ff28463e6a8e489e0d9527e4088ee2e508d13819c736eb",
+     "byte": 395,
      "proprietario": "action"
     }
    }
