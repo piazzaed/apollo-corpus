@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generato_il": "2026-12-16T14:43Z",
+ "generato_il": "2026-12-16T14:52Z",
  "versione_sentinelle": 2,
  "aree": {
   "successioni": {
@@ -101,8 +101,8 @@
      "proprietario": "action"
     },
     "wiki-studio/normativa/changelog-riforme.meta.json": {
-     "sha256": "5c4d49b468b4d41f5c251b085628ade7a10a08f8cd8f07ece2e2c5392269185b",
-     "byte": 50965,
+     "sha256": "171bc2911c87fa5159d8232e629ccd28a587990581fb879f6fa8122cc32892b2",
+     "byte": 50625,
      "proprietario": "action"
     },
     "wiki-studio/normativa/drift-reports/2026-10-11.md": {
@@ -261,13 +261,13 @@
      "proprietario": "action"
     },
     "wiki-studio/normativa/drift-reports/2026-12-16.md": {
-     "sha256": "8bcb05e8c91ec7f3acd444e6f54bc5d0d9752ae6f835db0d08fd0a04ff3b9718",
-     "byte": 8402,
+     "sha256": "4d80bc9304724f11e2f3f28b35114a61a1e71bd88dcfc45a6e5510197183a670",
+     "byte": 6568,
      "proprietario": "action"
     },
     "wiki-studio/normativa/sentinella-debito.json": {
-     "sha256": "c57aa82bc3f762b341b107621d1bb3e19d9d8433347e9b172b243a5a4b64d19d",
-     "byte": 146145,
+     "sha256": "16fe1fd420f14a347373a0dc93a0e40d0dae6a11e2bab4ab73c57a7d7248ca4d",
+     "byte": 147236,
      "proprietario": "action"
     },
     "wiki-studio/normativa/stato-orientamenti.md": {
@@ -1511,7 +1511,7 @@
      "proprietario": "action"
     },
     "wiki-studio/sentinelle/stato.json": {
-     "sha256": "0cc9d8c46edd74a3d4ca467947ea77d4f39e31346e8e02fed4374d40dfd02698",
+     "sha256": "a25b9823d0470ff5f3eb2b2fcfd09dd9638704b7c22fc3b54fc38450d5067912",
      "byte": 844,
      "proprietario": "action"
     },
