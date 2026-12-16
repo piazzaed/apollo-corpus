@@ -1,7 +1,7 @@
 {
  "_meta": {
   "descrizione": "Stato dell'ultimo giro delle sentinelle automatiche (GitHub Action «sentinelle» del corpus pubblico), per area.",
-  "aggiornato_il": "2026-12-16T01:46Z"
+  "aggiornato_il": "2026-12-16T02:07Z"
  },
  "aree": {
   "dati": {
@@ -24,11 +24,9 @@
    ]
   },
   "successioni": {
-   "ultimo_giro": "2026-12-14",
+   "ultimo_giro": "2026-12-16",
    "esito": "ok",
-   "da_ricontrollare": [
-    "successioni:corpus"
-   ]
+   "da_ricontrollare": []
   },
   "modelli": {
    "ultimo_giro": "2026-12-14",

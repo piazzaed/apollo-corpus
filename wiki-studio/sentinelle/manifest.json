@@ -1,28 +1,28 @@
 {
  "schema": 1,
- "generato_il": "2026-12-16T01:46Z",
+ "generato_il": "2026-12-16T02:07Z",
  "versione_sentinelle": 2,
  "aree": {
   "successioni": {
    "file": {
     "dati/comuni-italiani.json": {
-     "sha256": "48fab0b3e41fcbea0887c4afac002d41cb940d175811172bad864a8ca97e8193",
+     "sha256": "bba8b1d22fee15291f9e52055618490020afdf359c89b322f9aa6910743b616e",
      "byte": 551616,
      "proprietario": "action"
     },
     "wiki-studio/sentinelle/successioni-specifiche.json": {
-     "sha256": "6734ad5ad6177e55e95e3547842b564267408c319d35a022256ac0e2bbcecd41",
+     "sha256": "34148a7913753f0fd59cf76e728b23ec31b892750c62e584ccf366ae8cfc73bf",
      "byte": 2155,
      "proprietario": "action"
     },
     "wiki-studio/successioni/prassi-ade.json": {
-     "sha256": "0086170c5229859fac2740d32d8affabdf4280df88f540d509ea8e2eb0eb8a7b",
-     "byte": 50097,
+     "sha256": "6cf9fb5e72dddf55af0cb6777a3754390df66ce9b4c9e3e3f2985fece783209a",
+     "byte": 51123,
      "proprietario": "action"
     },
     "skills/assistente-successioni/references/changelog-normativo.md": {
-     "sha256": "82392df8e65944337d4cd456d09db23556da3092272b156f260ff3dcee84a124",
-     "byte": 37419,
+     "sha256": "dc0be1d486ae67342db482c5fa7a72be9fdb98b9b2e141457e3adf0f1ce67b3d",
+     "byte": 38062,
      "proprietario": "action"
     },
     "skills/assistente-successioni/references/specifiche-suc13/versione.json": {
@@ -36,8 +36,8 @@
      "proprietario": "action"
     },
     "skills/assistente-successioni/references/uffici-italia-successioni.json": {
-     "sha256": "13e8fa14f67a2101bb0bcf294e8051668c332c9a5214ffd6a3a703c4503dabdf",
-     "byte": 1839894,
+     "sha256": "351f3259febe7e00b595fd086b10532ccc1273e8bd9e60b6f0d79e971a5ad1f3",
+     "byte": 1839826,
      "proprietario": "action"
     },
     "skills/assistente-successioni/references/uffici-suc13.md": {
@@ -47,11 +47,9 @@
     }
    },
    "stato": {
-    "ultimo_giro": "2026-12-14",
+    "ultimo_giro": "2026-12-16",
     "esito": "ok",
-    "da_ricontrollare": [
-     "successioni:corpus"
-    ]
+    "da_ricontrollare": []
    }
   },
   "dati": {
@@ -1513,13 +1511,13 @@
      "proprietario": "action"
     },
     "wiki-studio/sentinelle/stato.json": {
-     "sha256": "3249c2105a66967fb8dfe59955286afbac939e706f11457c44aa9dbabaea4e37",
-     "byte": 873,
+     "sha256": "e594c7630f879a78f3589ea6316b97e8736d4437b34ed3a5e0929ecf59cc971c",
+     "byte": 844,
      "proprietario": "action"
     },
     "wiki-studio/sentinelle/successioni.json": {
-     "sha256": "e09a9d509784798d1ed85989f341f77121b4d059a94962b94d19366ec4b29b8f",
-     "byte": 513,
+     "sha256": "e350560e4df47f5a8daa363b4e091e16836b24202d5beace0f7a3e089063836e",
+     "byte": 446,
      "proprietario": "action"
     }
    }
