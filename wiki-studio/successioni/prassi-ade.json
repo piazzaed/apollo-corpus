@@ -1,13 +1,27 @@
 {
  "_meta": {
   "descrizione": "Prassi AdE su successioni e donazioni (circolari, risoluzioni, risposte a interpello): indice dagli archivi del sito AdE, filtrato per oggetto. Non riproduce i documenti.",
-  "verificato_il": "2026-11-17",
-  "dal": 2014,
-  "pagine_lette": 386,
-  "documenti": 107,
+  "verificato_il": "2026-12-16",
+  "dal": 2025,
+  "pagine_lette": 71,
+  "documenti": 109,
   "errori": []
  },
  "documenti": [
+  {
+   "tipo": "risposta",
+   "numero": "246",
+   "data": "2026-12-14",
+   "oggetto": "Decadenza dall'esenzione dall'imposta sulle successioni e donazioni fruita per il trasferimento delle quote di controllo di una Holding al discendente – Irrilevanza della cessione, da parte di una Holding operativa, di partecipazioni detenute nelle società controllate, a condizione che la stessa continui a svolgere attività d'impresa – Articolo 3, comma 4–ter, del TUSD",
+   "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+246_2026.pdf/0ca4f4c2-ea6f-1303-62ac-91b888cec171?t=1797245178535"
+  },
+  {
+   "tipo": "risposta",
+   "numero": "231",
+   "data": "2026-11-24",
+   "oggetto": "Trattamento fiscale, in capo a una Fondazione ETS, dei dividendi derivanti da una partecipazione ricevuta in donazione – Articolo 143 del TUIR",
+   "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10440443/Risposta+n.+231_2026.pdf/b14625d8-89de-b43e-5369-be7b15817cf4?t=1795517148530"
+  },
   {
    "tipo": "risoluzione",
    "numero": "42",
