@@ -4,11 +4,9 @@
  },
  "verificato_il": "2026-12-16",
  "ultimo_giro": "2026-12-16",
- "esito": "novita",
+ "esito": "invariato",
  "deas_versione": "2.25t",
  "claude_il": "2026-12-16",
- "novita": 1,
- "segnali": [
-  "release DEAS 2.25t (il plugin conosce la 2.25s)"
- ]
+ "novita": 0,
+ "segnali": []
 }
