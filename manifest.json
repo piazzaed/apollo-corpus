@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generato_il": "2026-12-14T17:47Z",
+ "generato_il": "2026-12-16T01:35Z",
  "formato_indice": 2,
  "repo": "piazzaed/apollo-corpus",
  "fonti": {
@@ -3403,15 +3403,15 @@
  "lavoro": {
   "file": {
    "ccnl/accordi.json": {
-    "sha256": "39ed90d8e73d7ed89b5336200ee1d65b14a103a613708e61162cad6cafe48b65",
+    "sha256": "1ca5b4b028eec70ca28409d35df4a1d4d5814a88243451291a4094d4540f2a01",
     "byte": 1614493
    },
    "ccnl/indice.json": {
-    "sha256": "59278665e3d152206943ce634c7a6da8e6bc4c7c42a6bf15114735a2ef7310d8",
-    "byte": 519599
+    "sha256": "65e95b35bf1b4c5e3f48e54569c0874bc794c14937180e81c1aa8bdfb9472969",
+    "byte": 519613
    },
    "ccnl/novita.json": {
-    "sha256": "6f5086f29c2047a2861bd0ada13d3bb08384156306dfaf127a946d7852d3693f",
+    "sha256": "153cb94f78f7bafb68228d6ce4bd8694a3ecf002bbec4149d508dce507082bf9",
     "byte": 21927
    },
    "dati/dati-lavoro.json": {
@@ -3511,7 +3511,7 @@
     "byte": 8428
    },
    "memento/fondo-garanzia-inps.md": {
-    "sha256": "f3361d24c38ff1ecad81aea296e8ea36810b90c8f4880d439c8ea8b0a1aa24d7",
+    "sha256": "e170803ed7c338896ca29fef2cc90c6dffd9d30d4356af59a0cc70594883f073",
     "byte": 14058
    },
    "memento/idoneita-sorveglianza.md": {
@@ -3523,7 +3523,7 @@
     "byte": 5268
    },
    "memento/indice.json": {
-    "sha256": "1069b7f62eb27b8780e707d86211f0cb50b6048963055aab45d5c14b0fa063c3",
+    "sha256": "d42d80ae314eae77b9a426e28e5027d6389c7e152acc3c55b0be1689e097d50f",
     "byte": 96479
    },
    "memento/infortunio-malattia-professionale.md": {
@@ -3759,12 +3759,12 @@
     "byte": 886
    },
    "prassi/indice.json": {
-    "sha256": "6c97c884da8e37c11510525e762c4ed01e00bc4c189c9bad350f1b6d48c058f8",
-    "byte": 4496537
+    "sha256": "95d8eb6cfed65e2e77e4b7a88d939b485f8bb238e955c66ebaee903fbfd44d16",
+    "byte": 4496536
    }
   },
   "descrizione": "stato del triage del memento",
-  "ultimo_triage": "2026-12-14"
+  "ultimo_triage": "2026-12-16"
  },
  "cassazione": {
   "file": {
