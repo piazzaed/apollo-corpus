@@ -2,7 +2,7 @@
  "_meta": {
   "descrizione": "schede del memento lavoro: mappe, non fonti",
   "schede": 82,
-  "aggiornato_il": "2026-12-16"
+  "aggiornato_il": "2026-12-21"
  },
  "schede": {
   "altri-congedi": {
@@ -350,7 +350,7 @@
     "massimale_contributivo_annuo"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-12-08"
+   "verificato_il": "2026-12-21"
   },
   "conciliazione-arbitrato": {
    "titolo": "Conciliazione e arbitrato",
@@ -628,7 +628,7 @@
     "inl:nota:2026:831"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-11-16"
+   "verificato_il": "2026-12-21"
   },
   "crediti-lavoro-accessori": {
    "titolo": "Rivalutazione e interessi sui crediti di lavoro",
@@ -669,7 +669,7 @@
     "inps:circolare:2023:70"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-11-30"
+   "verificato_il": "2026-12-21"
   },
   "danno-differenziale": {
    "titolo": "Danno differenziale",
@@ -1110,7 +1110,7 @@
     "inail:circolare:2025:40"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-12-08"
+   "verificato_il": "2026-12-21"
   },
   "ferie": {
    "titolo": "Ferie",
@@ -1814,7 +1814,7 @@
     "minimale_retributivo_giornaliero"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-12-08"
+   "verificato_il": "2026-12-21"
   },
   "lavoro-straordinario": {
    "titolo": "Lavoro straordinario",
@@ -3289,7 +3289,7 @@
     "cost:41"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-11-16"
+   "verificato_il": "2026-12-21"
   },
   "pubblico-impiego": {
    "titolo": "Lavoro pubblico privatizzato",
