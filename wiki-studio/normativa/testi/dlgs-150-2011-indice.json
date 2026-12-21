@@ -2,9 +2,9 @@
  "_meta": {
   "codice": "dlgs-150-2011",
   "nome": "Semplificazione dei riti civili (D.Lgs. 150/2011)",
-  "snapshot": "2026-09-23",
+  "snapshot": "2026-12-21",
   "formato": 2,
-  "consolidato_normattiva": "2025-03-29",
+  "consolidato_normattiva": "2026-11-28",
   "articoli": 39,
   "file": [
    "dlgs-150-2011.md"
@@ -117,17 +117,41 @@
     "data": "2025-03-28",
     "evento": "rp20",
     "atto_modificante": "D.L. 28 marzo 2025, n. 36"
+   },
+   {
+    "data": "2025-08-08",
+    "evento": "rp21",
+    "atto_modificante": "D.L. 8 agosto 2025, n. 117"
+   },
+   {
+    "data": "2025-10-07",
+    "evento": "rp22",
+    "atto_modificante": "L. 3 ottobre 2025, n. 148"
+   },
+   {
+    "data": "2026-06-12",
+    "evento": "rp23",
+    "atto_modificante": "D.L. 12 giugno 2026, n. 100"
+   },
+   {
+    "data": "2026-09-29",
+    "evento": "rp24",
+    "atto_modificante": "D.L. 29 settembre 2026, n. 168"
+   },
+   {
+    "data": "2026-11-27",
+    "evento": "rp25",
+    "atto_modificante": "L. 27 novembre 2026, n. 218"
    }
   ],
-  "ultima_versione": "2025-03-28",
+  "ultima_versione": "2026-11-27",
   "datazione": {
    "monoblocco": 39,
-   "api": 36,
-   "riportati": 2,
+   "api": 1,
+   "riportati": 37,
    "ignota": 1,
    "testo_diverso": 1,
-   "stima_anteriore": 33,
-   "chiamate": 37,
+   "chiamate": 2,
    "fonte": "API Open Data normattiva (articoloDataInizioVigenza), validata sul testo"
   }
  },
@@ -233,9 +257,9 @@
   "15": {
    "file": "dlgs-150-2011.md",
    "rubrica": "Dell'opposizione a decreto di pagamento di spese di giustizia",
-   "vigore_da": "2023-01-01",
+   "vigore_da": "2026-11-28",
    "datazione": "api",
-   "h": "b15833b05e6c"
+   "h": "2c0b0c31650c"
   },
   "16": {
    "file": "dlgs-150-2011.md",

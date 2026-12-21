@@ -2,9 +2,9 @@
  "_meta": {
   "codice": "dlgs-286-1998",
   "nome": "Testo unico immigrazione (D.Lgs. 286/1998)",
-  "snapshot": "2026-11-23",
+  "snapshot": "2026-12-21",
   "formato": 2,
-  "consolidato_normattiva": "2026-10-31",
+  "consolidato_normattiva": "2026-11-28",
   "articoli": 79,
   "file": [
    "dlgs-286-1998.md"
@@ -629,19 +629,29 @@
     "atto_modificante": "D.Lgs. 12 giugno 2026, n. 115"
    },
    {
-    "data": "2026-10-16",
+    "data": "2026-09-29",
     "evento": "rp127",
+    "atto_modificante": "D.L. 29 settembre 2026, n. 168"
+   },
+   {
+    "data": "2026-10-16",
+    "evento": "rp128",
     "atto_modificante": "D.Lgs. 25 settembre 2026, n. 186"
+   },
+   {
+    "data": "2026-11-27",
+    "evento": "rp129",
+    "atto_modificante": "L. 27 novembre 2026, n. 218"
    }
   ],
-  "ultima_versione": "2026-10-16",
+  "ultima_versione": "2026-11-27",
   "datazione": {
    "monoblocco": 79,
-   "api": 1,
-   "riportati": 77,
+   "api": 2,
+   "riportati": 76,
    "ignota": 1,
    "testo_diverso": 1,
-   "chiamate": 2,
+   "chiamate": 3,
    "fonte": "API Open Data normattiva (articoloDataInizioVigenza), validata sul testo"
   }
  },
@@ -768,9 +778,9 @@
   "10-ter": {
    "file": "dlgs-286-1998.md",
    "rubrica": "Disposizioni per l'identificazione dei cittadini stranieri rintracciati in posizione di irregolarita' o soccorsi nel corso di operazioni di salvataggio in mare o che non soddisfano le condizioni di ingresso di cui all'articolo 6 del regolamento (UE) 2016/399",
-   "vigore_da": "2026-06-12",
+   "vigore_da": "2026-11-28",
    "datazione": "api",
-   "h": "7316b8f01cc9"
+   "h": "2de243f82547"
   },
   "10-quater": {
    "file": "dlgs-286-1998.md",
@@ -1006,9 +1016,9 @@
   "28": {
    "file": "dlgs-286-1998.md",
    "rubrica": "Diritto all'unita' familiare",
-   "vigore_da": "2024-12-11",
+   "vigore_da": "2026-11-28",
    "datazione": "api",
-   "h": "1019bd3baddb"
+   "h": "72f35e7f06a3"
   },
   "29": {
    "file": "dlgs-286-1998.md",

@@ -1,6 +1,6 @@
 # Testo unico degli enti locali (D.Lgs. 267/2000) — Testo unico degli enti locali (D.Lgs. 267/2000)
 
-<!-- codice: tuel · snapshot: 2026-10-19 · consolidato-normattiva: 2026-10-07 · fonte: normattiva caricaAKN (urn:nir:stato:decreto.legislativo:2000-08-18;267) -->
+<!-- codice: tuel · snapshot: 2026-12-21 · consolidato-normattiva: 2026-10-07 · fonte: normattiva caricaAKN (urn:nir:stato:decreto.legislativo:2000-08-18;267) -->
 
 > **File di DATI, generato da macchina** (`scripts/codice_locale.py`): testo
 > ufficiale normattiva, letterale, con la data di vigenza di ciascun articolo.
@@ -3575,7 +3575,7 @@ Il D.Lgs. 23 giugno 2011, n. 118, come modificato dal D.Lgs. 10 agosto 2014, n. 
 
 1. Il ricorso all'indebitamento e' possibile solo se sussistono le seguenti condizioni :
 
-a) avvenuta approvazione del rendiconto dell'esercito del penultimo anno precedente quello in cui si intende deliberare il ricorso a forme di indebitamento;
+a) avvenuta approvazione del rendiconto dell'esercizio del penultimo anno precedente quello in cui si intende deliberare il ricorso a forme di indebitamento;
 
 b) avvenuta deliberazione del bilancio ((di previsione)) nel quale sono ((iscritti i relativi stanziamenti)).((83))
 

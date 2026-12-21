@@ -2,7 +2,7 @@
  "_meta": {
   "codice": "tuel",
   "nome": "Testo unico degli enti locali (D.Lgs. 267/2000)",
-  "snapshot": "2026-10-19",
+  "snapshot": "2026-12-21",
   "formato": 2,
   "consolidato_normattiva": "2026-10-07",
   "articoli": 294,
@@ -822,12 +822,12 @@
   "ultima_versione": "2026-10-06",
   "datazione": {
    "monoblocco": 294,
-   "api": 2,
-   "riportati": 291,
+   "api": 1,
+   "riportati": 292,
    "ignota": 1,
    "testo_diverso": 1,
    "stima_anteriore": 1,
-   "chiamate": 3,
+   "chiamate": 2,
    "urn_api": "urn:nir:stato:decreto.legislativo:2000;267",
    "fonte": "API Open Data normattiva (articoloDataInizioVigenza), validata sul testo"
   }
@@ -2322,7 +2322,7 @@
    "rubrica": "Attivazione delle fonti di finanziamento derivanti dal ricorso all'indebitamento",
    "vigore_da": "2014-09-12",
    "datazione": "api",
-   "h": "7421abd13619"
+   "h": "b8456bab9c85"
   },
   "204": {
    "file": "tuel.md",

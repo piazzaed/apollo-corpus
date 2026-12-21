@@ -2,9 +2,9 @@
  "_meta": {
   "codice": "dlgs-152-1997",
   "nome": "Obbligo di informare il lavoratore sulle condizioni del rapporto (D.Lgs. 152/1997)",
-  "snapshot": "2026-10-02",
+  "snapshot": "2026-12-21",
   "formato": 2,
-  "consolidato_normattiva": "2026-06-28",
+  "consolidato_normattiva": "2026-12-02",
   "articoli": 6,
   "file": [
    "dlgs-152-1997.md"
@@ -42,15 +42,20 @@
     "data": "2026-06-27",
     "evento": "rp5",
     "atto_modificante": "L. 25 giugno 2026, n. 112"
+   },
+   {
+    "data": "2026-11-14",
+    "evento": "rp6",
+    "atto_modificante": "D.Lgs. 2 novembre 2026, n. 208"
    }
   ],
-  "ultima_versione": "2026-06-27",
+  "ultima_versione": "2026-11-14",
   "datazione": {
    "monoblocco": 6,
-   "api": 6,
+   "api": 1,
+   "riportati": 5,
    "ignota": 0,
-   "stima_anteriore": 5,
-   "chiamate": 6,
+   "chiamate": 1,
    "fonte": "API Open Data normattiva (articoloDataInizioVigenza), validata sul testo"
   }
  },
@@ -65,9 +70,9 @@
   "1-bis": {
    "file": "dlgs-152-1997.md",
    "rubrica": "Ulteriori obblighi informativi nel caso di utilizzo di sistemi decisionali o di monitoraggio automatizzati",
-   "vigore_da": "2023-05-05",
+   "vigore_da": "2026-12-02",
    "datazione": "api",
-   "h": "30b97028a09c"
+   "h": "d572448aa9f0"
   },
   "2": {
    "file": "dlgs-152-1997.md",

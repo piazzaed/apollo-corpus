@@ -2,9 +2,9 @@
  "_meta": {
   "codice": "l-104-1992",
   "nome": "Legge-quadro sull'handicap (L. 104/1992)",
-  "snapshot": "2026-10-02",
+  "snapshot": "2026-12-21",
   "formato": 2,
-  "consolidato_normattiva": "2026-10-01",
+  "consolidato_normattiva": "2026-11-28",
   "articoli": 48,
   "file": [
    "l-104-1992.md"
@@ -217,15 +217,19 @@
     "data": "2026-09-30",
     "evento": "rp40",
     "atto_modificante": "D.L. 30 settembre 2026, n. 170"
+   },
+   {
+    "data": "2026-11-27",
+    "evento": "rp41",
+    "atto_modificante": "L. 27 novembre 2026, n. 219"
    }
   ],
-  "ultima_versione": "2026-09-30",
+  "ultima_versione": "2026-11-27",
   "datazione": {
    "monoblocco": 48,
    "api": 1,
    "riportati": 47,
    "ignota": 0,
-   "stima_anteriore": 1,
    "chiamate": 1,
    "fonte": "API Open Data normattiva (articoloDataInizioVigenza), validata sul testo"
   }
@@ -346,9 +350,9 @@
   "15": {
    "file": "l-104-1992.md",
    "rubrica": "Gruppi per l'inclusione scolastica",
-   "vigore_da": "2026-10-01",
+   "vigore_da": "2026-11-28",
    "datazione": "api",
-   "h": "ff58c8b537ec"
+   "h": "af6d02eb600c"
   },
   "16": {
    "file": "l-104-1992.md",

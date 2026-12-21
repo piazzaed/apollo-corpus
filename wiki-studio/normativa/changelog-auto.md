@@ -1,11 +1,55 @@
 # Changelog automatico del corpus normativo
 
-<!-- generato da scripts/corpus_diff.py il 2026-12-14 · 700 modifiche · file di DATI, non si modifica a mano -->
+<!-- generato da scripts/corpus_diff.py il 2026-12-21 · 707 modifiche · file di DATI, non si modifica a mano -->
 
 > Differenze rilevate fra snapshot successivi degli atti del corpus locale (`codici.json`), articolo per
 > articolo. **Non è una fonte**: dice che un articolo è cambiato fra due date e per quale atto (dal
 > lifecycle dell'export Akoma Ntoso di normattiva). Il Livello 0 lo usa come trappola con gate
 > intertemporale; la Sentinella come drift-report già pronto; il testo si legge sempre sul primario datato.
+
+## Testo unico degli enti locali (D.Lgs. 267/2000) (`tuel`)
+
+| articolo | tipo | vigore_da prima → dopo | atto modificante | snapshot |
+|---|---|---|---|---|
+| Art. 203 — Attivazione delle fonti di finanziamento derivanti dal ricorso all'indebitamento | modificato | 2014-09-12 → 2014-09-12 | non indicato nell’AKN | 2026-10-19 → 2026-12-21 |
+| Art. 255 — Acquisizione e gestione dei mezzi finanziari per il risanamento | modificato | 2026-08-08 → 2026-10-07 | L. 5 ottobre 2026, n. 174 | 2026-09-23 → 2026-10-19 |
+| Art. 91 — Assunzioni | note | 2026-08-08 → 2026-08-08 | L. 5 ottobre 2026, n. 174 | 2026-09-23 → 2026-10-19 |
+
+## Bilancio di previsione dello Stato per il 2020 (L. 160/2019) — contiene la disciplina dei monopattini elettrici (art. 1, co. 75 ss.) (`l-160-2019`)
+
+| articolo | tipo | vigore_da prima → dopo | atto modificante | snapshot |
+|---|---|---|---|---|
+| Art. 1 | modificato | — → — | non indicato nell’AKN | 2026-11-23 → 2026-12-21 |
+| Art. 1 | modificato | — → — | L. 29 ottobre 2026, n. 206; atto modificante non indicato (rp118) | 2026-11-16 → 2026-11-23 |
+| Art. 1 | note | — → — | non indicato nell’AKN | 2026-10-19 → 2026-11-16 |
+| Art. 1 | modificato | — → — | non indicato nell’AKN | 2026-09-25 → 2026-10-19 |
+
+## Legge-quadro sull'handicap (L. 104/1992) (`l-104-1992`)
+
+| articolo | tipo | vigore_da prima → dopo | atto modificante | snapshot |
+|---|---|---|---|---|
+| Art. 15 — Gruppi per l'inclusione scolastica | modificato | 2026-10-01 → 2026-11-28 | L. 27 novembre 2026, n. 219 | 2026-10-02 → 2026-12-21 |
+| Art. 15 — Gruppi per l'inclusione scolastica | modificato | 2019-09-12 → 2026-10-01 | D.L. 30 settembre 2026, n. 170 | 2026-09-23 → 2026-10-02 |
+
+## Testo unico immigrazione (D.Lgs. 286/1998) (`dlgs-286-1998`)
+
+| articolo | tipo | vigore_da prima → dopo | atto modificante | snapshot |
+|---|---|---|---|---|
+| Art. 28 — Diritto all'unita' familiare | modificato | 2024-12-11 → 2026-11-28 | L. 27 novembre 2026, n. 218 | 2026-11-23 → 2026-12-21 |
+| Art. 10-ter — Disposizioni per l'identificazione dei cittadini stranieri rintracciati in posizione di irregolarita' o soccorsi nel corso di operazioni di salvataggio in mare o che non soddisfano le condizioni di ingresso di cui all'articolo 6 del regolamento (UE) 2016/399 | modificato | 2026-06-12 → 2026-11-28 | L. 27 novembre 2026, n. 218 | 2026-11-23 → 2026-12-21 |
+| Art. 12 — Disposizioni contro le immigrazioni clandestine (Legge 6 marzo 1998, n. 40, art. 10) | modificato | 2026-06-12 → 2026-10-31 | D.Lgs. 25 settembre 2026, n. 186 | 2026-09-23 → 2026-11-23 |
+
+## Obbligo di informare il lavoratore sulle condizioni del rapporto (D.Lgs. 152/1997) (`dlgs-152-1997`)
+
+| articolo | tipo | vigore_da prima → dopo | atto modificante | snapshot |
+|---|---|---|---|---|
+| Art. 1-bis — Ulteriori obblighi informativi nel caso di utilizzo di sistemi decisionali o di monitoraggio automatizzati | modificato | 2023-05-05 → 2026-12-02 | D.Lgs. 2 novembre 2026, n. 208 | 2026-10-02 → 2026-12-21 |
+
+## Semplificazione dei riti civili (D.Lgs. 150/2011) (`dlgs-150-2011`)
+
+| articolo | tipo | vigore_da prima → dopo | atto modificante | snapshot |
+|---|---|---|---|---|
+| Art. 15 — Dell'opposizione a decreto di pagamento di spese di giustizia | modificato | 2023-01-01 → 2026-11-28 | D.L. 8 agosto 2025, n. 117; L. 3 ottobre 2025, n. 148; D.L. 12 giugno 2026, n. 100; D.L. 29 settembre 2026, n. 168; L. 27 novembre 2026, n. 218 | 2026-09-23 → 2026-12-21 |
 
 ## Testo unico imposta sulle successioni e donazioni (D.Lgs. 346/1990) (`tus`)
 
@@ -137,25 +181,11 @@
 | Art. 144-ter — Pubblicita' delle sentenze di assoluzione o proscioglimento. Segnalazioni al Garante | aggiunto | — → 2026-11-24 | L. 29 ottobre 2026, n. 201 | 2026-11-16 → 2026-11-24 |
 | Art. 144-bis — Revenge porn | note | 2021-12-08 → 2021-12-08 | non indicato nell’AKN | 2026-09-23 → 2026-11-16 |
 
-## Bilancio di previsione dello Stato per il 2020 (L. 160/2019) — contiene la disciplina dei monopattini elettrici (art. 1, co. 75 ss.) (`l-160-2019`)
-
-| articolo | tipo | vigore_da prima → dopo | atto modificante | snapshot |
-|---|---|---|---|---|
-| Art. 1 | modificato | — → — | L. 29 ottobre 2026, n. 206; atto modificante non indicato (rp118) | 2026-11-16 → 2026-11-23 |
-| Art. 1 | note | — → — | non indicato nell’AKN | 2026-10-19 → 2026-11-16 |
-| Art. 1 | modificato | — → — | non indicato nell’AKN | 2026-09-25 → 2026-10-19 |
-
 ## Abrogazione di reati e illeciti con sanzioni pecuniarie civili (D.Lgs. 7/2016) (`dlgs-7-2016`)
 
 | articolo | tipo | vigore_da prima → dopo | atto modificante | snapshot |
 |---|---|---|---|---|
 | Art. 2 — Modifiche al codice penale | modificato | 2016-02-06 → 2026-11-19 | atto modificante non indicato (rp2) | 2026-10-13 → 2026-11-23 |
-
-## Testo unico immigrazione (D.Lgs. 286/1998) (`dlgs-286-1998`)
-
-| articolo | tipo | vigore_da prima → dopo | atto modificante | snapshot |
-|---|---|---|---|---|
-| Art. 12 — Disposizioni contro le immigrazioni clandestine (Legge 6 marzo 1998, n. 40, art. 10) | modificato | 2026-06-12 → 2026-10-31 | D.Lgs. 25 settembre 2026, n. 186 | 2026-09-23 → 2026-11-23 |
 
 ## Forme pensionistiche complementari (D.Lgs. 252/2005) (`dlgs-252-2005`)
 
@@ -856,13 +886,6 @@
 | Art. 40 — Atti relativi ad operazioni soggette all'imposta sul valore aggiunto | modificato | 2017-01-01 → 2017-01-01 | non indicato nell’AKN | 2026-09-23 → 2026-09-28 |
 | Art. 5 — Registrazione in termine fisso e registrazione in caso d'uso | modificato | 2017-01-01 → 2017-01-01 | non indicato nell’AKN | 2026-09-23 → 2026-09-28 |
 
-## Testo unico degli enti locali (D.Lgs. 267/2000) (`tuel`)
-
-| articolo | tipo | vigore_da prima → dopo | atto modificante | snapshot |
-|---|---|---|---|---|
-| Art. 255 — Acquisizione e gestione dei mezzi finanziari per il risanamento | modificato | 2026-08-08 → 2026-10-07 | L. 5 ottobre 2026, n. 174 | 2026-09-23 → 2026-10-19 |
-| Art. 91 — Assunzioni | note | 2026-08-08 → 2026-08-08 | L. 5 ottobre 2026, n. 174 | 2026-09-23 → 2026-10-19 |
-
 ## Socio lavoratore di cooperativa (L. 142/2001) (`l-142-2001`)
 
 | articolo | tipo | vigore_da prima → dopo | atto modificante | snapshot |
@@ -903,12 +926,6 @@
 | articolo | tipo | vigore_da prima → dopo | atto modificante | snapshot |
 |---|---|---|---|---|
 | Art. 35 — Delega al Governo per la revisione e il riordino della disciplina concernente la motorizzazione e la circolazione stradale | modificato | 2024-12-14 → 2026-10-02 | L. 23 settembre 2026, n. 171 | 2026-09-25 → 2026-10-02 |
-
-## Legge-quadro sull'handicap (L. 104/1992) (`l-104-1992`)
-
-| articolo | tipo | vigore_da prima → dopo | atto modificante | snapshot |
-|---|---|---|---|---|
-| Art. 15 — Gruppi per l'inclusione scolastica | modificato | 2019-09-12 → 2026-10-01 | D.L. 30 settembre 2026, n. 170 | 2026-09-23 → 2026-10-02 |
 
 ## Equo canone — locazioni di immobili urbani (L. 392/1978) (`l-392-1978`)
 

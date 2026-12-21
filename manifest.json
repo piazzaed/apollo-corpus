@@ -1,24 +1,24 @@
 {
  "schema": 1,
- "generato_il": "2026-12-16T01:35Z",
+ "generato_il": "2026-12-21T09:13Z",
  "formato_indice": 2,
  "repo": "piazzaed/apollo-corpus",
  "fonti": {
   "aggiornati_api": "ok",
   "finestra": [
-   "2026-12-06",
-   "2026-12-14"
+   "2026-12-13",
+   "2026-12-21"
   ],
-  "atti_dichiarati": 3,
+  "atti_dichiarati": 1,
   "gu": "ok",
-  "gu_atti_normativi": 2
+  "gu_atti_normativi": 5
  },
  "atti": {
   "cad": {
    "snapshot": "2026-11-23",
    "consolidato": "2026-11-06",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_api",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_ricostruzione",
    "articoli": 123,
    "formato": 2,
    "in_movimento": true,
@@ -39,7 +39,7 @@
   "cap": {
    "snapshot": "2026-11-02",
    "consolidato": "2026-10-30",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 614,
    "formato": 2,
@@ -59,7 +59,7 @@
   "cc": {
    "snapshot": "2026-11-23",
    "consolidato": "2026-11-19",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 3250,
    "formato": 2,
@@ -99,8 +99,8 @@
   "ccii": {
    "snapshot": "2026-12-14",
    "consolidato": "2026-11-28",
-   "verificato_il": "2026-12-14",
-   "esito": "ricostruito",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_api",
    "articoli": 415,
    "formato": 2,
    "in_movimento": false,
@@ -119,8 +119,8 @@
   "cds": {
    "snapshot": "2026-09-23",
    "consolidato": "2026-04-25",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_api",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_ricostruzione",
    "articoli": 266,
    "formato": 2,
    "in_movimento": false,
@@ -139,7 +139,7 @@
   "cod-consumo": {
    "snapshot": "2026-11-02",
    "consolidato": "2026-10-22",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 253,
    "formato": 2,
@@ -159,7 +159,7 @@
   "cost": {
    "snapshot": "2026-09-23",
    "consolidato": "2023-10-22",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 139,
    "formato": 2,
@@ -179,8 +179,8 @@
   "cp": {
    "snapshot": "2026-11-23",
    "consolidato": "2026-10-31",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_ricostruzione",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_api",
    "articoli": 1001,
    "formato": 2,
    "in_movimento": false,
@@ -207,8 +207,8 @@
   "cpc": {
    "snapshot": "2026-11-23",
    "consolidato": "2026-02-20",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_api",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_ricostruzione",
    "articoli": 1056,
    "formato": 2,
    "in_movimento": false,
@@ -239,7 +239,7 @@
   "cpp": {
    "snapshot": "2026-11-23",
    "consolidato": "2026-11-19",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 908,
    "formato": 2,
@@ -299,7 +299,7 @@
   "disp-att-cc": {
    "snapshot": "2026-09-23",
    "consolidato": "2026-04-29",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 314,
    "formato": 2,
@@ -319,8 +319,8 @@
   "disp-att-cpc": {
    "snapshot": "2026-09-23",
    "consolidato": "2024-11-26",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_ricostruzione",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_api",
    "articoli": 307,
    "formato": 2,
    "in_movimento": false,
@@ -339,8 +339,8 @@
   "dl-1-2012": {
    "snapshot": "2026-09-23",
    "consolidato": "2026-01-10",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_api",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_ricostruzione",
    "articoli": 120,
    "formato": 2,
    "in_movimento": false,
@@ -359,7 +359,7 @@
   "dl-105-2019": {
    "snapshot": "2026-10-19",
    "consolidato": "2024-10-18",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 8,
    "formato": 2,
@@ -379,7 +379,7 @@
   "dl-132-2014": {
    "snapshot": "2026-09-23",
    "consolidato": "2025-01-25",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 39,
    "formato": 2,
@@ -399,8 +399,8 @@
   "dl-179-2012": {
    "snapshot": "2026-09-23",
    "consolidato": "2026-06-28",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_ricostruzione",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_api",
    "articoli": 85,
    "formato": 2,
    "in_movimento": false,
@@ -419,8 +419,8 @@
   "dl-203-2005": {
    "snapshot": "2026-10-24",
    "consolidato": "2026-01-01",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_api",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_ricostruzione",
    "articoli": 48,
    "formato": 2,
    "in_movimento": true,
@@ -441,7 +441,7 @@
   "dl-262-2006": {
    "snapshot": "2026-10-12",
    "consolidato": "2026-08-12",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 48,
    "formato": 2,
@@ -461,7 +461,7 @@
   "dl-269-2003": {
    "snapshot": "2026-10-24",
    "consolidato": "2026-01-01",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 64,
    "formato": 2,
@@ -481,8 +481,8 @@
   "dl-338-1989": {
    "snapshot": "2026-10-02",
    "consolidato": "2025-03-27",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_ricostruzione",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_api",
    "articoli": 10,
    "formato": 2,
    "in_movimento": false,
@@ -501,8 +501,8 @@
   "dl-394-2000": {
    "snapshot": "2026-09-23",
    "consolidato": "2002-03-07",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_api",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_ricostruzione",
    "articoli": 2,
    "formato": 2,
    "in_movimento": false,
@@ -521,7 +521,7 @@
   "dl-463-1983": {
    "snapshot": "2026-10-02",
    "consolidato": "2023-05-05",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 28,
    "formato": 2,
@@ -541,7 +541,7 @@
   "dl-62-2026": {
    "snapshot": "2026-10-02",
    "consolidato": "2026-06-28",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 30,
    "formato": 2,
@@ -561,8 +561,8 @@
   "dl-663-1979": {
    "snapshot": "2026-10-02",
    "consolidato": "2025-01-12",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_ricostruzione",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_api",
    "articoli": 52,
    "formato": 2,
    "in_movimento": false,
@@ -581,8 +581,8 @@
   "dl-7-2007": {
    "snapshot": "2026-10-24",
    "consolidato": "2025-04-08",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_api",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_ricostruzione",
    "articoli": 18,
    "formato": 2,
    "in_movimento": false,
@@ -601,7 +601,7 @@
   "dl-78-2009": {
    "snapshot": "2026-10-24",
    "consolidato": "2023-06-22",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 46,
    "formato": 2,
@@ -621,7 +621,7 @@
   "dl-87-2018": {
    "snapshot": "2026-11-09",
    "consolidato": "2026-10-22",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 26,
    "formato": 2,
@@ -641,8 +641,8 @@
   "dlgs-104-2022": {
    "snapshot": "2026-10-02",
    "consolidato": "2025-01-12",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_ricostruzione",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_api",
    "articoli": 17,
    "formato": 2,
    "in_movimento": false,
@@ -661,8 +661,8 @@
   "dlgs-11-2010": {
    "snapshot": "2026-10-19",
    "consolidato": "2025-03-21",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_api",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_ricostruzione",
    "articoli": 64,
    "formato": 2,
    "in_movimento": false,
@@ -681,7 +681,7 @@
   "dlgs-116-2017": {
    "snapshot": "2026-09-23",
    "consolidato": "2026-06-12",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 46,
    "formato": 2,
@@ -701,7 +701,7 @@
   "dlgs-122-2005": {
    "snapshot": "2026-09-23",
    "consolidato": "2022-03-03",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 18,
    "formato": 2,
@@ -721,8 +721,8 @@
   "dlgs-124-2004": {
    "snapshot": "2026-10-02",
    "consolidato": "2024-12-28",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_ricostruzione",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_api",
    "articoli": 20,
    "formato": 2,
    "in_movimento": false,
@@ -741,8 +741,8 @@
   "dlgs-136-2016": {
    "snapshot": "2026-10-02",
    "consolidato": "2023-03-21",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_api",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_ricostruzione",
    "articoli": 36,
    "formato": 2,
    "in_movimento": false,
@@ -761,7 +761,7 @@
   "dlgs-139-2024": {
    "snapshot": "2026-09-23",
    "consolidato": "2026-06-04",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 11,
    "formato": 2,
@@ -781,7 +781,7 @@
   "dlgs-148-2015": {
    "snapshot": "2026-10-02",
    "consolidato": "2026-01-01",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 54,
    "formato": 2,
@@ -801,8 +801,8 @@
   "dlgs-149-2022": {
    "snapshot": "2026-09-23",
    "consolidato": "2026-06-12",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_ricostruzione",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_api",
    "articoli": 52,
    "formato": 2,
    "in_movimento": false,
@@ -819,31 +819,29 @@
    }
   },
   "dlgs-150-2011": {
-   "snapshot": "2026-09-23",
-   "consolidato": "2025-03-29",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_api",
+   "snapshot": "2026-12-21",
+   "consolidato": "2026-11-28",
+   "verificato_il": "2026-12-21",
+   "esito": "ricostruito",
    "articoli": 39,
    "formato": 2,
-   "in_movimento": true,
-   "articoli_in_movimento": [
-    "15"
-   ],
+   "in_movimento": false,
+   "articoli_in_movimento": [],
    "file": {
     "dlgs-150-2011.md": {
-     "sha256": "6de3ba21ae665da583f65aa7445d7b20dea07a064fd9718586750ca5d2988b74",
-     "byte": 205422
+     "sha256": "e47f9aaef4d2cd039b384eff0a663566db5d39200073f084cdd784701fafb82a",
+     "byte": 205490
     },
     "dlgs-150-2011-indice.json": {
-     "sha256": "3005e9ab7a2d21fadff5a32a6da1189be47af83b3d6ead51489c8f233ba207e8",
-     "byte": 11689
+     "sha256": "4d52a9796b022a5dccc08f27495618ae21ef18aa01ab47d07eacfb142d0c31ec",
+     "byte": 12227
     }
    }
   },
   "dlgs-150-2022": {
    "snapshot": "2026-10-13",
    "consolidato": "2025-07-31",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 107,
    "formato": 2,
@@ -863,7 +861,7 @@
   "dlgs-151-2001": {
    "snapshot": "2026-10-02",
    "consolidato": "2026-01-01",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 95,
    "formato": 2,
@@ -883,8 +881,8 @@
   "dlgs-151-2015": {
    "snapshot": "2026-10-02",
    "consolidato": "2025-01-12",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_ricostruzione",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_api",
    "articoli": 43,
    "formato": 2,
    "in_movimento": false,
@@ -901,31 +899,29 @@
    }
   },
   "dlgs-152-1997": {
-   "snapshot": "2026-10-02",
-   "consolidato": "2026-06-28",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_api",
+   "snapshot": "2026-12-21",
+   "consolidato": "2026-12-02",
+   "verificato_il": "2026-12-21",
+   "esito": "ricostruito",
    "articoli": 6,
    "formato": 2,
-   "in_movimento": true,
-   "articoli_in_movimento": [
-    "1-bis"
-   ],
+   "in_movimento": false,
+   "articoli_in_movimento": [],
    "file": {
     "dlgs-152-1997.md": {
-     "sha256": "6340e913b1162d0ba02baa09ba442d0bc812503309f8ba3282e7b4a0165f9ae3",
-     "byte": 16941
+     "sha256": "ad31fe61e9ed9acf767b986b70e73bf02d4aa1568955d919578f689c1039d2a9",
+     "byte": 17300
     },
     "dlgs-152-1997-indice.json": {
-     "sha256": "d5205d09e20bdb9b1d64ce290ab90f679b269c547cca598973b8691e6f843c38",
-     "byte": 2422
+     "sha256": "4310cadfe4852fc77e51dc8cffd50dcc1424cf264807dadb406c0e387944e155",
+     "byte": 2531
     }
    }
   },
   "dlgs-152-2006": {
    "snapshot": "2026-11-30",
    "consolidato": "2026-11-12",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 452,
    "formato": 2,
@@ -947,7 +943,7 @@
   "dlgs-164-2024": {
    "snapshot": "2026-12-07",
    "consolidato": "2026-12-07",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 8,
    "formato": 2,
@@ -967,8 +963,8 @@
   "dlgs-165-2001": {
    "snapshot": "2026-12-14",
    "consolidato": "2026-10-07",
-   "verificato_il": "2026-12-14",
-   "esito": "ricostruito",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_api",
    "articoli": 106,
    "formato": 2,
    "in_movimento": false,
@@ -987,8 +983,8 @@
   "dlgs-196-2003": {
    "snapshot": "2026-11-24",
    "consolidato": "2026-11-24",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_api",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_ricostruzione",
    "articoli": 222,
    "formato": 2,
    "in_movimento": false,
@@ -1007,7 +1003,7 @@
   "dlgs-198-2006": {
    "snapshot": "2026-10-02",
    "consolidato": "2026-06-07",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 74,
    "formato": 2,
@@ -1027,7 +1023,7 @@
   "dlgs-202-2007": {
    "snapshot": "2026-12-07",
    "consolidato": "2026-12-07",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 15,
    "formato": 2,
@@ -1047,8 +1043,8 @@
   "dlgs-215-2003": {
    "snapshot": "2026-10-02",
    "consolidato": "2026-06-07",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_ricostruzione",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_api",
    "articoli": 9,
    "formato": 2,
    "in_movimento": false,
@@ -1067,8 +1063,8 @@
   "dlgs-216-2003": {
    "snapshot": "2026-10-02",
    "consolidato": "2026-06-07",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_api",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_ricostruzione",
    "articoli": 9,
    "formato": 2,
    "in_movimento": false,
@@ -1087,7 +1083,7 @@
   "dlgs-22-2015": {
    "snapshot": "2026-10-02",
    "consolidato": "2026-01-01",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 19,
    "formato": 2,
@@ -1107,7 +1103,7 @@
   "dlgs-23-2015": {
    "snapshot": "2026-09-23",
    "consolidato": "2025-07-24",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 12,
    "formato": 2,
@@ -1127,8 +1123,8 @@
   "dlgs-231-2001": {
    "snapshot": "2026-10-05",
    "consolidato": "2026-09-30",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_ricostruzione",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_api",
    "articoli": 110,
    "formato": 2,
    "in_movimento": false,
@@ -1147,8 +1143,8 @@
   "dlgs-231-2002": {
    "snapshot": "2026-09-23",
    "consolidato": "2020-01-01",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_api",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_ricostruzione",
    "articoli": 13,
    "formato": 2,
    "in_movimento": false,
@@ -1167,7 +1163,7 @@
   "dlgs-231-2007": {
    "snapshot": "2026-10-19",
    "consolidato": "2026-08-07",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 88,
    "formato": 2,
@@ -1187,7 +1183,7 @@
   "dlgs-24-2023": {
    "snapshot": "2026-10-02",
    "consolidato": "2026-01-24",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 25,
    "formato": 2,
@@ -1207,8 +1203,8 @@
   "dlgs-25-2008": {
    "snapshot": "2026-12-14",
    "consolidato": "2026-11-28",
-   "verificato_il": "2026-12-14",
-   "esito": "ricostruito",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_api",
    "articoli": 55,
    "formato": 2,
    "in_movimento": false,
@@ -1227,8 +1223,8 @@
   "dlgs-252-2005": {
    "snapshot": "2026-11-23",
    "consolidato": "2026-10-30",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_api",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_ricostruzione",
    "articoli": 55,
    "formato": 2,
    "in_movimento": false,
@@ -1247,7 +1243,7 @@
   "dlgs-259-2003": {
    "snapshot": "2026-11-02",
    "consolidato": "2026-08-07",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 267,
    "formato": 2,
@@ -1267,7 +1263,7 @@
   "dlgs-276-2003": {
    "snapshot": "2026-10-02",
    "consolidato": "2025-12-31",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 88,
    "formato": 2,
@@ -1287,8 +1283,8 @@
   "dlgs-28-2010": {
    "snapshot": "2026-09-25",
    "consolidato": "2025-01-25",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_ricostruzione",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_api",
    "articoli": 44,
    "formato": 2,
    "in_movimento": false,
@@ -1305,29 +1301,29 @@
    }
   },
   "dlgs-286-1998": {
-   "snapshot": "2026-11-23",
-   "consolidato": "2026-10-31",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_api",
+   "snapshot": "2026-12-21",
+   "consolidato": "2026-11-28",
+   "verificato_il": "2026-12-21",
+   "esito": "ricostruito",
    "articoli": 79,
    "formato": 2,
    "in_movimento": false,
    "articoli_in_movimento": [],
    "file": {
     "dlgs-286-1998.md": {
-     "sha256": "1acabedb00d0f2c38088df0cd46fca502d5d842d9a67874cae1f5e60316dc647",
-     "byte": 465074
+     "sha256": "d7766cccb02b4c5b14c4158534879b75ae2eeeb4184a9de8862885e7d9c09604",
+     "byte": 465548
     },
     "dlgs-286-1998-indice.json": {
-     "sha256": "6dbf5e1be0520b7e10a4f41499dcd57420825f470d3bcd296d73467d17537c21",
-     "byte": 30842
+     "sha256": "15d92c615ee8b27cc26a5fcd38018dea00d28041075ad8f58eb6385dac773244",
+     "byte": 31073
     }
    }
   },
   "dlgs-38-2000": {
    "snapshot": "2026-10-02",
    "consolidato": "2025-01-12",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 29,
    "formato": 2,
@@ -1347,7 +1343,7 @@
   "dlgs-504-1995": {
    "snapshot": "2026-12-07",
    "consolidato": "2026-11-24",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 122,
    "formato": 2,
@@ -1367,8 +1363,8 @@
   "dlgs-62-2024": {
    "snapshot": "2026-10-24",
    "consolidato": "2026-08-08",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_ricostruzione",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_api",
    "articoli": 41,
    "formato": 2,
    "in_movimento": false,
@@ -1387,8 +1383,8 @@
   "dlgs-66-2003": {
    "snapshot": "2026-10-02",
    "consolidato": "2019-01-01",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_api",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_ricostruzione",
    "articoli": 20,
    "formato": 2,
    "in_movimento": false,
@@ -1407,7 +1403,7 @@
   "dlgs-67-2011": {
    "snapshot": "2026-10-02",
    "consolidato": "2025-12-30",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 7,
    "formato": 2,
@@ -1427,7 +1423,7 @@
   "dlgs-7-2016": {
    "snapshot": "2026-11-23",
    "consolidato": "2026-11-19",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 13,
    "formato": 2,
@@ -1447,8 +1443,8 @@
   "dlgs-74-2000": {
    "snapshot": "2026-10-19",
    "consolidato": "2025-01-01",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_ricostruzione",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_api",
    "articoli": 34,
    "formato": 2,
    "in_movimento": false,
@@ -1467,8 +1463,8 @@
   "dlgs-80-1992": {
    "snapshot": "2026-10-02",
    "consolidato": "2007-01-01",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_api",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_ricostruzione",
    "articoli": 5,
    "formato": 2,
    "in_movimento": false,
@@ -1487,7 +1483,7 @@
   "dlgs-81-2008": {
    "snapshot": "2026-10-02",
    "consolidato": "2026-04-07",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 321,
    "formato": 2,
@@ -1521,7 +1517,7 @@
   "dlgs-81-2015": {
    "snapshot": "2026-12-07",
    "consolidato": "2026-12-02",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 66,
    "formato": 2,
@@ -1541,8 +1537,8 @@
   "dm-110-2023": {
    "snapshot": "2026-12-14",
    "consolidato": "2026-12-14",
-   "verificato_il": "2026-12-14",
-   "esito": "ricostruito",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_api",
    "articoli": 12,
    "formato": 2,
    "in_movimento": false,
@@ -1561,8 +1557,8 @@
   "dm-44-2011": {
    "snapshot": "2026-09-23",
    "consolidato": "2024-01-15",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_api",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_ricostruzione",
    "articoli": 39,
    "formato": 2,
    "in_movimento": false,
@@ -1581,7 +1577,7 @@
   "dm-55-2014": {
    "snapshot": "2026-09-23",
    "consolidato": "2022-10-23",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 30,
    "formato": 2,
@@ -1601,7 +1597,7 @@
   "dpr-1124-1965": {
    "snapshot": "2026-09-25",
    "consolidato": "2023-11-19",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 296,
    "formato": 2,
@@ -1625,8 +1621,8 @@
   "dpr-115-2002": {
    "snapshot": "2026-11-16",
    "consolidato": "2026-10-31",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_ricostruzione",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_api",
    "articoli": 317,
    "formato": 2,
    "in_movimento": false,
@@ -1645,8 +1641,8 @@
   "dpr-12-2025": {
    "snapshot": "2026-11-23",
    "consolidato": "2026-10-24",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_api",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_ricostruzione",
    "articoli": 5,
    "formato": 2,
    "in_movimento": false,
@@ -1665,7 +1661,7 @@
   "dpr-131-1986": {
    "snapshot": "2026-10-23",
    "consolidato": "2026-06-04",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 84,
    "formato": 2,
@@ -1685,7 +1681,7 @@
   "dpr-309-1990": {
    "snapshot": "2026-11-09",
    "consolidato": "2026-10-31",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 145,
    "formato": 2,
@@ -1705,8 +1701,8 @@
   "dpr-380-2001": {
    "snapshot": "2026-09-23",
    "consolidato": "2026-03-01",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_ricostruzione",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_api",
    "articoli": 151,
    "formato": 2,
    "in_movimento": false,
@@ -1725,8 +1721,8 @@
   "dpr-394-1999": {
    "snapshot": "2026-10-05",
    "consolidato": "2026-10-01",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_api",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_ricostruzione",
    "articoli": 75,
    "formato": 2,
    "in_movimento": false,
@@ -1745,7 +1741,7 @@
   "dpr-445-2000": {
    "snapshot": "2026-09-23",
    "consolidato": "2026-02-19",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 92,
    "formato": 2,
@@ -1765,7 +1761,7 @@
   "dpr-602-1973": {
    "snapshot": "2026-11-09",
    "consolidato": "2026-05-23",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 135,
    "formato": 2,
@@ -1789,8 +1785,8 @@
   "dpr-639-1970": {
    "snapshot": "2026-10-02",
    "consolidato": "2023-05-11",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_ricostruzione",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_api",
    "articoli": 59,
    "formato": 2,
    "in_movimento": false,
@@ -1807,31 +1803,29 @@
    }
   },
   "l-104-1992": {
-   "snapshot": "2026-10-02",
-   "consolidato": "2026-10-01",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_api",
+   "snapshot": "2026-12-21",
+   "consolidato": "2026-11-28",
+   "verificato_il": "2026-12-21",
+   "esito": "ricostruito",
    "articoli": 48,
    "formato": 2,
-   "in_movimento": true,
-   "articoli_in_movimento": [
-    "15"
-   ],
+   "in_movimento": false,
+   "articoli_in_movimento": [],
    "file": {
     "l-104-1992.md": {
-     "sha256": "5831dc521a2a149d706d342d93449e5c3a609e5228efdca2dc39337fc2a27a7d",
-     "byte": 176918
+     "sha256": "dd7282a90651953a19b743de6b454e098ced52e6a0282ba19eaeebd24b18c907",
+     "byte": 177446
     },
     "l-104-1992-indice.json": {
-     "sha256": "ebb119e676eea13621154d1ecb85d7ba254634573197e9ecc66afb0a8da08d2f",
-     "byte": 13758
+     "sha256": "abac5a57a43aa60f939ae93c6ebfb9b87f9a9e3386cd6b9a1e92d3aeb7be2170",
+     "byte": 13846
     }
    }
   },
   "l-106-2025": {
    "snapshot": "2026-11-30",
    "consolidato": "2026-11-30",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 5,
    "formato": 2,
@@ -1851,7 +1845,7 @@
   "l-108-1990": {
    "snapshot": "2026-10-02",
    "consolidato": "2003-07-14",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 6,
    "formato": 2,
@@ -1871,8 +1865,8 @@
   "l-108-1996": {
    "snapshot": "2026-09-23",
    "consolidato": "2025-08-10",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_ricostruzione",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_api",
    "articoli": 19,
    "formato": 2,
    "in_movimento": false,
@@ -1891,8 +1885,8 @@
   "l-118-1971": {
    "snapshot": "2026-09-25",
    "consolidato": "2021-12-21",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_api",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_ricostruzione",
    "articoli": 34,
    "formato": 2,
    "in_movimento": false,
@@ -1911,7 +1905,7 @@
   "l-13-1989": {
    "snapshot": "2026-09-23",
    "consolidato": "2020-07-17",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 12,
    "formato": 2,
@@ -1931,7 +1925,7 @@
   "l-130-1999": {
    "snapshot": "2026-11-09",
    "consolidato": "2026-10-30",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 33,
    "formato": 2,
@@ -1951,8 +1945,8 @@
   "l-132-2025": {
    "snapshot": "2026-10-13",
    "consolidato": "2026-06-27",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_ricostruzione",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_api",
    "articoli": 28,
    "formato": 2,
    "in_movimento": false,
@@ -1971,8 +1965,8 @@
   "l-1338-1962": {
    "snapshot": "2026-10-02",
    "consolidato": "2025-01-12",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_api",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_ricostruzione",
    "articoli": 26,
    "formato": 2,
    "in_movimento": false,
@@ -1991,7 +1985,7 @@
   "l-142-2001": {
    "snapshot": "2026-10-19",
    "consolidato": "2013-08-23",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 7,
    "formato": 2,
@@ -2011,7 +2005,7 @@
   "l-146-1990": {
    "snapshot": "2026-10-02",
    "consolidato": "2018-08-02",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 21,
    "formato": 2,
@@ -2031,8 +2025,8 @@
   "l-150-1992": {
    "snapshot": "2026-10-24",
    "consolidato": "2022-09-27",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_ricostruzione",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_api",
    "articoli": 14,
    "formato": 2,
    "in_movimento": false,
@@ -2049,21 +2043,21 @@
    }
   },
   "l-160-2019": {
-   "snapshot": "2026-11-23",
-   "consolidato": "2026-11-19",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_api",
+   "snapshot": "2026-12-21",
+   "consolidato": "2026-11-27",
+   "verificato_il": "2026-12-21",
+   "esito": "ricostruito",
    "articoli": 19,
    "formato": 2,
    "in_movimento": false,
    "articoli_in_movimento": [],
    "file": {
     "l-160-2019.md": {
-     "sha256": "a75857cb2e20e5f072bf671bdd8a9e41c80a0a37e5fbadbb4fc8c772c3e941b0",
-     "byte": 769024
+     "sha256": "a2dc5f1b6409d6b7c555c80966fd4ca2556ded9c64b14b1f6189f58e9b113593",
+     "byte": 768492
     },
     "l-160-2019-indice.json": {
-     "sha256": "abaaf862000734d5c8eaecc3dea4779adabb236bc6b4eda53d00bbfb82a080bc",
+     "sha256": "8e964d4505a663d5550417f59cf13f65c8629158f10f81345bf98c99994862f6",
      "byte": 17569
     }
    }
@@ -2071,7 +2065,7 @@
   "l-177-2024": {
    "snapshot": "2026-10-02",
    "consolidato": "2026-10-02",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 36,
    "formato": 2,
@@ -2091,7 +2085,7 @@
   "l-18-1980": {
    "snapshot": "2026-10-24",
    "consolidato": "2000-11-13",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 4,
    "formato": 2,
@@ -2111,8 +2105,8 @@
   "l-183-2010": {
    "snapshot": "2026-10-02",
    "consolidato": "2023-12-31",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_ricostruzione",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_api",
    "articoli": 50,
    "formato": 2,
    "in_movimento": false,
@@ -2131,8 +2125,8 @@
   "l-203-2024": {
    "snapshot": "2026-10-26",
    "consolidato": "2026-10-07",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_api",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_ricostruzione",
    "articoli": 34,
    "formato": 2,
    "in_movimento": false,
@@ -2151,7 +2145,7 @@
   "l-218-1995": {
    "snapshot": "2026-09-23",
    "consolidato": "2023-01-01",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 80,
    "formato": 2,
@@ -2171,7 +2165,7 @@
   "l-222-1984": {
    "snapshot": "2026-09-25",
    "consolidato": "2009-07-04",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 15,
    "formato": 2,
@@ -2191,8 +2185,8 @@
   "l-223-1991": {
    "snapshot": "2026-10-02",
    "consolidato": "2021-10-22",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_ricostruzione",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_api",
    "articoli": 31,
    "formato": 2,
    "in_movimento": false,
@@ -2211,8 +2205,8 @@
   "l-24-2017": {
    "snapshot": "2026-09-23",
    "consolidato": "2023-01-01",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_api",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_ricostruzione",
    "articoli": 18,
    "formato": 2,
    "in_movimento": false,
@@ -2231,7 +2225,7 @@
   "l-241-1990": {
    "snapshot": "2026-09-23",
    "consolidato": "2026-04-21",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 51,
    "formato": 2,
@@ -2251,7 +2245,7 @@
   "l-247-2012": {
    "snapshot": "2026-09-23",
    "consolidato": "2026-08-26",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 69,
    "formato": 2,
@@ -2271,8 +2265,8 @@
   "l-249-1997": {
    "snapshot": "2026-10-24",
    "consolidato": "2024-05-02",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_ricostruzione",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_api",
    "articoli": 8,
    "formato": 2,
    "in_movimento": false,
@@ -2291,8 +2285,8 @@
   "l-260-1949": {
    "snapshot": "2026-10-02",
    "consolidato": "2026-01-01",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_api",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_ricostruzione",
    "articoli": 8,
    "formato": 2,
    "in_movimento": false,
@@ -2311,7 +2305,7 @@
   "l-287-1990": {
    "snapshot": "2026-09-23",
    "consolidato": "2024-08-10",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 53,
    "formato": 2,
@@ -2331,7 +2325,7 @@
   "l-295-1990": {
    "snapshot": "2026-12-07",
    "consolidato": "2026-12-07",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 4,
    "formato": 2,
@@ -2351,8 +2345,8 @@
   "l-297-1982": {
    "snapshot": "2026-10-02",
    "consolidato": "2022-11-10",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_ricostruzione",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_api",
    "articoli": 5,
    "formato": 2,
    "in_movimento": false,
@@ -2371,8 +2365,8 @@
   "l-300-1970": {
    "snapshot": "2026-09-23",
    "consolidato": "2025-11-06",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_api",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_ricostruzione",
    "articoli": 41,
    "formato": 2,
    "in_movimento": false,
@@ -2391,7 +2385,7 @@
   "l-335-1995": {
    "snapshot": "2026-10-02",
    "consolidato": "2026-02-20",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 17,
    "formato": 2,
@@ -2411,7 +2405,7 @@
   "l-339-1958": {
    "snapshot": "2026-10-02",
    "consolidato": "2009-12-14",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 21,
    "formato": 2,
@@ -2431,8 +2425,8 @@
   "l-374-1991": {
    "snapshot": "2026-10-13",
    "consolidato": "2024-09-14",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_ricostruzione",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_api",
    "articoli": 56,
    "formato": 2,
    "in_movimento": false,
@@ -2451,8 +2445,8 @@
   "l-392-1978": {
    "snapshot": "2026-09-25",
    "consolidato": "2014-11-12",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_api",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_ricostruzione",
    "articoli": 85,
    "formato": 2,
    "in_movimento": false,
@@ -2471,7 +2465,7 @@
   "l-4-1953": {
    "snapshot": "2026-10-02",
    "consolidato": "2026-06-28",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 6,
    "formato": 2,
@@ -2491,7 +2485,7 @@
   "l-401-1989": {
    "snapshot": "2026-10-19",
    "consolidato": "2025-08-10",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 19,
    "formato": 2,
@@ -2511,8 +2505,8 @@
   "l-428-1990": {
    "snapshot": "2026-10-02",
    "consolidato": "2024-09-28",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_ricostruzione",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_api",
    "articoli": 73,
    "formato": 2,
    "in_movimento": false,
@@ -2531,8 +2525,8 @@
   "l-431-1998": {
    "snapshot": "2026-09-23",
    "consolidato": "2020-01-01",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_api",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_ricostruzione",
    "articoli": 16,
    "formato": 2,
    "in_movimento": false,
@@ -2551,7 +2545,7 @@
   "l-47-1948": {
    "snapshot": "2026-10-13",
    "consolidato": "2021-07-15",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 25,
    "formato": 2,
@@ -2571,7 +2565,7 @@
   "l-47-1985": {
    "snapshot": "2026-09-23",
    "consolidato": "2024-10-10",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 53,
    "formato": 2,
@@ -2591,8 +2585,8 @@
   "l-49-2023": {
    "snapshot": "2026-12-14",
    "consolidato": "2026-12-14",
-   "verificato_il": "2026-12-14",
-   "esito": "ricostruito",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_api",
    "articoli": 13,
    "formato": 2,
    "in_movimento": false,
@@ -2611,8 +2605,8 @@
   "l-53-1994": {
    "snapshot": "2026-09-23",
    "consolidato": "2024-11-26",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_api",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_ricostruzione",
    "articoli": 14,
    "formato": 2,
    "in_movimento": false,
@@ -2631,7 +2625,7 @@
   "l-53-2000": {
    "snapshot": "2026-10-02",
    "consolidato": "2022-08-13",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 28,
    "formato": 2,
@@ -2651,7 +2645,7 @@
   "l-533-1973": {
    "snapshot": "2026-10-02",
    "consolidato": "2002-07-01",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 30,
    "formato": 2,
@@ -2671,8 +2665,8 @@
   "l-54-1977": {
    "snapshot": "2026-12-14",
    "consolidato": "2026-12-14",
-   "verificato_il": "2026-12-14",
-   "esito": "ricostruito",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_api",
    "articoli": 4,
    "formato": 2,
    "in_movimento": false,
@@ -2691,8 +2685,8 @@
   "l-549-1993": {
    "snapshot": "2026-10-19",
    "consolidato": "2002-08-28",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_api",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_ricostruzione",
    "articoli": 17,
    "formato": 2,
    "in_movimento": false,
@@ -2711,7 +2705,7 @@
   "l-590-1965": {
    "snapshot": "2026-09-23",
    "consolidato": "2022-07-16",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 39,
    "formato": 2,
@@ -2731,7 +2725,7 @@
   "l-604-1966": {
    "snapshot": "2026-11-09",
    "consolidato": "2026-10-29",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 14,
    "formato": 2,
@@ -2751,8 +2745,8 @@
   "l-633-1941": {
    "snapshot": "2026-10-24",
    "consolidato": "2026-06-12",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_ricostruzione",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_api",
    "articoli": 308,
    "formato": 2,
    "in_movimento": true,
@@ -2773,8 +2767,8 @@
   "l-654-1975": {
    "snapshot": "2026-10-19",
    "consolidato": "2018-04-06",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_api",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_ricostruzione",
    "articoli": 4,
    "formato": 2,
    "in_movimento": false,
@@ -2793,7 +2787,7 @@
   "l-67-2006": {
    "snapshot": "2026-10-02",
    "consolidato": "2011-10-06",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 4,
    "formato": 2,
@@ -2813,7 +2807,7 @@
   "l-68-1999": {
    "snapshot": "2026-10-02",
    "consolidato": "2026-06-28",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 24,
    "formato": 2,
@@ -2833,8 +2827,8 @@
   "l-689-1981": {
    "snapshot": "2026-09-23",
    "consolidato": "2026-05-29",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_ricostruzione",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_api",
    "articoli": 159,
    "formato": 2,
    "in_movimento": true,
@@ -2856,8 +2850,8 @@
   "l-742-1969": {
    "snapshot": "2026-09-23",
    "consolidato": "2015-08-21",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_api",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_ricostruzione",
    "articoli": 6,
    "formato": 2,
    "in_movimento": false,
@@ -2876,7 +2870,7 @@
   "l-76-2016": {
    "snapshot": "2026-09-23",
    "consolidato": "2024-04-25",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 1,
    "formato": 2,
@@ -2896,7 +2890,7 @@
   "l-81-2017": {
    "snapshot": "2026-10-02",
    "consolidato": "2026-01-01",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 26,
    "formato": 2,
@@ -2916,8 +2910,8 @@
   "l-817-1971": {
    "snapshot": "2026-09-23",
    "consolidato": "2016-08-25",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_ricostruzione",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_api",
    "articoli": 18,
    "formato": 2,
    "in_movimento": false,
@@ -2936,8 +2930,8 @@
   "l-89-2001": {
    "snapshot": "2026-09-23",
    "consolidato": "2026-06-12",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_api",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_ricostruzione",
    "articoli": 15,
    "formato": 2,
    "in_movimento": false,
@@ -2956,7 +2950,7 @@
   "l-890-1982": {
    "snapshot": "2026-11-24",
    "consolidato": "2019-01-01",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 17,
    "formato": 2,
@@ -2976,7 +2970,7 @@
   "l-898-1970": {
    "snapshot": "2026-09-23",
    "consolidato": "2024-11-26",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 16,
    "formato": 2,
@@ -2996,8 +2990,8 @@
   "l-898-1986": {
    "snapshot": "2026-10-19",
    "consolidato": "2022-11-06",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_ricostruzione",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_api",
    "articoli": 5,
    "formato": 2,
    "in_movimento": false,
@@ -3016,8 +3010,8 @@
   "l-92-2012": {
    "snapshot": "2026-10-02",
    "consolidato": "2026-04-07",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_api",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_ricostruzione",
    "articoli": 4,
    "formato": 2,
    "in_movimento": false,
@@ -3036,7 +3030,7 @@
   "ord-giud": {
    "snapshot": "2026-11-24",
    "consolidato": "2026-10-23",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 324,
    "formato": 2,
@@ -3058,7 +3052,7 @@
   "preleggi": {
    "snapshot": "2026-11-23",
    "consolidato": "2026-11-19",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 31,
    "formato": 2,
@@ -3078,8 +3072,8 @@
   "rd-267-1942": {
    "snapshot": "2026-09-23",
    "consolidato": "2023-01-01",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_ricostruzione",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_api",
    "articoli": 301,
    "formato": 2,
    "in_movimento": false,
@@ -3098,8 +3092,8 @@
   "rd-773-1931": {
    "snapshot": "2026-10-13",
    "consolidato": "2026-04-25",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_api",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_ricostruzione",
    "articoli": 234,
    "formato": 2,
    "in_movimento": false,
@@ -3118,7 +3112,7 @@
   "reg-cds": {
    "snapshot": "2026-11-16",
    "consolidato": "2026-10-28",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 409,
    "formato": 2,
@@ -3138,7 +3132,7 @@
   "tu-347-1990": {
    "snapshot": "2026-09-23",
    "consolidato": "2026-08-12",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 21,
    "formato": 2,
@@ -3158,8 +3152,8 @@
   "tub": {
    "snapshot": "2026-12-14",
    "consolidato": "2026-10-30",
-   "verificato_il": "2026-12-14",
-   "esito": "ricostruito",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_api",
    "articoli": 388,
    "formato": 2,
    "in_movimento": false,
@@ -3176,21 +3170,21 @@
    }
   },
   "tuel": {
-   "snapshot": "2026-10-19",
+   "snapshot": "2026-12-21",
    "consolidato": "2026-10-07",
-   "verificato_il": "2026-12-14",
-   "esito": "confermato_api",
+   "verificato_il": "2026-12-21",
+   "esito": "ricostruito",
    "articoli": 294,
    "formato": 2,
    "in_movimento": false,
    "articoli_in_movimento": [],
    "file": {
     "tuel.md": {
-     "sha256": "1ce3bb7cad44afb8c7c4758f8a7b8fed8e2274a9436069bbb89e74aefb7d170f",
-     "byte": 614317
+     "sha256": "154eca49ebfdb7601269459c6e49810e11f78f0936597dda234602e233482511",
+     "byte": 614318
     },
     "tuel-indice.json": {
-     "sha256": "203b8e6408192792ab8363e43b915e141399ba8fa1c3d9f4359d4690787bc101",
+     "sha256": "4b906dad5396583ba0d4532bb35a38c417abba27bd5671787d904e270b1d2588",
      "byte": 69013
     }
    }
@@ -3198,7 +3192,7 @@
   "tuf": {
    "snapshot": "2026-11-16",
    "consolidato": "2026-10-30",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 574,
    "formato": 2,
@@ -3218,7 +3212,7 @@
   "tuir": {
    "snapshot": "2026-10-23",
    "consolidato": "2026-09-26",
-   "verificato_il": "2026-12-14",
+   "verificato_il": "2026-12-21",
    "esito": "confermato_api",
    "articoli": 236,
    "formato": 2,
@@ -3238,8 +3232,8 @@
   "tus": {
    "snapshot": "2026-12-14",
    "consolidato": "2026-08-12",
-   "verificato_il": "2026-12-14",
-   "esito": "ricostruito",
+   "verificato_il": "2026-12-21",
+   "esito": "confermato_api",
    "articoli": 66,
    "formato": 2,
    "in_movimento": false,
@@ -3263,13 +3257,13 @@
  },
  "changelog": {
   "file": "wiki-studio/normativa/changelog-auto.json",
-  "sha256": "dbce4a96c4abf4b47ce8b810842bc1b990ba0f2c8ed974b835772a41f4866ec4",
-  "byte": 390366
+  "sha256": "6e540e44dea9907135aa563f124aedcc627ebf9d62e83fbd6d51d39812584140",
+  "byte": 394794
  },
  "movimento": {
   "file": "wiki-studio/normativa/movimento.json",
-  "sha256": "466318aa2b058212e20b5d425e07f553e4fc57ea32453348bc4b2efd3b76d107",
-  "byte": 8069
+  "sha256": "e02bdc96a945d1e2a1b4cdcc3da8394c9ae76a46516457d58f0c2864313c7bd7",
+  "byte": 6109
  },
  "secondo_livello": {
   "agcom-reg-controversie": {
