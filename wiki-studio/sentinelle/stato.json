@@ -1,7 +1,7 @@
 {
  "_meta": {
   "descrizione": "Stato dell'ultimo giro delle sentinelle automatiche (GitHub Action «sentinelle» del corpus pubblico), per area.",
-  "aggiornato_il": "2026-12-21T09:25Z"
+  "aggiornato_il": "2026-12-21T09:35Z"
  },
  "aree": {
   "dati": {
@@ -12,7 +12,7 @@
    ]
   },
   "normativa": {
-   "ultimo_giro": "2026-12-16",
+   "ultimo_giro": "2026-12-21",
    "esito": "ok",
    "da_ricontrollare": [
     "immigrazione_37_2025",
