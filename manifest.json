@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generato_il": "2026-12-21T09:22Z",
+ "generato_il": "2026-12-22T13:00Z",
  "formato_indice": 2,
  "repo": "piazzaed/apollo-corpus",
  "fonti": {
@@ -3397,15 +3397,15 @@
  "lavoro": {
   "file": {
    "ccnl/accordi.json": {
-    "sha256": "0e1bfe3c40c6e725be30c74f50910e309e41540fb11caca4e8db59da3041dade",
+    "sha256": "88d52c5304eae0a51218a7969104c44229eec0a623d6addea7efcfefed264e4d",
     "byte": 1615564
    },
    "ccnl/indice.json": {
-    "sha256": "33bc219eacd1649e16d693f3927fa1a8bef3f0b6014bcb571592235f643ded3d",
+    "sha256": "64fdd1cba26c2ea4e5dcab0ba94a8d80e23078cd3a93d7c0dc224c13e62682ce",
     "byte": 519587
    },
    "ccnl/novita.json": {
-    "sha256": "cc9d09b5425c130bf49d70966974aa8a908fd931aa5c805a39d627eec525ecdc",
+    "sha256": "6eb3746e4e0b9123b9dba843c68d5e427d93957dc638d1b429b3a6e2be89433c",
     "byte": 22777
    },
    "dati/dati-lavoro.json": {
@@ -3437,7 +3437,7 @@
     "byte": 12172
    },
    "memento/collaborazioni-coordinate.md": {
-    "sha256": "0a09cf30a770bcd546cba0f6ded3a71a031de4fe81fe3fbdc3ec458500bb1b17",
+    "sha256": "1a9c5554c313a8b8d5eecd043b6ee13170b3d351ec122f13d4d0aead24678cdb",
     "byte": 10230
    },
    "memento/conciliazione-arbitrato.md": {
@@ -3457,7 +3457,7 @@
     "byte": 12114
    },
    "memento/controlli-distanza.md": {
-    "sha256": "a175f9ee02595023f9c58a9be0d527ac7cb570d26babc893f57100d0928a35d4",
+    "sha256": "65877a87bd1be1d9633eca1bd2cdcdb1c221b5bdba608fc2187407cc131202ef",
     "byte": 12185
    },
    "memento/crediti-lavoro-accessori.md": {
@@ -3497,7 +3497,7 @@
     "byte": 8675
    },
    "memento/etero-organizzazione.md": {
-    "sha256": "1e2ddf9a5f1c50a9cfb99573f50aa5f077f574c66c6a8e1d74a430a4170c8b10",
+    "sha256": "72c66abee4cb3de40c04fd996d8c2a6d9969616975674d68412b034dc6f05f08",
     "byte": 8668
    },
    "memento/ferie.md": {
@@ -3517,7 +3517,7 @@
     "byte": 5268
    },
    "memento/indice.json": {
-    "sha256": "60cb5520db504f7dc6626769ec674508092f8273726d8e1c3f274cab4b284a25",
+    "sha256": "123c4ba143aeeac78d9a7f4649d3ecd75a3cca6c4ee84f179c6f6476bafc5cdf",
     "byte": 96479
    },
    "memento/infortunio-malattia-professionale.md": {
@@ -3557,7 +3557,7 @@
     "byte": 7628
    },
    "memento/lavoro-piattaforma.md": {
-    "sha256": "d80b607dfaca01aaa1014ed2e3032a89c2d6351c81f3aa691491098235141cd7",
+    "sha256": "122ad26e645b9f6b57d5e1da61a75210c76c5a9d4a9325d10a1dc5a5e635f302",
     "byte": 14281
    },
    "memento/lavoro-straordinario.md": {
@@ -3673,7 +3673,7 @@
     "byte": 10585
    },
    "memento/privacy-lavoratore.md": {
-    "sha256": "bc6db00333bc0e7f38b07f39d2ce0b851866f6bc9a320a0360c8f6cdc7f9e09e",
+    "sha256": "e01d4b2996796879afc6f658957b6f6c241837ea9da7922c648c62b04e0b1af0",
     "byte": 9747
    },
    "memento/pubblico-impiego.md": {
@@ -3753,12 +3753,12 @@
     "byte": 886
    },
    "prassi/indice.json": {
-    "sha256": "4a56d69699fd34863e34430fb0cbbc012ddb1e58e3cfa27239c91aa82d0a72e7",
-    "byte": 4498584
+    "sha256": "fa2b30a7ca4b3f3179bdb465770ffe5faf549d1d416e45133940751aa578e128",
+    "byte": 4499999
    }
   },
   "descrizione": "stato del triage del memento",
-  "ultimo_triage": "2026-12-21"
+  "ultimo_triage": "2026-12-22"
  },
  "cassazione": {
   "file": {
