@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generato_il": "2026-12-22T13:01Z",
+ "generato_il": "2026-12-22T13:11Z",
  "versione_sentinelle": 2,
  "aree": {
   "successioni": {
@@ -96,13 +96,13 @@
   "normativa": {
    "file": {
     "wiki-studio/normativa/changelog-riforme.md": {
-     "sha256": "88ecae020b4e8b23b98f6ed9a421ccd6c9b702c5900574f5aa73264417fdce31",
-     "byte": 88475,
+     "sha256": "6895b049f2102b92e156771fa881ac3930b4fb2c1fcfeb1960a09d869082a53f",
+     "byte": 89209,
      "proprietario": "action"
     },
     "wiki-studio/normativa/changelog-riforme.meta.json": {
-     "sha256": "e1590c6623e52be5a845fc39299d7d65ed853eea1ba4fcffc6d8f06a32df0e80",
-     "byte": 50994,
+     "sha256": "79aa91640f6f5767aa42fe7fd766a6747f9e71ba0ec4b56baa1fa519f4904697",
+     "byte": 51409,
      "proprietario": "action"
     },
     "wiki-studio/normativa/drift-reports/2026-10-11.md": {
@@ -270,9 +270,14 @@
      "byte": 9849,
      "proprietario": "action"
     },
+    "wiki-studio/normativa/drift-reports/2026-12-22.md": {
+     "sha256": "7171d6ac2ddf5433c286d18d1a1f0f8d63b52eefb6302efe95c624e753cabd26",
+     "byte": 8486,
+     "proprietario": "action"
+    },
     "wiki-studio/normativa/sentinella-debito.json": {
-     "sha256": "8b6f16c62cf00aa0a1a334381a56e3f2b0f09a6f293031a70ac25f44439ca265",
-     "byte": 149394,
+     "sha256": "87f8352a883c9ebb9ec45b7fd3ab96a4eef866c1ffb6313230895e4141e5b7fb",
+     "byte": 149534,
      "proprietario": "action"
     },
     "wiki-studio/normativa/stato-orientamenti.md": {
@@ -287,7 +292,7 @@
     }
    },
    "stato": {
-    "ultimo_giro": "2026-12-21",
+    "ultimo_giro": "2026-12-22",
     "esito": "ok",
     "da_ricontrollare": [
      "immigrazione_37_2025",
@@ -1516,7 +1521,7 @@
      "proprietario": "action"
     },
     "wiki-studio/sentinelle/stato.json": {
-     "sha256": "5300ffe18bed539a55bbaeecae9d944aa06a7620315e9c8bab7f475539218b6b",
+     "sha256": "14c14d346f5e2750ef65aad905a91df4e9bc89213e205cae0a303dc610291f35",
      "byte": 844,
      "proprietario": "action"
     },
