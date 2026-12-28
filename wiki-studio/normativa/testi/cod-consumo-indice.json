@@ -2,10 +2,10 @@
  "_meta": {
   "codice": "cod-consumo",
   "nome": "Codice del consumo (D.Lgs. 206/2005)",
-  "snapshot": "2026-11-02",
+  "snapshot": "2026-12-28",
   "formato": 2,
-  "consolidato_normattiva": "2026-10-22",
-  "articoli": 253,
+  "consolidato_normattiva": "2026-12-06",
+  "articoli": 254,
   "file": [
    "cod-consumo.md"
   ],
@@ -327,17 +327,22 @@
     "data": "2026-10-07",
     "evento": "rp62",
     "atto_modificante": "D.Lgs. 25 settembre 2026, n. 176"
+   },
+   {
+    "data": "2026-11-21",
+    "evento": "rp63",
+    "atto_modificante": "D.Lgs. 6 novembre 2026, n. 211"
    }
   ],
-  "ultima_versione": "2026-10-07",
+  "ultima_versione": "2026-11-21",
   "datazione": {
-   "monoblocco": 253,
-   "api": 16,
+   "monoblocco": 254,
+   "api": 17,
    "riportati": 235,
    "ignota": 2,
    "testo_diverso": 2,
-   "stima_anteriore": 3,
-   "chiamate": 18,
+   "stima_anteriore": 5,
+   "chiamate": 19,
    "fonte": "API Open Data normattiva (articoloDataInizioVigenza), validata sul testo"
   }
  },
@@ -359,9 +364,9 @@
   "3": {
    "file": "cod-consumo.md",
    "rubrica": "Definizioni",
-   "vigore_da": "2026-05-16",
+   "vigore_da": "2026-12-06",
    "datazione": "api",
-   "h": "290647002583"
+   "h": "53663d3fa4b7"
   },
   "4": {
    "file": "cod-consumo.md",
@@ -1471,10 +1476,10 @@
   },
   "111": {
    "file": "cod-consumo.md",
-   "rubrica": "Responsabilita' del produttore",
-   "vigore_da": "2005-10-23",
+   "rubrica": "",
+   "vigore_da": "2026-12-06",
    "datazione": "api",
-   "h": "af97b074bac7"
+   "h": "4de497f48f7a"
   },
   "112": {
    "file": "cod-consumo.md",
@@ -1492,101 +1497,108 @@
   },
   "114": {
    "file": "cod-consumo.md",
-   "rubrica": "Responsabilita' del produttore",
-   "vigore_da": "2005-10-23",
+   "rubrica": "Responsabilita' dell'operatore economico",
+   "vigore_da": "2026-12-06",
    "datazione": "api",
-   "h": "2eaf00b5f99c"
+   "h": "f6ef976f265a"
   },
   "115": {
    "file": "cod-consumo.md",
-   "rubrica": "Prodotto e produttore",
-   "vigore_da": "2007-12-14",
+   "rubrica": "Definizioni",
+   "vigore_da": "2026-12-06",
    "datazione": "api",
-   "h": "ddeb3bfbbb9e"
+   "h": "56692d64061b"
   },
   "116": {
    "file": "cod-consumo.md",
-   "rubrica": "Responsabilita' del fornitore",
-   "vigore_da": "2005-10-23",
+   "rubrica": "Operatori economici responsabili",
+   "vigore_da": "2026-12-06",
    "datazione": "api",
-   "h": "a5c6d15d7add"
+   "h": "cedd474be056"
   },
   "117": {
    "file": "cod-consumo.md",
    "rubrica": "Prodotto difettoso",
-   "vigore_da": "2005-10-23",
+   "vigore_da": "2026-12-06",
    "datazione": "api",
-   "h": "c0d4404d4e3b"
+   "h": "9eb540ac063d"
   },
   "118": {
    "file": "cod-consumo.md",
    "rubrica": "Esclusione della responsabilita'",
-   "vigore_da": "2005-10-23",
+   "vigore_da": "2026-12-06",
    "datazione": "api",
-   "h": "7b56fb82283c"
+   "h": "eed550c0ac53"
   },
   "119": {
    "file": "cod-consumo.md",
-   "rubrica": "Messa in circolazione del prodotto",
-   "vigore_da": "2005-10-23",
+   "rubrica": "Esibizione degli elementi di prova",
+   "vigore_da": "2026-12-06",
    "datazione": "api",
-   "h": "fa7df029aa9d"
+   "h": "bdd50a59de33"
   },
   "120": {
    "file": "cod-consumo.md",
-   "rubrica": "Prova",
-   "vigore_da": "2005-10-23",
+   "rubrica": "Onere della prova e presunzioni",
+   "vigore_da": "2026-12-06",
    "datazione": "api",
-   "h": "38470e2f7faa"
+   "h": "d27b8b9c381c"
   },
   "121": {
    "file": "cod-consumo.md",
    "rubrica": "Pluralita' di responsabili",
-   "vigore_da": "2005-10-23",
+   "vigore_da": "2026-12-06",
    "datazione": "api",
-   "h": "0b098c4af89a"
+   "h": "05a0f778e528"
   },
   "122": {
    "file": "cod-consumo.md",
-   "rubrica": "Colpa del danneggiato",
-   "vigore_da": "2005-10-23",
+   "rubrica": "Colpa del danneggiato e fatto del terzo",
+   "vigore_da": "2026-12-06",
    "datazione": "api",
-   "h": "a0600e94e9d0"
+   "h": "72b8a4066fc9"
   },
   "123": {
    "file": "cod-consumo.md",
    "rubrica": "Danno risarcibile",
-   "vigore_da": "2005-10-23",
+   "vigore_da": "2026-12-06",
    "datazione": "api",
-   "h": "755acc8dc857"
+   "h": "e67e352b70d3"
   },
   "124": {
    "file": "cod-consumo.md",
-   "rubrica": "Clausole di esonero da responsabilita'",
-   "vigore_da": "2005-10-23",
+   "rubrica": "Clausole di esonero della responsabilita'",
+   "vigore_da": "2026-12-06",
    "datazione": "api",
-   "h": "9b85a24b6a9e"
+   "h": "a7eaf2f3c944"
   },
   "125": {
    "file": "cod-consumo.md",
    "rubrica": "Prescrizione",
-   "vigore_da": "2005-10-23",
+   "vigore_da": "2026-12-06",
    "datazione": "api",
-   "h": "3a75beb69b8a"
+   "h": "d4e4e8cc20d7"
   },
   "126": {
    "file": "cod-consumo.md",
    "rubrica": "Decadenza",
-   "vigore_da": "2005-10-23",
+   "vigore_da": "2026-12-06",
    "datazione": "api",
-   "h": "e05376e1b0ac"
+   "h": "9d1312afb98a"
+  },
+  "126-bis": {
+   "file": "cod-consumo.md",
+   "rubrica": "Pubblicazione delle sentenze",
+   "vigore_da": "2026-12-06",
+   "datazione": "api",
+   "h": "f1f59b07e517"
   },
   "127": {
    "file": "cod-consumo.md",
    "rubrica": "Responsabilita' secondo altre disposizioni di legge",
-   "vigore_da": "2005-10-23",
+   "vigore_da": "2026-12-06",
    "datazione": "api",
-   "h": "043054731a27"
+   "h": "9b2c49695160"
   },
   "127-bis": {
    "file": "cod-consumo.md",

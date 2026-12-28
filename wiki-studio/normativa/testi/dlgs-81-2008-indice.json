@@ -2,9 +2,9 @@
  "_meta": {
   "codice": "dlgs-81-2008",
   "nome": "Testo unico sulla salute e sicurezza nei luoghi di lavoro (D.Lgs. 81/2008)",
-  "snapshot": "2026-10-02",
+  "snapshot": "2026-12-28",
   "formato": 2,
-  "consolidato_normattiva": "2026-04-07",
+  "consolidato_normattiva": "2026-12-24",
   "articoli": 321,
   "file": [
    "dlgs-81-2008-1.md",
@@ -375,16 +375,26 @@
     "data": "2026-03-23",
     "evento": "rp72",
     "atto_modificante": "L. 11 marzo 2026, n. 34"
+   },
+   {
+    "data": "2026-11-14",
+    "evento": "rp73",
+    "atto_modificante": "D.Lgs. 2 novembre 2026, n. 208"
+   },
+   {
+    "data": "2026-12-09",
+    "evento": "rp74",
+    "atto_modificante": "L. 27 novembre 2026, n. 228"
    }
   ],
-  "ultima_versione": "2026-03-23",
+  "ultima_versione": "2026-12-09",
   "datazione": {
    "monoblocco": 321,
-   "api": 320,
+   "api": 4,
+   "riportati": 316,
    "ignota": 1,
    "testo_diverso": 1,
-   "stima_anteriore": 124,
-   "chiamate": 321,
+   "chiamate": 5,
    "fonte": "API Open Data normattiva (articoloDataInizioVigenza), validata sul testo"
   }
  },
@@ -399,9 +409,9 @@
   "2": {
    "file": "dlgs-81-2008-1.md",
    "rubrica": "Definizioni",
-   "vigore_da": "2025-10-31",
+   "vigore_da": "2026-12-02",
    "datazione": "api",
-   "h": "7e9ff78e2831"
+   "h": "3c6d3ef83967"
   },
   "3": {
    "file": "dlgs-81-2008-1.md",
@@ -504,9 +514,9 @@
   "15": {
    "file": "dlgs-81-2008-1.md",
    "rubrica": "Misure generali di tutela",
-   "vigore_da": "2025-10-31",
+   "vigore_da": "2026-12-02",
    "datazione": "api",
-   "h": "af3c7d49a059"
+   "h": "d48df51174cf"
   },
   "16": {
    "file": "dlgs-81-2008-1.md",
@@ -644,9 +654,9 @@
   "35": {
    "file": "dlgs-81-2008-1.md",
    "rubrica": "Riunione periodica",
-   "vigore_da": "2008-05-15",
+   "vigore_da": "2026-12-02",
    "datazione": "api",
-   "h": "9f691f486a58"
+   "h": "7cc738d37e17"
   },
   "36": {
    "file": "dlgs-81-2008-1.md",
@@ -658,9 +668,9 @@
   "37": {
    "file": "dlgs-81-2008-1.md",
    "rubrica": "Formazione dei lavoratori e dei loro rappresentanti",
-   "vigore_da": "2026-04-07",
+   "vigore_da": "2026-12-24",
    "datazione": "api",
-   "h": "b9a16c5db46b"
+   "h": "69de95f21eb3"
   },
   "38": {
    "file": "dlgs-81-2008-1.md",

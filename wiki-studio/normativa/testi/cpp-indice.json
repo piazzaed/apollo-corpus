@@ -2,9 +2,9 @@
  "_meta": {
   "codice": "cpp",
   "nome": "Codice di procedura penale (D.P.R. 447/1988)",
-  "snapshot": "2026-11-23",
+  "snapshot": "2026-12-28",
   "formato": 2,
-  "consolidato_normattiva": "2026-11-19",
+  "consolidato_normattiva": "2026-12-02",
   "articoli": 908,
   "file": [
    "cpp-1.md",
@@ -1674,30 +1674,45 @@
     "atto_modificante": "D.L. 29 settembre 2026, n. 168"
    },
    {
-    "data": "2026-10-16",
+    "data": "2026-10-08",
     "evento": "rp351",
+    "atto_modificante": "D.L. 8 ottobre 2026, n. 177"
+   },
+   {
+    "data": "2026-10-16",
+    "evento": "rp352",
     "atto_modificante": "D.Lgs. 25 settembre 2026, n. 186"
    },
    {
     "data": "2026-10-22",
-    "evento": "rp352",
+    "evento": "rp353",
     "atto_modificante": "D.L. 22 ottobre 2026, n. 190"
    },
    {
     "data": "2026-11-18",
-    "evento": "rp353",
-    "atto_modificante": "atto modificante non indicato (rp353)"
+    "evento": "rp354",
+    "atto_modificante": "atto modificante non indicato (rp354)"
+   },
+   {
+    "data": "2026-11-27",
+    "evento": "rp355",
+    "atto_modificante": "L. 27 novembre 2026, n. 218"
+   },
+   {
+    "data": "2026-12-01",
+    "evento": "rp356",
+    "atto_modificante": "L. 30 novembre 2026, n. 221"
    }
   ],
-  "ultima_versione": "2026-11-18",
+  "ultima_versione": "2026-12-01",
   "datazione": {
    "monoblocco": 908,
    "api": 0,
-   "riportati": 901,
-   "ignota": 7,
-   "falliti": 7,
-   "chiamate": 7,
-   "assenti": 7,
+   "riportati": 900,
+   "ignota": 8,
+   "falliti": 8,
+   "chiamate": 8,
+   "assenti": 8,
    "fonte": "API Open Data normattiva (articoloDataInizioVigenza), validata sul testo"
   }
  },
@@ -4808,7 +4823,7 @@
    "rubrica": "Attivita' di coordinamento del procuratore nazionale antimafia e antiterrorismo",
    "vigore_da": "",
    "datazione": "ignota",
-   "h": "c62981cfa6f8"
+   "h": "3b08e3496b4d"
   },
   "372": {
    "file": "cpp-5.md",
@@ -5142,9 +5157,9 @@
   "407": {
    "file": "cpp-5.md",
    "rubrica": "Termini di durata massima delle indagini preliminari",
-   "vigore_da": "2026-02-25",
-   "datazione": "api",
-   "h": "8532f8ef24e2"
+   "vigore_da": "",
+   "datazione": "ignota",
+   "h": "6e0d21c2fa55"
   },
   "407-bis": {
    "file": "cpp-5.md",

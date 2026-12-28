@@ -2,10 +2,10 @@
  "_meta": {
   "codice": "dlgs-152-2006",
   "nome": "Codice dell'ambiente (D.Lgs. 152/2006)",
-  "snapshot": "2026-11-30",
+  "snapshot": "2026-12-28",
   "formato": 2,
-  "consolidato_normattiva": "2026-11-12",
-  "articoli": 452,
+  "consolidato_normattiva": "2026-12-02",
+  "articoli": 453,
   "file": [
    "dlgs-152-2006.md"
   ],
@@ -1242,19 +1242,24 @@
     "data": "2026-10-28",
     "evento": "rp253",
     "atto_modificante": "D.Lgs. 28 settembre 2026, n. 197"
+   },
+   {
+    "data": "2026-12-01",
+    "evento": "rp254",
+    "atto_modificante": "L. 30 novembre 2026, n. 221"
    }
   ],
-  "ultima_versione": "2026-10-28",
+  "ultima_versione": "2026-12-01",
   "doppi_esclusi": [
    "298-bis"
   ],
   "datazione": {
-   "monoblocco": 452,
-   "api": 40,
-   "riportati": 411,
+   "monoblocco": 453,
+   "api": 21,
+   "riportati": 431,
    "ignota": 1,
    "testo_diverso": 1,
-   "chiamate": 41,
+   "chiamate": 22,
    "fonte": "API Open Data normattiva (articoloDataInizioVigenza), validata sul testo"
   }
  },
@@ -1945,6 +1950,13 @@
    "datazione": "api",
    "h": "aaece76fe813"
   },
+  "62-bis": {
+   "file": "dlgs-152-2006.md",
+   "rubrica": "Convenzioni con i consorzi di bonifica e di miglioramento fondiario per la tutela del territorio e delle acque irrigue",
+   "vigore_da": "2026-12-02",
+   "datazione": "api",
+   "h": "062035219c67"
+  },
   "63": {
    "file": "dlgs-152-2006.md",
    "rubrica": "Autorita' di bacino distrettuale",
@@ -1976,9 +1988,9 @@
   "66": {
    "file": "dlgs-152-2006.md",
    "rubrica": "adozione ed approvazione dei piani di bacino",
-   "vigore_da": "2020-09-15",
+   "vigore_da": "2026-12-02",
    "datazione": "api",
-   "h": "b5143f33aaf9"
+   "h": "f2bcb56863d0"
   },
   "67": {
    "file": "dlgs-152-2006.md",
@@ -2263,9 +2275,9 @@
   "95": {
    "file": "dlgs-152-2006.md",
    "rubrica": "pianificazione del bilancio idrico",
-   "vigore_da": "2010-08-26",
+   "vigore_da": "2026-12-02",
    "datazione": "api",
-   "h": "9a6d9a3a9f78"
+   "h": "34ae8635a9cc"
   },
   "96": {
    "file": "dlgs-152-2006.md",
@@ -2291,9 +2303,9 @@
   "99": {
    "file": "dlgs-152-2006.md",
    "rubrica": "riutilizzo dell'acqua",
-   "vigore_da": "2024-02-08",
+   "vigore_da": "2026-12-02",
    "datazione": "api",
-   "h": "8a553ff1b69b"
+   "h": "1e362327d1f6"
   },
   "100": {
    "file": "dlgs-152-2006.md",
@@ -2872,16 +2884,16 @@
   "178-bis": {
    "file": "dlgs-152-2006.md",
    "rubrica": "Responsabilita' estesa del produttore",
-   "vigore_da": "2023-06-16",
+   "vigore_da": "2026-12-02",
    "datazione": "api",
-   "h": "93feabce7cca"
+   "h": "95badbe3983f"
   },
   "178-ter": {
    "file": "dlgs-152-2006.md",
    "rubrica": "Requisiti generali minimi in materia di responsabilita' estesa del produttore",
-   "vigore_da": "2026-10-09",
+   "vigore_da": "2026-12-02",
    "datazione": "api",
-   "h": "54e3f7f11e59"
+   "h": "ff828e3bb094"
   },
   "178-quater": {
    "file": "dlgs-152-2006.md",
@@ -2900,9 +2912,9 @@
   "180": {
    "file": "dlgs-152-2006.md",
    "rubrica": "Prevenzione della produzione di rifiuti",
-   "vigore_da": "2020-09-26",
+   "vigore_da": "2026-12-02",
    "datazione": "api",
-   "h": "f328c0a5a2d5"
+   "h": "2528080b5d2d"
   },
   "180-bis": {
    "file": "dlgs-152-2006.md",
@@ -2914,9 +2926,9 @@
   "181": {
    "file": "dlgs-152-2006.md",
    "rubrica": "Preparazione per il riutilizzo, riciclaggio e recupero dei rifiuti",
-   "vigore_da": "2020-09-26",
+   "vigore_da": "2026-12-02",
    "datazione": "api",
-   "h": "c48e51501912"
+   "h": "7df87ea2c70a"
   },
   "181-bis": {
    "file": "dlgs-152-2006.md",
@@ -2998,9 +3010,9 @@
   "185-ter": {
    "file": "dlgs-152-2006.md",
    "rubrica": "Disciplina speciale per le terre e rocce da scavo qualificate come rifiuto ovvero prodotte in cantieri puntuali",
-   "vigore_da": "2026-10-09",
+   "vigore_da": "2026-12-02",
    "datazione": "api",
-   "h": "0e74bf2918f5"
+   "h": "182b95ddfe15"
   },
   "186": {
    "file": "dlgs-152-2006.md",
@@ -3012,16 +3024,16 @@
   "187": {
    "file": "dlgs-152-2006.md",
    "rubrica": "Divieto di miscelazione di rifiuti pericolosi",
-   "vigore_da": "2016-02-02",
+   "vigore_da": "2026-12-02",
    "datazione": "api",
-   "h": "bf32d379b72f"
+   "h": "290c5b409927"
   },
   "188": {
    "file": "dlgs-152-2006.md",
    "rubrica": "Responsabilita' della gestione dei rifiuti",
-   "vigore_da": "2023-06-16",
+   "vigore_da": "2026-12-02",
    "datazione": "api",
-   "h": "866a45b4ac4e"
+   "h": "56f17c500d7c"
   },
   "188-bis": {
    "file": "dlgs-152-2006.md",
@@ -3131,9 +3143,9 @@
   "199": {
    "file": "dlgs-152-2006.md",
    "rubrica": "Piani regionali",
-   "vigore_da": "2022-05-01",
+   "vigore_da": "2026-12-02",
    "datazione": "api",
-   "h": "9c3e55267df3"
+   "h": "9e2a02607038"
   },
   "200": {
    "file": "dlgs-152-2006.md",
@@ -3173,9 +3185,9 @@
   "205": {
    "file": "dlgs-152-2006.md",
    "rubrica": "misure per incrementare la raccolta differenziata",
-   "vigore_da": "2023-06-16",
+   "vigore_da": "2026-12-02",
    "datazione": "api",
-   "h": "79c6631d404f"
+   "h": "e4d0f1b05397"
   },
   "205-bis": {
    "file": "dlgs-152-2006.md",
@@ -3313,9 +3325,9 @@
   "216-bis": {
    "file": "dlgs-152-2006.md",
    "rubrica": "Oli usati",
-   "vigore_da": "2014-08-21",
+   "vigore_da": "2026-12-02",
    "datazione": "api",
-   "h": "ad673dd100b5"
+   "h": "e52787b47901"
   },
   "216-ter": {
    "file": "dlgs-152-2006.md",
@@ -3390,9 +3402,9 @@
   "223": {
    "file": "dlgs-152-2006.md",
    "rubrica": "consorzi",
-   "vigore_da": "2026-10-09",
+   "vigore_da": "2026-12-02",
    "datazione": "api",
-   "h": "dc975f36a984"
+   "h": "32e80e87d235"
   },
   "224": {
    "file": "dlgs-152-2006.md",
@@ -3530,9 +3542,9 @@
   "237": {
    "file": "dlgs-152-2006.md",
    "rubrica": "Criteri direttivi dei sistemi di gestione",
-   "vigore_da": "2023-06-16",
+   "vigore_da": "2026-12-02",
    "datazione": "api",
-   "h": "f8af9c061fc2"
+   "h": "820133be82a2"
   },
   "237-bis": {
    "file": "dlgs-152-2006.md",
@@ -3719,9 +3731,9 @@
   "242": {
    "file": "dlgs-152-2006.md",
    "rubrica": "procedure operative ed amministrative",
-   "vigore_da": "2026-04-21",
+   "vigore_da": "2026-12-02",
    "datazione": "api",
-   "h": "88dcea82df22"
+   "h": "18f4536ac77e"
   },
   "242-bis": {
    "file": "dlgs-152-2006.md",
@@ -3740,9 +3752,9 @@
   "243": {
    "file": "dlgs-152-2006.md",
    "rubrica": "Gestione delle acque sotterranee emunte",
-   "vigore_da": "2025-12-18",
+   "vigore_da": "2026-12-02",
    "datazione": "api",
-   "h": "dcc8d712e221"
+   "h": "233516df84a0"
   },
   "244": {
    "file": "dlgs-152-2006.md",
@@ -3803,9 +3815,9 @@
   "252": {
    "file": "dlgs-152-2006.md",
    "rubrica": "siti di interesse nazionale",
-   "vigore_da": "2026-10-09",
+   "vigore_da": "2026-12-02",
    "datazione": "api",
-   "h": "ea4605f6b380"
+   "h": "6b0257bb515d"
   },
   "252-bis": {
    "file": "dlgs-152-2006.md",
@@ -3831,9 +3843,9 @@
   "255": {
    "file": "dlgs-152-2006.md",
    "rubrica": "Abbandono di rifiuti non pericolosi",
-   "vigore_da": "2025-10-08",
+   "vigore_da": "2026-12-02",
    "datazione": "api",
-   "h": "74e97fb04353"
+   "h": "e78634cbccfb"
   },
   "255-bis": {
    "file": "dlgs-152-2006.md",
@@ -3978,9 +3990,9 @@
   "265": {
    "file": "dlgs-152-2006.md",
    "rubrica": "disposizioni transitorie",
-   "vigore_da": "2024-02-29",
+   "vigore_da": "2026-12-02",
    "datazione": "api",
-   "h": "2733b4b9a4c0"
+   "h": "ced08b564217"
   },
   "266": {
    "file": "dlgs-152-2006.md",

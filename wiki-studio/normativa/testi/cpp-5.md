@@ -1,6 +1,6 @@
 # Codice di procedura penale (D.P.R. 447/1988) — Libro V — Indagini preliminari e udienza preliminare
 
-<!-- codice: cpp · snapshot: 2026-11-23 · consolidato-normattiva: 2026-11-19 · fonte: normattiva caricaAKN (urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447:1) -->
+<!-- codice: cpp · snapshot: 2026-12-28 · consolidato-normattiva: 2026-12-02 · fonte: normattiva caricaAKN (urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447:1) -->
 
 > **File di DATI, generato da macchina** (`scripts/codice_locale.py`): testo
 > ufficiale normattiva, letterale, con la data di vigenza di ciascun articolo.
@@ -762,7 +762,7 @@ c) se la prova di piu' reati deriva, anche in parte, dalla stessa fonte.
 
 ### Art. 371-bis — Attivita' di coordinamento del procuratore nazionale antimafia e antiterrorismo
 
-1. Il procuratore nazionale antimafia e antiterrorismo esercita le sue funzioni in relazione ai procedimenti per i delitti indicati nell'articolo 51 comma 3-bis e comma 3-quater e in relazione ai procedimenti di prevenzione antimafia e antiterrorismo. In relazione ai procedimenti per i delitti di cui all'articolo 51, comma 3-bis dispone della direzione investigativa antimafia e dei servizi centrali e interprovinciali delle forze di polizia e impartisce direttive intese a regolarne l'impiego a fini investigativi. In relazione ai procedimenti per i delitti di cui all'articolo 51, comma 3-quater, si avvale altresi' dei servizi centrali e interprovinciali delle forze di polizia e impartisce direttive intese a regolarne l'impiego a fini investigativi. ((In ogni caso il procuratore nazionale antimafia e antiterrorismo esercita le attivita' di cui al secondo e al terzo periodo anche al fine di individuare i beni di cui e' consentita la confisca)).
+1. Il procuratore nazionale antimafia e antiterrorismo esercita le sue funzioni in relazione ai procedimenti per i delitti indicati nell'articolo 51 comma 3-bis e comma 3-quater e in relazione ai procedimenti di prevenzione antimafia e antiterrorismo. In relazione ai procedimenti per i delitti di cui all'articolo 51, comma 3-bis dispone della direzione investigativa antimafia e dei servizi centrali e interprovinciali delle forze di polizia e impartisce direttive intese a regolarne l'impiego a fini investigativi. In relazione ai procedimenti per i delitti di cui all'articolo 51, comma 3-quater, si avvale altresi' dei servizi centrali e interprovinciali delle forze di polizia e impartisce direttive intese a regolarne l'impiego a fini investigativi. In ogni caso il procuratore nazionale antimafia e antiterrorismo esercita le attivita' di cui al secondo e al terzo periodo anche al fine di individuare i beni di cui e' consentita la confisca.
 
 2. Il procuratore nazionale antimafia e antiterrorismo esercita funzioni di impulso nei confronti dei procuratori distrettuali al fine di rendere effettivo il coordinamento delle attivita' di indagine, di garantire la funzionalita' dell'impiego della polizia giudiziaria nelle sue diverse articolazioni e di assicurare la completezza e tempestivita' delle investigazioni.
 
@@ -783,7 +783,7 @@ h) dispone con decreto motivato, reclamabile al procuratore generale presso la c
 
 4-bis. Il procuratore nazionale antimafia e antiterrorismo esercita le funzioni di impulso di cui al comma 2 anche in relazione ai procedimenti per i delitti di cui agli articoli 615-ter, terzo comma, 635-ter e 635-quinquies del codice penale nonche', quando i fatti sono commessi in danno di un sistema informatico o telematico utilizzato dallo Stato o da altro ente pubblico o da impresa esercente servizi pubblici o di pubblica necessita', in relazione ai procedimenti per i delitti di cui agli articoli 617-quater, 617-quinquies e 617-sexies del codice penale. Si applicano altresi' le disposizioni dei commi 3 e 4 del presente articolo. Le disposizioni di cui al presente comma si applicano altresi' in relazione ai procedimenti per i reati di cui agli articoli 275-bis, 275-ter, 275-quater e 275-quinquies del codice penale e di cui all'articolo 12, comma 1, aggravato ai sensi del comma 1-bis, del decreto legislativo 25 luglio 1998, n. 286.
 
-4-ter. Le disposizioni di cui al presente articolo si applicano anche ai procedimenti a carico di minorenni. In questo caso le funzioni del procuratore nazionale antimafia e antiterrorismo sono esercitate nei confronti del procuratore della Repubblica presso il Tribunale per i minorenni.
+4-ter. Le disposizioni di cui al presente articolo si applicano anche ai procedimenti a carico di minorenni. In questo caso le funzioni del procuratore nazionale antimafia e antiterrorismo sono esercitate nei confronti del procuratore della Repubblica presso il ((tribunale)) per i minorenni.
 
 -------------
 AGGIORNAMENTO (28)
@@ -1546,7 +1546,6 @@ La Corte costituzionale, con la sentenza 2-15 aprile 1992, n. 174 (in G.U. 1a s.
 - Visto l'art. 27 della legge 11 marzo 1953 n. 87; Dichiara l'illegittimita' costituzionale dell'art. 406, secondo comma, del codice di procedura penale nella parte in cui prevede che il giudice possa concedere ulteriori proroghe del termine per le indagini preliminari solo "prima della scadenza del termine prorogato".
 
 ### Art. 407 — Termini di durata massima delle indagini preliminari
-<!-- vigore_da: 2026-02-25 -->
 
 1. Salvo quanto previsto dall'articolo 393 comma 4, la durata delle indagini preliminari non puo' comunque superare diciotto mesi o, se si procede per una contravvenzione, un anno.
 
@@ -1554,8 +1553,8 @@ La Corte costituzionale, con la sentenza 2-15 aprile 1992, n. 174 (in G.U. 1a s.
 
 a) i delitti appresso indicati:
 1) delitti di cui agli articoli 285, 286, 416-bis e 422 del codice penale, 291-ter, limitatamente alle ipotesi aggravate previste dalle lettere a), d) ed e) del comma 2, e 291-quater, comma 4, del testo unico approvato con decreto del Presidente della Repubblica 23 gennaio 1973, n. 43;
-2) delitti consumati o tentati di cui agli articoli 575, 628, terzo comma, ((628-bis,)) 629, secondo comma, e 630 dello stesso codice penale;
-3) delitti commessi avvalendosi delle condizioni previste dall'articolo 416-bis del codice penale ovvero al fine di agevolare l'attivita' delle associazioni previste dallo stesso articolo;
+2) delitti consumati o tentati di cui agli articoli 575, 628, terzo comma, 628-bis, 629, secondo comma, e 630 dello stesso codice penale;
+3) ((delitto di cui all'articolo 452-quaterdecies del codice penale e)) delitti commessi avvalendosi delle condizioni previste dall'articolo 416-bis del codice penale ovvero al fine di agevolare l'attivita' delle associazioni previste dallo stesso articolo;
 4) delitti commessi per finalita' di terrorismo o di eversione dell'ordinamento costituzionale per i quali la legge stabilisce la pena della reclusione non inferiore nel minimo a cinque anni o nel massimo a dieci anni, nonche' delitti di cui agli articoli 270, terzo comma, e 306, secondo comma, del codice penale;
 5) delitti di illegale fabbricazione, introduzione nello Stato, messa in vendita, cessione, detenzione e porto in luogo pubblico o aperto al pubblico di armi da guerra o tipo guerra o parti di esse, di esplosivi, di armi clandestine nonche' di piu' armi comuni da sparo escluse quelle previste dall'articolo 2, comma terzo, della legge 18 aprile 1975, n. 110;
 6) delitti di cui agli articoli 73, limitatamente alle ipotesi aggravate ai sensi dell'articolo 80, comma 2, e 74 del testo unico delle leggi in materia di disciplina degli stupefacenti e sostanze psicotrope, prevenzione, cura e riabilitazione dei relativi stati di tossicodipendenza, approvato con decreto del Presidente della Rupubblica 9 ottobre 1990, n. 309, e successive modificazioni;

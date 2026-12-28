@@ -1,11 +1,165 @@
 # Changelog automatico del corpus normativo
 
-<!-- generato da scripts/corpus_diff.py il 2026-12-21 · 707 modifiche · file di DATI, non si modifica a mano -->
+<!-- generato da scripts/corpus_diff.py il 2026-12-28 · 752 modifiche · file di DATI, non si modifica a mano -->
 
 > Differenze rilevate fra snapshot successivi degli atti del corpus locale (`codici.json`), articolo per
 > articolo. **Non è una fonte**: dice che un articolo è cambiato fra due date e per quale atto (dal
 > lifecycle dell'export Akoma Ntoso di normattiva). Il Livello 0 lo usa come trappola con gate
 > intertemporale; la Sentinella come drift-report già pronto; il testo si legge sempre sul primario datato.
+
+## Ordinamento giudiziario (R.D. 12/1941) (`ord-giud`)
+
+| articolo | tipo | vigore_da prima → dopo | atto modificante | snapshot |
+|---|---|---|---|---|
+| Art. 194 — Tramutamenti successivi | modificato | 2022-06-21 → 2026-11-28 | L. 27 novembre 2026, n. 218 | 2026-11-24 → 2026-12-28 |
+
+## Testo unico sulla salute e sicurezza nei luoghi di lavoro (D.Lgs. 81/2008) (`dlgs-81-2008`)
+
+| articolo | tipo | vigore_da prima → dopo | atto modificante | snapshot |
+|---|---|---|---|---|
+| Art. 37 — Formazione dei lavoratori e dei loro rappresentanti | modificato | 2026-04-07 → 2026-12-24 | D.Lgs. 2 novembre 2026, n. 208; L. 27 novembre 2026, n. 228 | 2026-10-02 → 2026-12-28 |
+| Art. 35 — Riunione periodica | modificato | 2008-05-15 → 2026-12-02 | D.Lgs. 2 novembre 2026, n. 208; L. 27 novembre 2026, n. 228 | 2026-10-02 → 2026-12-28 |
+| Art. 15 — Misure generali di tutela | modificato | 2025-10-31 → 2026-12-02 | D.Lgs. 2 novembre 2026, n. 208; L. 27 novembre 2026, n. 228 | 2026-10-02 → 2026-12-28 |
+| Art. 2 — Definizioni | modificato | 2025-10-31 → 2026-12-02 | D.Lgs. 2 novembre 2026, n. 208; L. 27 novembre 2026, n. 228 | 2026-10-02 → 2026-12-28 |
+
+## Codice dell'ambiente (D.Lgs. 152/2006) (`dlgs-152-2006`)
+
+| articolo | tipo | vigore_da prima → dopo | atto modificante | snapshot |
+|---|---|---|---|---|
+| Art. 265 — disposizioni transitorie | modificato | 2024-02-29 → 2026-12-02 | L. 30 novembre 2026, n. 221 | 2026-11-30 → 2026-12-28 |
+| Art. 255 — Abbandono di rifiuti non pericolosi | modificato | 2025-10-08 → 2026-12-02 | L. 30 novembre 2026, n. 221 | 2026-11-30 → 2026-12-28 |
+| Art. 252 — siti di interesse nazionale | modificato | 2026-10-09 → 2026-12-02 | L. 30 novembre 2026, n. 221 | 2026-11-30 → 2026-12-28 |
+| Art. 243 — Gestione delle acque sotterranee emunte | modificato | 2025-12-18 → 2026-12-02 | L. 30 novembre 2026, n. 221 | 2026-11-30 → 2026-12-28 |
+| Art. 242 — procedure operative ed amministrative | modificato | 2026-04-21 → 2026-12-02 | L. 30 novembre 2026, n. 221 | 2026-11-30 → 2026-12-28 |
+| Art. 237 — Criteri direttivi dei sistemi di gestione | modificato | 2023-06-16 → 2026-12-02 | L. 30 novembre 2026, n. 221 | 2026-11-30 → 2026-12-28 |
+| Art. 223 — consorzi | modificato | 2026-10-09 → 2026-12-02 | L. 30 novembre 2026, n. 221 | 2026-11-30 → 2026-12-28 |
+| Art. 216-bis — Oli usati | modificato | 2014-08-21 → 2026-12-02 | L. 30 novembre 2026, n. 221 | 2026-11-30 → 2026-12-28 |
+| Art. 205 — misure per incrementare la raccolta differenziata | modificato | 2023-06-16 → 2026-12-02 | L. 30 novembre 2026, n. 221 | 2026-11-30 → 2026-12-28 |
+| Art. 199 — Piani regionali | modificato | 2022-05-01 → 2026-12-02 | L. 30 novembre 2026, n. 221 | 2026-11-30 → 2026-12-28 |
+| Art. 188 — Responsabilita' della gestione dei rifiuti | modificato | 2023-06-16 → 2026-12-02 | L. 30 novembre 2026, n. 221 | 2026-11-30 → 2026-12-28 |
+| Art. 187 — Divieto di miscelazione di rifiuti pericolosi | modificato | 2016-02-02 → 2026-12-02 | L. 30 novembre 2026, n. 221 | 2026-11-30 → 2026-12-28 |
+| Art. 185-ter — Disciplina speciale per le terre e rocce da scavo qualificate come rifiuto ovvero prodotte in cantieri puntuali | modificato | 2026-10-09 → 2026-12-02 | L. 30 novembre 2026, n. 221 | 2026-11-30 → 2026-12-28 |
+| Art. 181 — Preparazione per il riutilizzo, riciclaggio e recupero dei rifiuti | modificato | 2020-09-26 → 2026-12-02 | L. 30 novembre 2026, n. 221 | 2026-11-30 → 2026-12-28 |
+| Art. 180 — Prevenzione della produzione di rifiuti | modificato | 2020-09-26 → 2026-12-02 | L. 30 novembre 2026, n. 221 | 2026-11-30 → 2026-12-28 |
+| Art. 178-ter — Requisiti generali minimi in materia di responsabilita' estesa del produttore | modificato | 2026-10-09 → 2026-12-02 | L. 30 novembre 2026, n. 221 | 2026-11-30 → 2026-12-28 |
+| Art. 178-bis — Responsabilita' estesa del produttore | modificato | 2023-06-16 → 2026-12-02 | L. 30 novembre 2026, n. 221 | 2026-11-30 → 2026-12-28 |
+| Art. 99 — riutilizzo dell'acqua | modificato | 2024-02-08 → 2026-12-02 | L. 30 novembre 2026, n. 221 | 2026-11-30 → 2026-12-28 |
+| Art. 95 — pianificazione del bilancio idrico | modificato | 2010-08-26 → 2026-12-02 | L. 30 novembre 2026, n. 221 | 2026-11-30 → 2026-12-28 |
+| Art. 66 — adozione ed approvazione dei piani di bacino | modificato | 2020-09-15 → 2026-12-02 | L. 30 novembre 2026, n. 221 | 2026-11-30 → 2026-12-28 |
+| Art. 62-bis — Convenzioni con i consorzi di bonifica e di miglioramento fondiario per la tutela del territorio e delle acque irrigue | aggiunto | — → 2026-12-02 | L. 30 novembre 2026, n. 221 | 2026-11-30 → 2026-12-28 |
+| Art. 275 — emissioni di cov | modificato | 2017-12-19 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
+| Art. 273 — grandi impianti di combustione | modificato | 2017-12-19 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
+| Art. 237-quaterdecies — Campionamento ed analisi delle emissioni in atmosfera degli impianti di incenerimento e di coincenerimento | modificato | 2014-04-11 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
+| Art. 237-quinquies — Domanda di autorizzazione | modificato | 2014-04-11 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
+| Art. 237-quater — Ambito di applicazione ed esclusioni | modificato | 2014-04-11 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
+| Art. 213 — autorizzazioni integrate ambientali | modificato | 2010-12-25 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
+| Art. 208 — autorizzazione unica per i nuovi impianti di smaltimento e di recupero dei rifiuti | modificato | 2026-08-29 → 2026-10-27 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
+| Art. 34 — Norme tecniche, organizzative e integrative | modificato | 2021-04-30 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
+| Art. 33-bis — Risarcimento in caso di danno alla salute umana | aggiunto | — → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
+| Art. 33 — Oneri istruttori | modificato | 2017-07-21 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
+| Art. 32-bis — Effetti transfrontalieri | modificato | 2017-12-12 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
+| Art. 29-viciessemel — Informazione e partecipazione del pubblico | aggiunto | — → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
+| Art. 29-vicies — Inadempienza | aggiunto | — → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
+| Art. 29-undevicies — Controllo | aggiunto | — → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
+| Art. 29-viciesbis — Norme operative per condizioni uniformi | aggiunto | — → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
+| Art. 29-duodevicies — Obblighi del gestore | aggiunto | — → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
+| Art. 29-septiesdecies — Autorizzazioni e registrazioni | aggiunto | — → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
+| Art. 29-sexiesdecies — Norme sul cumulo | aggiunto | — → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
+| Art. 29-quinquiesdecies — Ambito di applicazione | aggiunto | — → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
+| Art. 29-quaterdecies — Sanzioni | modificato | 2014-04-11 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
+| Art. 29-terdecies — Scambio di informazioni | modificato | 2014-04-11 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
+| Art. 29-duodecies — Comunicazioni | modificato | 2014-04-11 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
+| Art. 29-undecies — Incidenti o imprevisti | modificato | 2014-04-11 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
+| Art. 29-decies — Rispetto delle condizioni dell'autorizzazione integrata ambientale | modificato | 2017-12-12 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
+| Art. 29-novies — Modifica degli impianti o variazione del gestore | modificato | 2014-04-11 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
+| Art. 29-octies — Rinnovo e riesame | modificato | 2014-04-11 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
+| Art. 29-septies — Migliori tecniche disponibili e norme di qualita' ambientale | modificato | 2014-04-11 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
+| Art. 29-sexies — Autorizzazione integrata ambientale | modificato | 2024-12-17 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
+| Art. 29-quinquies — Coordinamento per l'uniforme applicazione sul territorio nazionale | modificato | 2014-04-11 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
+| Art. 29-quater — Procedura per il rilascio dell'autorizzazione integrata ambientale | modificato | 2017-12-12 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
+| Art. 29-ter — Domanda di autorizzazione integrata ambientale | modificato | 2017-12-12 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
+| Art. 29-bis — Individuazione e utilizzo delle migliori tecniche disponibili | modificato | 2014-04-11 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
+| Art. 26 — Integrazione del provvedimento di VIA negli atti autorizzatori | modificato | 2017-07-21 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
+| Art. 10 — Coordinamento delle procedure di VAS, VIA, Verifica di assoggettabilita' a VIA, Valutazione di incidenza e Autorizzazione integrata ambientale | modificato | 2017-07-21 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
+| Art. 9 — Norme procedurali generali | modificato | 2020-09-15 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
+| Art. 8-bis — Commissione istruttoria per l'autorizzazione integrata ambientale-IPPC | modificato | 2010-08-26 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
+| Art. 7 — Competenze in materia di VAS e di AIA | modificato | 2026-09-26 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
+| Art. 6 — Oggetto della disciplina | modificato | 2025-07-20 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
+| Art. 5 — Definizioni | modificato | 2020-07-17 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
+| Art. 4 — Finalita' | modificato | 2017-07-21 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
+| Art. 259-bis — Aggravante dell'attivita' d'impresa. Confisca | modificato | 2025-10-08 → 2026-10-31 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
+| Art. 255-ter — Abbandono di rifiuti pericolosi | modificato | 2025-08-09 → 2026-10-31 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
+| Art. 255-bis — Abbandono di rifiuti non pericolosi in casi particolari | modificato | 2025-10-08 → 2026-10-31 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
+| Art. 252 — siti di interesse nazionale | modificato | 2021-07-31 → 2026-10-09 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
+| Art. 244 — ordinanze | modificato | 2024-12-17 → 2026-10-09 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
+| Art. 223 — consorzi | modificato | 2023-06-16 → 2026-10-09 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
+| Art. 219 — criteri informatori dell'attivita' di gestione dei rifiuti di imballaggio | datazione | — → 2023-06-16 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
+| Art. 216-ter — Comunicazioni alla Commissione europea | datazione | — → 2021-07-31 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
+| Art. 215 — autosmaltimento | datazione | — → 2010-12-25 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
+| Art. 214-bis — Sgombero della neve | datazione | — → 2010-12-25 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
+| Art. 214 — Determinazione delle attivita' e delle caratteristiche dei rifiuti per l'ammissione alle procedure semplificate | datazione | — → 2023-06-16 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
+| Art. 212 — Albo nazionale gestori ambientali | datazione | — → 2026-04-21 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
+| Art. 209 — rinnovo delle autorizzazioni alle imprese in possesso di certificazione ambientale | datazione | — → 2014-04-11 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
+| Art. 208 — autorizzazione unica per i nuovi impianti di smaltimento e di recupero dei rifiuti | datazione | — → 2026-08-29 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
+| Art. 207 | datazione | — → 2006-11-25 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
+| Art. 206-sexies — Azioni premianti l'utilizzo di prodotti che impiegano materiali post consumo o derivanti dal recupero degli scarti e dei materiali rivenienti dal disassemblaggio dei prodotti complessi negli interventi concernenti gli edifici scolastici, le pavimentazioni stradali e le barriere acustiche | datazione | — → 2016-02-02 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
+| Art. 206-quater — Incentivi per i prodotti derivanti da materiali post consumo o dal recupero degli scarti e dei materiali rivenienti dal disassemblaggio dei prodotti complessi | datazione | — → 2016-02-02 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
+| Art. 185-ter — Disciplina speciale per le terre e rocce da scavo qualificate come rifiuto ovvero prodotte in cantieri puntuali | aggiunto | — → 2026-10-09 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
+| Art. 178-ter — Requisiti generali minimi in materia di responsabilita' estesa del produttore | modificato | 2023-12-31 → 2026-10-09 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
+| Art. 27 — Provvedimento unico in materia ambientale | modificato | 2024-12-17 → 2026-10-09 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
+| Art. 25 — Valutazione degli impatti ambientali e provvedimento di VIA | modificato | 2026-04-19 → 2026-10-09 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
+| Art. 8 — Commissione tecnica di verifica dell'impatto ambientale - VIA e VAS | modificato | 2026-04-21 → 2026-10-09 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
+
+## Codice di procedura penale (D.P.R. 447/1988) (`cpp`)
+
+| articolo | tipo | vigore_da prima → dopo | atto modificante | snapshot |
+|---|---|---|---|---|
+| Art. 407 — Termini di durata massima delle indagini preliminari | modificato | 2026-02-25 → — | L. 27 novembre 2026, n. 218; L. 30 novembre 2026, n. 221 | 2026-11-23 → 2026-12-28 |
+| Art. 371-bis — Attivita' di coordinamento del procuratore nazionale antimafia e antiterrorismo | note | — → — | L. 27 novembre 2026, n. 218; L. 30 novembre 2026, n. 221 | 2026-11-23 → 2026-12-28 |
+| Art. 656 — Esecuzione delle pene detentive | note | 2026-08-21 → — | atto modificante non indicato (rp353) | 2026-11-02 → 2026-11-23 |
+| Art. 382-bis — Arresto in flagranza differita | modificato | — → — | atto modificante non indicato (rp353) | 2026-11-02 → 2026-11-23 |
+| Art. 536-bis — Disposizioni in materia di confisca per equivalente | aggiunto | — → — | D.Lgs. 25 settembre 2026, n. 186; D.L. 22 ottobre 2026, n. 190 | 2026-10-13 → 2026-11-02 |
+| Art. 430 — Attivita' integrativa di indagine del pubblico ministero e del difensore | modificato | 2001-01-18 → — | D.Lgs. 25 settembre 2026, n. 186; D.L. 22 ottobre 2026, n. 190 | 2026-10-13 → 2026-11-02 |
+| Art. 382-bis — Arresto in flagranza differita | modificato | 2026-02-25 → — | D.Lgs. 25 settembre 2026, n. 186; D.L. 22 ottobre 2026, n. 190 | 2026-10-13 → 2026-11-02 |
+| Art. 371-bis — Attivita' di coordinamento del procuratore nazionale antimafia e antiterrorismo | modificato | 2026-09-30 → — | D.Lgs. 25 settembre 2026, n. 186; D.L. 22 ottobre 2026, n. 190 | 2026-10-13 → 2026-11-02 |
+
+## Codice del consumo (D.Lgs. 206/2005) (`cod-consumo`)
+
+| articolo | tipo | vigore_da prima → dopo | atto modificante | snapshot |
+|---|---|---|---|---|
+| Art. 127 — Responsabilita' secondo altre disposizioni di legge | modificato | 2005-10-23 → 2026-12-06 | D.Lgs. 6 novembre 2026, n. 211 | 2026-11-02 → 2026-12-28 |
+| Art. 126-bis — Pubblicazione delle sentenze | aggiunto | — → 2026-12-06 | D.Lgs. 6 novembre 2026, n. 211 | 2026-11-02 → 2026-12-28 |
+| Art. 126 — Decadenza | modificato | 2005-10-23 → 2026-12-06 | D.Lgs. 6 novembre 2026, n. 211 | 2026-11-02 → 2026-12-28 |
+| Art. 125 — Prescrizione | modificato | 2005-10-23 → 2026-12-06 | D.Lgs. 6 novembre 2026, n. 211 | 2026-11-02 → 2026-12-28 |
+| Art. 124 — Clausole di esonero della responsabilita' | modificato | 2005-10-23 → 2026-12-06 | D.Lgs. 6 novembre 2026, n. 211 | 2026-11-02 → 2026-12-28 |
+| Art. 123 — Danno risarcibile | modificato | 2005-10-23 → 2026-12-06 | D.Lgs. 6 novembre 2026, n. 211 | 2026-11-02 → 2026-12-28 |
+| Art. 122 — Colpa del danneggiato e fatto del terzo | modificato | 2005-10-23 → 2026-12-06 | D.Lgs. 6 novembre 2026, n. 211 | 2026-11-02 → 2026-12-28 |
+| Art. 121 — Pluralita' di responsabili | modificato | 2005-10-23 → 2026-12-06 | D.Lgs. 6 novembre 2026, n. 211 | 2026-11-02 → 2026-12-28 |
+| Art. 120 — Onere della prova e presunzioni | modificato | 2005-10-23 → 2026-12-06 | D.Lgs. 6 novembre 2026, n. 211 | 2026-11-02 → 2026-12-28 |
+| Art. 119 — Esibizione degli elementi di prova | modificato | 2005-10-23 → 2026-12-06 | D.Lgs. 6 novembre 2026, n. 211 | 2026-11-02 → 2026-12-28 |
+| Art. 118 — Esclusione della responsabilita' | modificato | 2005-10-23 → 2026-12-06 | D.Lgs. 6 novembre 2026, n. 211 | 2026-11-02 → 2026-12-28 |
+| Art. 117 — Prodotto difettoso | modificato | 2005-10-23 → 2026-12-06 | D.Lgs. 6 novembre 2026, n. 211 | 2026-11-02 → 2026-12-28 |
+| Art. 116 — Operatori economici responsabili | modificato | 2005-10-23 → 2026-12-06 | D.Lgs. 6 novembre 2026, n. 211 | 2026-11-02 → 2026-12-28 |
+| Art. 115 — Definizioni | modificato | 2007-12-14 → 2026-12-06 | D.Lgs. 6 novembre 2026, n. 211 | 2026-11-02 → 2026-12-28 |
+| Art. 114 — Responsabilita' dell'operatore economico | modificato | 2005-10-23 → 2026-12-06 | D.Lgs. 6 novembre 2026, n. 211 | 2026-11-02 → 2026-12-28 |
+| Art. 111 | modificato | 2005-10-23 → 2026-12-06 | D.Lgs. 6 novembre 2026, n. 211 | 2026-11-02 → 2026-12-28 |
+| Art. 3 — Definizioni | modificato | 2026-05-16 → 2026-12-06 | D.Lgs. 6 novembre 2026, n. 211 | 2026-11-02 → 2026-12-28 |
+| Art. 144-bis — Cooperazione tra le autorita' nazionali per la tutela dei consumatori | modificato | 2026-01-10 → 2026-10-22 | D.Lgs. 25 settembre 2026, n. 176 | 2026-09-23 → 2026-11-02 |
+| Art. 135-vicies-quater — Sanzioni | aggiunto | — → 2026-10-22 | D.Lgs. 25 settembre 2026, n. 176 | 2026-09-23 → 2026-11-02 |
+| Art. 135-ter — Riparazione o sostituzione | modificato | 2021-12-10 → 2026-10-22 | D.Lgs. 25 settembre 2026, n. 176 | 2026-09-23 → 2026-11-02 |
+| Art. 135-bis — Rimedi | modificato | 2021-12-10 → 2026-10-22 | D.Lgs. 25 settembre 2026, n. 176 | 2026-09-23 → 2026-11-02 |
+| Art. 133 — Responsabilita' del venditore | modificato | 2021-12-10 → 2026-10-22 | D.Lgs. 25 settembre 2026, n. 176 | 2026-09-23 → 2026-11-02 |
+| Art. 129 — Conformita' dei beni al contratto | modificato | 2021-12-10 → 2026-10-22 | D.Lgs. 25 settembre 2026, n. 176 | 2026-09-23 → 2026-11-02 |
+| Art. 127-undecies — Sanzioni | aggiunto | — → 2026-10-22 | D.Lgs. 25 settembre 2026, n. 176 | 2026-09-23 → 2026-11-02 |
+| Art. 127-decies — Carattere imperativo delle disposizioni | aggiunto | — → 2026-10-22 | D.Lgs. 25 settembre 2026, n. 176 | 2026-09-23 → 2026-11-02 |
+| Art. 127-novies — Informazioni ai consumatori | aggiunto | — → 2026-10-22 | D.Lgs. 25 settembre 2026, n. 176 | 2026-09-23 → 2026-11-02 |
+| Art. 127-octies — Punto di contatto nazionale | aggiunto | — → 2026-10-22 | D.Lgs. 25 settembre 2026, n. 176 | 2026-09-23 → 2026-11-02 |
+| Art. 127-septies — Sezione nazionale della piattaforma online europea per la riparazione | aggiunto | — → 2026-10-22 | D.Lgs. 25 settembre 2026, n. 176 | 2026-09-23 → 2026-11-02 |
+| Art. 127-sexies — Informazioni sull'obbligo di riparazione | aggiunto | — → 2026-10-22 | D.Lgs. 25 settembre 2026, n. 176 | 2026-09-23 → 2026-11-02 |
+| Art. 127-quinquies — Obbligo di riparazione | aggiunto | — → 2026-10-22 | D.Lgs. 25 settembre 2026, n. 176 | 2026-09-23 → 2026-11-02 |
+| Art. 127-quater — Modulo europeo di informazioni sulla riparazione | aggiunto | — → 2026-10-22 | D.Lgs. 25 settembre 2026, n. 176 | 2026-09-23 → 2026-11-02 |
+| Art. 127-ter — Definizioni | aggiunto | — → 2026-10-22 | D.Lgs. 25 settembre 2026, n. 176 | 2026-09-23 → 2026-11-02 |
+| Art. 127-bis — Ambito di applicazione | aggiunto | — → 2026-10-22 | D.Lgs. 25 settembre 2026, n. 176 | 2026-09-23 → 2026-11-02 |
 
 ## Testo unico degli enti locali (D.Lgs. 267/2000) (`tuel`)
 
@@ -107,73 +261,6 @@
 | Art. 47-bis — Scopo, oggetto e ambito di applicazione | modificato | 2026-06-28 → 2026-12-02 | D.Lgs. 2 novembre 2026, n. 208 | 2026-09-23 → 2026-12-07 |
 | Art. 2 — Collaborazioni organizzate dal committente | modificato | 2023-02-28 → 2026-12-02 | D.Lgs. 2 novembre 2026, n. 208 | 2026-09-23 → 2026-12-07 |
 
-## Codice dell'ambiente (D.Lgs. 152/2006) (`dlgs-152-2006`)
-
-| articolo | tipo | vigore_da prima → dopo | atto modificante | snapshot |
-|---|---|---|---|---|
-| Art. 275 — emissioni di cov | modificato | 2017-12-19 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
-| Art. 273 — grandi impianti di combustione | modificato | 2017-12-19 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
-| Art. 237-quaterdecies — Campionamento ed analisi delle emissioni in atmosfera degli impianti di incenerimento e di coincenerimento | modificato | 2014-04-11 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
-| Art. 237-quinquies — Domanda di autorizzazione | modificato | 2014-04-11 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
-| Art. 237-quater — Ambito di applicazione ed esclusioni | modificato | 2014-04-11 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
-| Art. 213 — autorizzazioni integrate ambientali | modificato | 2010-12-25 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
-| Art. 208 — autorizzazione unica per i nuovi impianti di smaltimento e di recupero dei rifiuti | modificato | 2026-08-29 → 2026-10-27 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
-| Art. 34 — Norme tecniche, organizzative e integrative | modificato | 2021-04-30 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
-| Art. 33-bis — Risarcimento in caso di danno alla salute umana | aggiunto | — → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
-| Art. 33 — Oneri istruttori | modificato | 2017-07-21 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
-| Art. 32-bis — Effetti transfrontalieri | modificato | 2017-12-12 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
-| Art. 29-viciessemel — Informazione e partecipazione del pubblico | aggiunto | — → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
-| Art. 29-vicies — Inadempienza | aggiunto | — → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
-| Art. 29-undevicies — Controllo | aggiunto | — → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
-| Art. 29-viciesbis — Norme operative per condizioni uniformi | aggiunto | — → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
-| Art. 29-duodevicies — Obblighi del gestore | aggiunto | — → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
-| Art. 29-septiesdecies — Autorizzazioni e registrazioni | aggiunto | — → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
-| Art. 29-sexiesdecies — Norme sul cumulo | aggiunto | — → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
-| Art. 29-quinquiesdecies — Ambito di applicazione | aggiunto | — → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
-| Art. 29-quaterdecies — Sanzioni | modificato | 2014-04-11 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
-| Art. 29-terdecies — Scambio di informazioni | modificato | 2014-04-11 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
-| Art. 29-duodecies — Comunicazioni | modificato | 2014-04-11 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
-| Art. 29-undecies — Incidenti o imprevisti | modificato | 2014-04-11 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
-| Art. 29-decies — Rispetto delle condizioni dell'autorizzazione integrata ambientale | modificato | 2017-12-12 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
-| Art. 29-novies — Modifica degli impianti o variazione del gestore | modificato | 2014-04-11 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
-| Art. 29-octies — Rinnovo e riesame | modificato | 2014-04-11 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
-| Art. 29-septies — Migliori tecniche disponibili e norme di qualita' ambientale | modificato | 2014-04-11 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
-| Art. 29-sexies — Autorizzazione integrata ambientale | modificato | 2024-12-17 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
-| Art. 29-quinquies — Coordinamento per l'uniforme applicazione sul territorio nazionale | modificato | 2014-04-11 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
-| Art. 29-quater — Procedura per il rilascio dell'autorizzazione integrata ambientale | modificato | 2017-12-12 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
-| Art. 29-ter — Domanda di autorizzazione integrata ambientale | modificato | 2017-12-12 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
-| Art. 29-bis — Individuazione e utilizzo delle migliori tecniche disponibili | modificato | 2014-04-11 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
-| Art. 26 — Integrazione del provvedimento di VIA negli atti autorizzatori | modificato | 2017-07-21 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
-| Art. 10 — Coordinamento delle procedure di VAS, VIA, Verifica di assoggettabilita' a VIA, Valutazione di incidenza e Autorizzazione integrata ambientale | modificato | 2017-07-21 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
-| Art. 9 — Norme procedurali generali | modificato | 2020-09-15 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
-| Art. 8-bis — Commissione istruttoria per l'autorizzazione integrata ambientale-IPPC | modificato | 2010-08-26 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
-| Art. 7 — Competenze in materia di VAS e di AIA | modificato | 2026-09-26 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
-| Art. 6 — Oggetto della disciplina | modificato | 2025-07-20 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
-| Art. 5 — Definizioni | modificato | 2020-07-17 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
-| Art. 4 — Finalita' | modificato | 2017-07-21 → 2026-11-12 | non indicato nell’AKN | 2026-11-02 → 2026-11-30 |
-| Art. 259-bis — Aggravante dell'attivita' d'impresa. Confisca | modificato | 2025-10-08 → 2026-10-31 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
-| Art. 255-ter — Abbandono di rifiuti pericolosi | modificato | 2025-08-09 → 2026-10-31 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
-| Art. 255-bis — Abbandono di rifiuti non pericolosi in casi particolari | modificato | 2025-10-08 → 2026-10-31 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
-| Art. 252 — siti di interesse nazionale | modificato | 2021-07-31 → 2026-10-09 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
-| Art. 244 — ordinanze | modificato | 2024-12-17 → 2026-10-09 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
-| Art. 223 — consorzi | modificato | 2023-06-16 → 2026-10-09 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
-| Art. 219 — criteri informatori dell'attivita' di gestione dei rifiuti di imballaggio | datazione | — → 2023-06-16 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
-| Art. 216-ter — Comunicazioni alla Commissione europea | datazione | — → 2021-07-31 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
-| Art. 215 — autosmaltimento | datazione | — → 2010-12-25 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
-| Art. 214-bis — Sgombero della neve | datazione | — → 2010-12-25 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
-| Art. 214 — Determinazione delle attivita' e delle caratteristiche dei rifiuti per l'ammissione alle procedure semplificate | datazione | — → 2023-06-16 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
-| Art. 212 — Albo nazionale gestori ambientali | datazione | — → 2026-04-21 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
-| Art. 209 — rinnovo delle autorizzazioni alle imprese in possesso di certificazione ambientale | datazione | — → 2014-04-11 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
-| Art. 208 — autorizzazione unica per i nuovi impianti di smaltimento e di recupero dei rifiuti | datazione | — → 2026-08-29 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
-| Art. 207 | datazione | — → 2006-11-25 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
-| Art. 206-sexies — Azioni premianti l'utilizzo di prodotti che impiegano materiali post consumo o derivanti dal recupero degli scarti e dei materiali rivenienti dal disassemblaggio dei prodotti complessi negli interventi concernenti gli edifici scolastici, le pavimentazioni stradali e le barriere acustiche | datazione | — → 2016-02-02 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
-| Art. 206-quater — Incentivi per i prodotti derivanti da materiali post consumo o dal recupero degli scarti e dei materiali rivenienti dal disassemblaggio dei prodotti complessi | datazione | — → 2016-02-02 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
-| Art. 185-ter — Disciplina speciale per le terre e rocce da scavo qualificate come rifiuto ovvero prodotte in cantieri puntuali | aggiunto | — → 2026-10-09 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
-| Art. 178-ter — Requisiti generali minimi in materia di responsabilita' estesa del produttore | modificato | 2023-12-31 → 2026-10-09 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
-| Art. 27 — Provvedimento unico in materia ambientale | modificato | 2024-12-17 → 2026-10-09 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
-| Art. 25 — Valutazione degli impatti ambientali e provvedimento di VIA | modificato | 2026-04-19 → 2026-10-09 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
-| Art. 8 — Commissione tecnica di verifica dell'impatto ambientale - VIA e VAS | modificato | 2026-04-21 → 2026-10-09 | D.L. 8 ottobre 2026, n. 177; D.Lgs. 25 settembre 2026, n. 186 | 2026-10-19 → 2026-11-02 |
-
 ## Codice in materia di protezione dei dati personali (D.Lgs. 196/2003) (`dlgs-196-2003`)
 
 | articolo | tipo | vigore_da prima → dopo | atto modificante | snapshot |
@@ -196,17 +283,6 @@
 | Art. 18 — Vigilanza sulle forme pensionistiche complementari | modificato | 2026-04-21 → 2026-10-07 | D.Lgs. 19 giugno 2026, n. 117; D.L. 7 agosto 2026, n. 144; L. 5 ottobre 2026, n. 174 | 2026-10-02 → 2026-10-19 |
 | Art. 17 — Regime tributario delle forme pensionistiche complementari | modificato | 2017-01-01 → 2017-01-01 | D.Lgs. 19 giugno 2026, n. 117; D.L. 7 agosto 2026, n. 144; L. 5 ottobre 2026, n. 174 | 2026-10-02 → 2026-10-19 |
 | Art. 11 — Prestazioni | note | 2026-06-28 → 2026-06-28 | D.Lgs. 19 giugno 2026, n. 117; D.L. 7 agosto 2026, n. 144; L. 5 ottobre 2026, n. 174 | 2026-10-02 → 2026-10-19 |
-
-## Codice di procedura penale (D.P.R. 447/1988) (`cpp`)
-
-| articolo | tipo | vigore_da prima → dopo | atto modificante | snapshot |
-|---|---|---|---|---|
-| Art. 656 — Esecuzione delle pene detentive | note | 2026-08-21 → — | atto modificante non indicato (rp353) | 2026-11-02 → 2026-11-23 |
-| Art. 382-bis — Arresto in flagranza differita | modificato | — → — | atto modificante non indicato (rp353) | 2026-11-02 → 2026-11-23 |
-| Art. 536-bis — Disposizioni in materia di confisca per equivalente | aggiunto | — → — | D.Lgs. 25 settembre 2026, n. 186; D.L. 22 ottobre 2026, n. 190 | 2026-10-13 → 2026-11-02 |
-| Art. 430 — Attivita' integrativa di indagine del pubblico ministero e del difensore | modificato | 2001-01-18 → — | D.Lgs. 25 settembre 2026, n. 186; D.L. 22 ottobre 2026, n. 190 | 2026-10-13 → 2026-11-02 |
-| Art. 382-bis — Arresto in flagranza differita | modificato | 2026-02-25 → — | D.Lgs. 25 settembre 2026, n. 186; D.L. 22 ottobre 2026, n. 190 | 2026-10-13 → 2026-11-02 |
-| Art. 371-bis — Attivita' di coordinamento del procuratore nazionale antimafia e antiterrorismo | modificato | 2026-09-30 → — | D.Lgs. 25 settembre 2026, n. 186; D.L. 22 ottobre 2026, n. 190 | 2026-10-13 → 2026-11-02 |
 
 ## Codice di procedura civile (`cpc`)
 
@@ -358,27 +434,6 @@
 | articolo | tipo | vigore_da prima → dopo | atto modificante | snapshot |
 |---|---|---|---|---|
 | Art. 216 — Impianti od apparecchi installati nelle navi ed aerei nazionali - Inosservanza di norme - Sanzioni | datazione | — → 2003-09-16 | non indicato nell’AKN | 2026-10-24 → 2026-11-02 |
-
-## Codice del consumo (D.Lgs. 206/2005) (`cod-consumo`)
-
-| articolo | tipo | vigore_da prima → dopo | atto modificante | snapshot |
-|---|---|---|---|---|
-| Art. 144-bis — Cooperazione tra le autorita' nazionali per la tutela dei consumatori | modificato | 2026-01-10 → 2026-10-22 | D.Lgs. 25 settembre 2026, n. 176 | 2026-09-23 → 2026-11-02 |
-| Art. 135-vicies-quater — Sanzioni | aggiunto | — → 2026-10-22 | D.Lgs. 25 settembre 2026, n. 176 | 2026-09-23 → 2026-11-02 |
-| Art. 135-ter — Riparazione o sostituzione | modificato | 2021-12-10 → 2026-10-22 | D.Lgs. 25 settembre 2026, n. 176 | 2026-09-23 → 2026-11-02 |
-| Art. 135-bis — Rimedi | modificato | 2021-12-10 → 2026-10-22 | D.Lgs. 25 settembre 2026, n. 176 | 2026-09-23 → 2026-11-02 |
-| Art. 133 — Responsabilita' del venditore | modificato | 2021-12-10 → 2026-10-22 | D.Lgs. 25 settembre 2026, n. 176 | 2026-09-23 → 2026-11-02 |
-| Art. 129 — Conformita' dei beni al contratto | modificato | 2021-12-10 → 2026-10-22 | D.Lgs. 25 settembre 2026, n. 176 | 2026-09-23 → 2026-11-02 |
-| Art. 127-undecies — Sanzioni | aggiunto | — → 2026-10-22 | D.Lgs. 25 settembre 2026, n. 176 | 2026-09-23 → 2026-11-02 |
-| Art. 127-decies — Carattere imperativo delle disposizioni | aggiunto | — → 2026-10-22 | D.Lgs. 25 settembre 2026, n. 176 | 2026-09-23 → 2026-11-02 |
-| Art. 127-novies — Informazioni ai consumatori | aggiunto | — → 2026-10-22 | D.Lgs. 25 settembre 2026, n. 176 | 2026-09-23 → 2026-11-02 |
-| Art. 127-octies — Punto di contatto nazionale | aggiunto | — → 2026-10-22 | D.Lgs. 25 settembre 2026, n. 176 | 2026-09-23 → 2026-11-02 |
-| Art. 127-septies — Sezione nazionale della piattaforma online europea per la riparazione | aggiunto | — → 2026-10-22 | D.Lgs. 25 settembre 2026, n. 176 | 2026-09-23 → 2026-11-02 |
-| Art. 127-sexies — Informazioni sull'obbligo di riparazione | aggiunto | — → 2026-10-22 | D.Lgs. 25 settembre 2026, n. 176 | 2026-09-23 → 2026-11-02 |
-| Art. 127-quinquies — Obbligo di riparazione | aggiunto | — → 2026-10-22 | D.Lgs. 25 settembre 2026, n. 176 | 2026-09-23 → 2026-11-02 |
-| Art. 127-quater — Modulo europeo di informazioni sulla riparazione | aggiunto | — → 2026-10-22 | D.Lgs. 25 settembre 2026, n. 176 | 2026-09-23 → 2026-11-02 |
-| Art. 127-ter — Definizioni | aggiunto | — → 2026-10-22 | D.Lgs. 25 settembre 2026, n. 176 | 2026-09-23 → 2026-11-02 |
-| Art. 127-bis — Ambito di applicazione | aggiunto | — → 2026-10-22 | D.Lgs. 25 settembre 2026, n. 176 | 2026-09-23 → 2026-11-02 |
 
 ## Codice delle assicurazioni private (D.Lgs. 209/2005) (`cap`)
 

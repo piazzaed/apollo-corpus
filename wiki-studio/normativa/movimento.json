@@ -81,34 +81,6 @@
   ],
   "stato": "in_movimento"
  },
- "dlgs-81-2008": {
-  "dal": "2026-11-16",
-  "atti_gu": [
-   {
-    "codice_gu": "26G00224",
-    "data_gu": "2026-11-14",
-    "titolo": "DECRETO LEGISLATIVO 2 novembre 2026, n. 208 — Attuazione della direttiva (UE) 2024/2831 del Parlamento europeo e del Consiglio, del 23 ottobre 2024, relativa al miglioramento delle condizioni di lavoro nel lavoro mediante piattaforme digitali. (26G00224) Pag. 1",
-    "articoli": [
-     "2"
-    ],
-    "tutto_l_atto": true,
-    "url": "https://www.gazzettaufficiale.it/eli/id/2026/11/14/26G00224/sg",
-    "rilevato_il": "2026-11-16"
-   },
-   {
-    "codice_gu": "26G00246",
-    "data_gu": "2026-12-09",
-    "titolo": "LEGGE 27 novembre 2026, n. 228 — Misure di consolidamento e sviluppo del settore agricolo. (26G00246) Pag. 1",
-    "articoli": [
-     "37"
-    ],
-    "tutto_l_atto": false,
-    "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/09/26G00246/sg",
-    "rilevato_il": "2026-12-14"
-   }
-  ],
-  "stato": "in_movimento"
- },
  "l-633-1941": {
   "dal": "2026-11-30",
   "atti_gu": [
@@ -127,48 +99,6 @@
   ],
   "stato": "in_movimento"
  },
- "ord-giud": {
-  "dal": "2026-11-30",
-  "atti_gu": [
-   {
-    "codice_gu": "26G00239",
-    "data_gu": "2026-11-27",
-    "titolo": "LEGGE 27 novembre 2026, n. 218 — Conversione in legge, con modificazioni, del decreto-legge 29 settembre 2026, n. 168, recante misure urgenti in materia di giustizia, di funzionalita' del Ministero dell'interno e di impianti di interesse strategico nazionale. (26G00239) Pag. 1",
-    "articoli": [
-     "194"
-    ],
-    "tutto_l_atto": false,
-    "dentro_virgolettato": true,
-    "url": "https://www.gazzettaufficiale.it/eli/id/2026/11/27/26G00239/sg",
-    "rilevato_il": "2026-11-30"
-   }
-  ],
-  "stato": "in_movimento"
- },
- "dlgs-152-2006": {
-  "dal": "2026-12-07",
-  "atti_gu": [
-   {
-    "codice_gu": "26G00243",
-    "data_gu": "2026-12-01",
-    "titolo": "LEGGE 30 novembre 2026, n. 221 — Conversione in legge, con modificazioni, del decreto-legge 8 ottobre 2026, n. 177, recante disposizioni urgenti per il rafforzamento delle istruttorie ambientali, la gestione dei problemi climatici, l'economia circolare e le bonifiche. (26G00243) Pag. 1",
-    "articoli": [
-     "66",
-     "14",
-     "62",
-     "95",
-     "99",
-     "178-bis",
-     "178-ter"
-    ],
-    "tutto_l_atto": true,
-    "dentro_virgolettato": true,
-    "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26G00243/sg",
-    "rilevato_il": "2026-12-07"
-   }
-  ],
-  "stato": "in_movimento"
- },
  "cad": {
   "dal": "2026-12-14",
   "atti_gu": [
@@ -182,6 +112,24 @@
     "tutto_l_atto": false,
     "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/09/26G00246/sg",
     "rilevato_il": "2026-12-14"
+   }
+  ],
+  "stato": "in_movimento"
+ },
+ "cp": {
+  "dal": "2026-12-28",
+  "atti_gu": [
+   {
+    "codice_gu": "26G00252",
+    "data_gu": "2026-12-21",
+    "titolo": "LEGGE 18 dicembre 2026, n. 234 — Conversione in legge, con modificazioni, del decreto-legge 22 ottobre 2026, n. 190, recante disposizioni urgenti in materia di sicurezza pubblica e contrasto alla criminalita' minorile. (26G00252) Pag. 1",
+    "articoli": [
+     "635"
+    ],
+    "tutto_l_atto": false,
+    "dentro_virgolettato": true,
+    "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26G00252/sg",
+    "rilevato_il": "2026-12-28"
    }
   ],
   "stato": "in_movimento"

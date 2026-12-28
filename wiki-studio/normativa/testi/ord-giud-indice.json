@@ -2,9 +2,9 @@
  "_meta": {
   "codice": "ord-giud",
   "nome": "Ordinamento giudiziario (R.D. 12/1941)",
-  "snapshot": "2026-11-24",
+  "snapshot": "2026-12-28",
   "formato": 2,
-  "consolidato_normattiva": "2026-10-23",
+  "consolidato_normattiva": "2026-11-28",
   "articoli": 324,
   "file": [
    "ord-giud.md"
@@ -889,17 +889,27 @@
     "atto_modificante": "D.L. 7 agosto 2026, n. 144"
    },
    {
-    "data": "2026-10-06",
+    "data": "2026-09-29",
     "evento": "rp182",
+    "atto_modificante": "D.L. 29 settembre 2026, n. 168"
+   },
+   {
+    "data": "2026-10-06",
+    "evento": "rp183",
     "atto_modificante": "L. 5 ottobre 2026, n. 174"
    },
    {
     "data": "2026-10-22",
-    "evento": "rp183",
+    "evento": "rp184",
     "atto_modificante": "D.L. 22 ottobre 2026, n. 190"
+   },
+   {
+    "data": "2026-11-27",
+    "evento": "rp185",
+    "atto_modificante": "L. 27 novembre 2026, n. 218"
    }
   ],
-  "ultima_versione": "2026-10-22"
+  "ultima_versione": "2026-11-27"
  },
  "articoli": {
   "1": {
@@ -2100,7 +2110,7 @@
   "194": {
    "file": "ord-giud.md",
    "rubrica": "Tramutamenti successivi",
-   "vigore_da": "2022-06-21"
+   "vigore_da": "2026-11-28"
   },
   "195": {
    "file": "ord-giud.md",

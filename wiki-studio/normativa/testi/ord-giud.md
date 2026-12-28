@@ -1,6 +1,6 @@
 # Ordinamento giudiziario (R.D. 12/1941) — Ordinamento giudiziario (R.D. 12/1941)
 
-<!-- codice: ord-giud · snapshot: 2026-11-24 · consolidato-normattiva: 2026-10-23 · fonte: normattiva caricaAKN (urn:nir:stato:regio.decreto:1941-01-30;12) -->
+<!-- codice: ord-giud · snapshot: 2026-12-28 · consolidato-normattiva: 2026-11-28 · fonte: normattiva caricaAKN (urn:nir:stato:regio.decreto:1941-01-30;12) -->
 
 > **File di DATI, generato da macchina** (`scripts/codice_locale.py`): testo
 > ufficiale normattiva, letterale, con la data di vigenza di ciascun articolo.
@@ -2678,11 +2678,11 @@ Se la vacanza e' stata annunciata nel bollettino ufficiale, i magistrati che asp
 ((ARTICOLO ABROGATO DALLA L. 30 LUGLIO 2007, N. 111))
 
 ### Art. 194 — Tramutamenti successivi
-<!-- vigore_da: 2022-06-21 -->
+<!-- vigore_da: 2026-11-28 -->
 
-1. Il magistrato destinato, per trasferimento o per conferimento di funzioni , ad una sede, non puo' essere trasferito ad altre sedi o assegnato ad altre funzioni ((, ad esclusione di quelle di primo presidente della Corte di cassazione e di procuratore generale presso la Corte di cassazione,)) prima di quattro anni dal giorno in cui ha assunto effettivo possesso dell'ufficio, salvo che ricorrano gravi motivi di salute ovvero gravi ragioni di servizio o di famiglia. (142) (154) (155)
+1. Il magistrato destinato, per trasferimento o per conferimento di funzioni , ad una sede, non puo' essere trasferito ad altre sedi o assegnato ad altre funzioni, ad esclusione di quelle ((di cui all'articolo 10, commi 14, 15 e 16, del decreto legislativo 5 aprile 2006, n. 160)), prima di quattro anni dal giorno in cui ha assunto effettivo possesso dell'ufficio, salvo che ricorrano gravi motivi di salute ovvero gravi ragioni di servizio o di famiglia. (142) (154) (155)
 
-((Per i magistrati che esercitano le funzioni presso la sede di prima assegnazione il termine di cui al primo comma e' di tre anni)).
+Per i magistrati che esercitano le funzioni presso la sede di prima assegnazione il termine di cui al primo comma e' di tre anni.
 
 ------------
 AGGIORNAMENTO (103)
