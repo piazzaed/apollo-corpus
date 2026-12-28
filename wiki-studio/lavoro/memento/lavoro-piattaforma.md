@@ -4,14 +4,13 @@ titolo: "Lavoro tramite piattaforme digitali"
 area: "qualificazione"
 istituti: ["rider", "ciclo-fattorini", "piattaforme digitali", "collaborazioni etero-organizzate tramite piattaforma", "compenso minimo orario", "disattivazione dell'account", "libro unico dei rider"]
 parole_chiave: ["piattaforme digitali", "ciclo-fattorini", "rider", "consegna di beni", "lavoro tramite piattaforme", "art. 47-quater"]
-norme: ["dlgs-81-2015:2", "cc:2094", "cpc:409", "dlgs-81-2015:47-bis", "dlgs-81-2015:47-ter", "dlgs-81-2015:47-quater", "dlgs-81-2015:47-quinquies", "dlgs-81-2015:47-sexies", "dlgs-81-2015:47-septies", "dlgs-81-2015:13", "dlgs-104-2022:1", "l-300-1970:4", "l-300-1970:28", "dpr-1124-1965:52", "l-604-1966:6", "l-183-2010:32", "dlgs-152-1997:1-bis", "dl-62-2026:11-bis", "dl-62-2026:12", "dl-62-2026:13", "dl-62-2026:14", "dl-62-2026:15", "dlgs-81-2008:2"]
+norme: ["dlgs-81-2015:2", "cc:2094", "cpc:409", "dlgs-81-2015:47-bis", "dlgs-81-2015:47-ter", "dlgs-81-2015:47-quater", "dlgs-81-2015:47-quinquies", "dlgs-81-2015:47-sexies", "dlgs-81-2015:47-septies", "dlgs-81-2015:13", "dlgs-104-2022:1", "l-300-1970:4", "l-300-1970:28", "dpr-1124-1965:52", "l-604-1966:6", "l-183-2010:32", "dlgs-152-1997:1-bis", "dl-62-2026:11-bis", "dl-62-2026:12", "dl-62-2026:13", "dl-62-2026:14", "dl-62-2026:15", "dlgs-81-2008:2", "dlgs-81-2008:15"]
 prassi: ["inl:circolare:2020:7", "inail:circolare:2025:40", "minlav:interpello:2026:1"]
 numeri: ["minimale_retributivo_giornaliero"]
-stato: "da_ricontrollare"
-motivi: ["norma dlgs-81-2008:2: testo cambiato (triage del 2026-12-28)"]
-verificato_il: "2026-12-22"
-corpus_al: "2026-12-21T09:22Z"
-impronte: {"dlgs-81-2015:2": "a365bd3d64fa", "cc:2094": "ee64834613a4", "cpc:409": "1d89895ecc22", "dlgs-81-2015:47-bis": "bb454a375b66", "dlgs-81-2015:47-ter": "159a182c7398", "dlgs-81-2015:47-quater": "59cb14c53ecb", "dlgs-81-2015:47-quinquies": "641d91ddc0aa", "dlgs-81-2015:47-sexies": "6ec0da27635d", "dlgs-81-2015:47-septies": "d9e723d6e6e5", "dlgs-81-2015:13": "03f2c72e3efb", "dlgs-104-2022:1": "47ae561b3fb0", "l-300-1970:4": "830124320e4a", "l-300-1970:28": "0e7fb5c75781", "dpr-1124-1965:52": "66045b00692b", "l-604-1966:6": "c33ff551d5f6", "l-183-2010:32": "d6ed3efcd9aa", "dlgs-152-1997:1-bis": "204e33d5cb00", "dl-62-2026:11-bis": "0b90532c9c6a", "dl-62-2026:12": "d229396d1e1b", "dl-62-2026:13": "b8840edb2420", "dl-62-2026:14": "a628259d4bb0", "dl-62-2026:15": "c673146ef3c0", "dlgs-81-2008:2": "e8517f96227c"}
+stato: "verificata"
+verificato_il: "2026-12-28"
+corpus_al: "2026-12-28T10:02Z"
+impronte: {"dlgs-81-2015:2": "a365bd3d64fa", "cc:2094": "ee64834613a4", "cpc:409": "1d89895ecc22", "dlgs-81-2015:47-bis": "bb454a375b66", "dlgs-81-2015:47-ter": "159a182c7398", "dlgs-81-2015:47-quater": "59cb14c53ecb", "dlgs-81-2015:47-quinquies": "641d91ddc0aa", "dlgs-81-2015:47-sexies": "6ec0da27635d", "dlgs-81-2015:47-septies": "d9e723d6e6e5", "dlgs-81-2015:13": "03f2c72e3efb", "dlgs-104-2022:1": "47ae561b3fb0", "l-300-1970:4": "830124320e4a", "l-300-1970:28": "0e7fb5c75781", "dpr-1124-1965:52": "66045b00692b", "l-604-1966:6": "c33ff551d5f6", "l-183-2010:32": "d6ed3efcd9aa", "dlgs-152-1997:1-bis": "204e33d5cb00", "dl-62-2026:11-bis": "0b90532c9c6a", "dl-62-2026:12": "d229396d1e1b", "dl-62-2026:13": "b8840edb2420", "dl-62-2026:14": "a628259d4bb0", "dl-62-2026:15": "c673146ef3c0", "dlgs-81-2008:2": "557000a96ae4", "dlgs-81-2008:15": "36e7e5d52d3e"}
 ---
 # Lavoro tramite piattaforme digitali — mappa
 
@@ -74,8 +73,11 @@ impronte: {"dlgs-81-2015:2": "a365bd3d64fa", "cc:2094": "ee64834613a4", "cpc:409
 - Coordinamento già nel testo consolidato, dal 2 dicembre 2026: l'art. 1-bis D.Lgs. 152/1997 obbliga anche le
   piattaforme digitali come definite dal nuovo decreto, fermi gli obblighi informativi che il nuovo decreto pone alle
   piattaforme.
-- Coordinamento non ancora riportato nel corpus (leggere il testo vigente in Gazzetta): ai fini della sicurezza,
-  lavoratore e datore di lavoro comprendono chi lavora mediante piattaforme digitali (art. 2 D.Lgs. 81/2008).
+- Sicurezza, nel testo in vigore dal 2 dicembre 2026: è lavoratore anche chi svolge l'attività mediante piattaforme
+  digitali, e il datore di lavoro può esercitare i poteri decisionali e di spesa anche nell'ambito delle piattaforme
+  di lavoro digitali (art. 2 D.Lgs. 81/2008, comma 1, lettere a e b). La valutazione dei rischi comprende quelli dei
+  sistemi di monitoraggio o decisionali automatizzati, compresi i rischi psicosociali ed ergonomici (art. 15
+  D.Lgs. 81/2008, comma 1, lettere a e a-bis).
 
 ## Cosa cercare nel CCNL
 - Contratto collettivo applicato dalla piattaforma ai rider: firmatari, rappresentatività comparativa, se fissa

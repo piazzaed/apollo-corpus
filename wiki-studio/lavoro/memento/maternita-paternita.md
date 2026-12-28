@@ -5,11 +5,11 @@ area: "tempo-e-assenze"
 istituti: ["congedo di maternità", "interdizione anticipata e prorogata", "flessibilità del congedo di maternità", "congedo di paternità obbligatorio", "congedo di paternità alternativo", "congedo parentale", "riposi giornalieri", "congedo per la malattia del figlio", "divieto di licenziamento", "dimissioni nel periodo protetto", "diritto al rientro"]
 parole_chiave: ["maternità", "paternità", "congedo parentale", "congedo di maternità", "congedo di paternità", "riposi giornalieri", "malattia del figlio", "lavoratrici madri", "genitori", "interdizione"]
 norme: ["dlgs-151-2001:6", "dlgs-151-2001:7", "dlgs-151-2001:11", "dlgs-151-2001:12", "dlgs-151-2001:14", "dlgs-151-2001:16", "dlgs-151-2001:16-bis", "dlgs-151-2001:17", "dlgs-151-2001:20", "dlgs-151-2001:21", "dlgs-151-2001:22", "dlgs-151-2001:23", "dlgs-151-2001:24", "dlgs-151-2001:26", "dlgs-151-2001:27-bis", "dlgs-151-2001:28", "dlgs-151-2001:29", "dlgs-151-2001:31", "dlgs-151-2001:32", "dlgs-151-2001:34", "dlgs-151-2001:39", "dlgs-151-2001:40", "dlgs-151-2001:41", "dlgs-151-2001:43", "dlgs-151-2001:47", "dlgs-151-2001:48", "dlgs-151-2001:53", "dlgs-151-2001:54", "dlgs-151-2001:55", "dlgs-151-2001:56", "dlgs-151-2015:26", "dlgs-198-2006:25", "dlgs-81-2015:8", "l-81-2017:18", "cost:37", "cc:2110", "dpr-639-1970:47", "dlgs-151-2001:25"]
-prassi: ["inps:circolare:2022:106", "inl:nota:2025:5944", "inps:circolare:2022:122", "inps:messaggio:2024:4301", "inps:messaggio:2026:251", "inps:circolare:2025:95", "inps:circolare:2023:32", "inl:nota:2024:862", "inl:nota:2020:749", "minlav:interpello:2019:2", "inps:circolare:2026:120"]
+prassi: ["inps:circolare:2022:106", "inl:nota:2025:5944", "inps:circolare:2022:122", "inps:messaggio:2024:4301", "inps:messaggio:2026:251", "inps:circolare:2025:95", "inps:circolare:2023:32", "inl:nota:2024:862", "inl:nota:2020:749", "minlav:interpello:2019:2", "inps:circolare:2026:120", "inps:circolare:2026:130"]
 numeri: ["trattamento_minimo_mensile"]
 stato: "verificata"
-verificato_il: "2026-12-14"
-corpus_al: "2026-12-14T17:42Z"
+verificato_il: "2026-12-28"
+corpus_al: "2026-12-28T10:02Z"
 impronte: {"dlgs-151-2001:6": "f995eb5ec91f", "dlgs-151-2001:7": "a42a0dfcaea3", "dlgs-151-2001:11": "1a5c8278708a", "dlgs-151-2001:12": "b2b722e548c7", "dlgs-151-2001:14": "3c10a203890b", "dlgs-151-2001:16": "bc078311b6b8", "dlgs-151-2001:16-bis": "701bda0d1743", "dlgs-151-2001:17": "685c4e006ff5", "dlgs-151-2001:20": "00115d4a607f", "dlgs-151-2001:21": "985206a770dd", "dlgs-151-2001:22": "b3d72f956649", "dlgs-151-2001:23": "fe800142947b", "dlgs-151-2001:24": "150fbb4e7ece", "dlgs-151-2001:26": "89462eba6b01", "dlgs-151-2001:27-bis": "3e4217e696e7", "dlgs-151-2001:28": "62cf9346167c", "dlgs-151-2001:29": "3e9c7f1f1ff5", "dlgs-151-2001:31": "8f4eb186d1be", "dlgs-151-2001:32": "be7d75d03875", "dlgs-151-2001:34": "488935d1b454", "dlgs-151-2001:39": "c8a77b9cbda3", "dlgs-151-2001:40": "918e517827b9", "dlgs-151-2001:41": "76d7a588f752", "dlgs-151-2001:43": "d09d92e0179b", "dlgs-151-2001:47": "fc867978ec02", "dlgs-151-2001:48": "73ab2d02d8d0", "dlgs-151-2001:53": "54ee8023eae8", "dlgs-151-2001:54": "156bbedb3d99", "dlgs-151-2001:55": "45f72d9a563b", "dlgs-151-2001:56": "b643e777321e", "dlgs-151-2015:26": "330296d5632b", "dlgs-198-2006:25": "1fa922b77e1d", "dlgs-81-2015:8": "a84268bd68d6", "l-81-2017:18": "7067c0846e3e", "cost:37": "79aca7b7dad8", "cc:2110": "a80628491e3d", "dpr-639-1970:47": "4a3a716141e7", "dlgs-151-2001:25": "f6d85f945062"}
 ---
 # Maternità, paternità e congedi parentali — mappa
@@ -78,6 +78,18 @@ impronte: {"dlgs-151-2001:6": "f995eb5ec91f", "dlgs-151-2001:7": "a42a0dfcaea3",
 - Domanda di congedo parentale all'INPS di regola preventiva: le domande per periodi pregressi sono state ammesse
   solo per impossibilità oggettiva di presentarle prima (messaggio INPS n. 251/2026).
 - Mesi all'80%: fino a tre per la coppia, entro il sesto anno di vita, secondo la fine del congedo di maternità o paternità e la data di nascita (art. 34 D.Lgs. 151/2001; circolare INPS n. 95/2025).
+- Mesi all'80%: solo fra i mesi non trasferibili di ciascun genitore; ciascuno fruisce prima i propri mesi non trasferibili e poi quelli ulteriori della coppia; il genitore solo può chiedere la maggiorazione anche nei mesi al 30%, ma la perde se cessa di essere genitore solo (art. 34 D.Lgs. 151/2001; circolare INPS n. 130/2026).
+- Computo: le frazioni non separate da un'effettiva ripresa del lavoro (ferie, malattia e altre assenze non la
+  interrompono) formano un unico periodo, e sabati, domeniche e festivi interni si computano e si indennizzano, salvo
+  che cadano dentro ferie, malattia o altre assenze; conta la fruizione effettiva, non il periodo scritto nella
+  domanda; tutte le giornate computate vanno indennizzate (circolare INPS n. 130/2026).
+- Turni e part-time: ogni giornata con prestazione prevista vale un giorno di congedo quale che sia il numero di ore;
+  nel part-time la durata del congedo non si riproporziona, l'indennità sì (verticale e misto: base sulla
+  retribuzione dell'anno precedente); niente congedo nelle pause contrattuali; con più part-time, l'assenza da un
+  solo rapporto conta comunque come giornata (circolare INPS n. 130/2026).
+- Agricoli a tempo determinato: il requisito di iscrizione negli elenchi nominativi per l'indennità di congedo
+  parentale si raggiunge anche con le giornate di congedo di maternità o paternità dell'anno precedente o in corso
+  (circolare INPS n. 130/2026).
 - Dimissioni del padre che ha fruito del congedo di paternità, obbligatorio o alternativo, nel periodo protetto:
   NASpI se ricorrono gli altri requisiti, come per la madre (circolare INPS n. 32/2023).
 - Revoca delle dimissioni convalidate: possibile prima della convalida o dopo, finché il rapporto non è cessato;

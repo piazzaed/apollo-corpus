@@ -2,7 +2,7 @@
  "_meta": {
   "descrizione": "schede del memento lavoro: mappe, non fonti",
   "schede": 82,
-  "aggiornato_il": "2026-12-22"
+  "aggiornato_il": "2026-12-28"
  },
  "schede": {
   "altri-congedi": {
@@ -95,7 +95,7 @@
     "minlav:interpello:2022:1"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-11-23"
+   "verificato_il": "2026-12-28"
   },
   "apprendistato": {
    "titolo": "Apprendistato",
@@ -717,7 +717,7 @@
     "inail:circolare:2026:37"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-11-17"
+   "verificato_il": "2026-12-28"
   },
   "decreto-ingiuntivo-lavoro": {
    "titolo": "Decreto ingiuntivo per crediti di lavoro",
@@ -1023,7 +1023,7 @@
     "inps:messaggio:2026:2540"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-11-16"
+   "verificato_il": "2026-12-28"
   },
   "distacco": {
    "titolo": "Distacco",
@@ -1270,7 +1270,7 @@
     "inail:circolare:2020:34"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-11-16"
+   "verificato_il": "2026-12-28"
   },
   "impugnazione-licenziamento": {
    "titolo": "Impugnazione del licenziamento e decadenze",
@@ -1558,7 +1558,7 @@
     "inps:messaggio:2026:3691"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-11-16"
+   "verificato_il": "2026-12-28"
   },
   "lavoro-intermittente": {
    "titolo": "Lavoro intermittente",
@@ -1803,7 +1803,8 @@
     "dl-62-2026:13",
     "dl-62-2026:14",
     "dl-62-2026:15",
-    "dlgs-81-2008:2"
+    "dlgs-81-2008:2",
+    "dlgs-81-2008:15"
    ],
    "prassi": [
     "inl:circolare:2020:7",
@@ -1814,7 +1815,7 @@
     "minimale_retributivo_giornaliero"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-12-22"
+   "verificato_il": "2026-12-28"
   },
   "lavoro-straordinario": {
    "titolo": "Lavoro straordinario",
@@ -2327,7 +2328,7 @@
     "cpc:700"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-11-16"
+   "verificato_il": "2026-12-28"
   },
   "mansioni-superiori": {
    "titolo": "Mansioni superiori e inquadramento",
@@ -2368,7 +2369,7 @@
     "cpc:410"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-11-16"
+   "verificato_il": "2026-12-28"
   },
   "maternita-paternita": {
    "titolo": "Maternità, paternità e congedi parentali",
@@ -2449,13 +2450,14 @@
     "inl:nota:2024:862",
     "inl:nota:2020:749",
     "minlav:interpello:2019:2",
-    "inps:circolare:2026:120"
+    "inps:circolare:2026:120",
+    "inps:circolare:2026:130"
    ],
    "numeri": [
     "trattamento_minimo_mensile"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-12-14"
+   "verificato_il": "2026-12-28"
   },
   "mensilita-aggiuntive": {
    "titolo": "Tredicesima e mensilità aggiuntive",
@@ -2558,7 +2560,7 @@
     "inps:messaggio:2026:2540"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-11-16"
+   "verificato_il": "2026-12-28"
   },
   "naspi": {
    "titolo": "NASpI",
@@ -3731,7 +3733,7 @@
     "inl:nota:2026:0763a6d5"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-11-16"
+   "verificato_il": "2026-12-28"
   },
   "socio-lavoratore": {
    "titolo": "Socio lavoratore di cooperativa",
@@ -3780,7 +3782,7 @@
     "minimale_retributivo_giornaliero"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-11-16"
+   "verificato_il": "2026-12-28"
   },
   "somministrazione": {
    "titolo": "Somministrazione di lavoro",
@@ -3996,7 +3998,7 @@
     "inl:nota:2023:453"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-11-16"
+   "verificato_il": "2026-12-28"
   },
   "trasferimento-azienda": {
    "titolo": "Trasferimento d'azienda",

@@ -7,11 +7,10 @@ parole_chiave: ["sicurezza sul lavoro", "salute e sicurezza", "valutazione dei r
 norme: ["cc:2087", "cost:32", "cost:41", "cc:1218", "cc:2697", "cc:1460", "cc:1223", "cc:1226", "cc:2059", "cc:2946", "dlgs-81-2008:13", "dlgs-81-2008:15", "dlgs-81-2008:17", "dlgs-81-2008:18", "dlgs-81-2008:20", "dlgs-81-2008:26", "dlgs-81-2008:28", "dlgs-81-2008:29", "dlgs-81-2008:36", "dlgs-81-2008:37", "dlgs-81-2008:41", "dlgs-81-2008:43", "dlgs-81-2008:44", "dlgs-81-2008:50", "l-300-1970:9", "dpr-1124-1965:10", "dpr-1124-1965:53", "dpr-1124-1965:112"]
 prassi: ["inl:nota:2026:0763a6d5"]
 numeri: []
-stato: "da_ricontrollare"
-motivi: ["norma dlgs-81-2008:15: testo cambiato (triage del 2026-12-28)", "norma dlgs-81-2008:37: testo cambiato (triage del 2026-12-28)"]
-verificato_il: "2026-11-16"
-corpus_al: "2026-11-16T10:00Z"
-impronte: {"cc:2087": "45cfcb73a809", "cost:32": "40dce5270bde", "cost:41": "e48228e156cb", "cc:1218": "4d6a7899e9e6", "cc:2697": "c452fca98518", "cc:1460": "be344106561c", "cc:1223": "9d3613e2b575", "cc:1226": "cf6bb97a630b", "cc:2059": "6ab4c342d14c", "cc:2946": "6541ac691e8b", "dlgs-81-2008:13": "383bdf94f577", "dlgs-81-2008:15": "178bae2f504d", "dlgs-81-2008:17": "30aad984561d", "dlgs-81-2008:18": "6b5b60d3c22c", "dlgs-81-2008:20": "6368d431ded4", "dlgs-81-2008:26": "6b1e43238d52", "dlgs-81-2008:28": "9c2d0c339699", "dlgs-81-2008:29": "48d84c99e107", "dlgs-81-2008:36": "6ec62002bd38", "dlgs-81-2008:37": "f654e44f5895", "dlgs-81-2008:41": "f358dee4cc43", "dlgs-81-2008:43": "88aa37c499a1", "dlgs-81-2008:44": "b16db3d5c5fb", "dlgs-81-2008:50": "8ef56f7efe2f", "l-300-1970:9": "7cb670b1abba", "dpr-1124-1965:10": "9a47084dd23c", "dpr-1124-1965:53": "6e82f3a35b61", "dpr-1124-1965:112": "36333d1e75fb"}
+stato: "verificata"
+verificato_il: "2026-12-28"
+corpus_al: "2026-12-28T10:02Z"
+impronte: {"cc:2087": "45cfcb73a809", "cost:32": "40dce5270bde", "cost:41": "e48228e156cb", "cc:1218": "4d6a7899e9e6", "cc:2697": "c452fca98518", "cc:1460": "be344106561c", "cc:1223": "9d3613e2b575", "cc:1226": "cf6bb97a630b", "cc:2059": "6ab4c342d14c", "cc:2946": "6541ac691e8b", "dlgs-81-2008:13": "383bdf94f577", "dlgs-81-2008:15": "36e7e5d52d3e", "dlgs-81-2008:17": "30aad984561d", "dlgs-81-2008:18": "6b5b60d3c22c", "dlgs-81-2008:20": "6368d431ded4", "dlgs-81-2008:26": "6b1e43238d52", "dlgs-81-2008:28": "9c2d0c339699", "dlgs-81-2008:29": "48d84c99e107", "dlgs-81-2008:36": "6ec62002bd38", "dlgs-81-2008:37": "2e2442b1c452", "dlgs-81-2008:41": "f358dee4cc43", "dlgs-81-2008:43": "88aa37c499a1", "dlgs-81-2008:44": "b16db3d5c5fb", "dlgs-81-2008:50": "8ef56f7efe2f", "l-300-1970:9": "7cb670b1abba", "dpr-1124-1965:10": "9a47084dd23c", "dpr-1124-1965:53": "6e82f3a35b61", "dpr-1124-1965:112": "36333d1e75fb"}
 ---
 # Tutela delle condizioni di lavoro e sicurezza — mappa
 
@@ -26,10 +25,11 @@ impronte: {"cc:2087": "45cfcb73a809", "cost:32": "40dce5270bde", "cost:41": "e48
 - Misure generali di tutela (valutazione di tutti i rischi, eliminazione o riduzione alla fonte, priorità della
   protezione collettiva, controllo sanitario, formazione, prevenzione di condotte violente o moleste, nessun onere
   economico per i lavoratori): art. 15 D.Lgs. 81/2008 (la lettera z-bis sulle condotte violente o moleste è stata
-  aggiunta di recente: verificarne la vigenza alla data dei fatti). Dal 2 dicembre 2026 la valutazione dei rischi
-  comprende quelli dei sistemi di monitoraggio e decisionali automatizzati, compresi i rischi psicosociali ed
-  ergonomici, e l'adeguatezza delle loro garanzie (art. 15 D.Lgs. 81/2008, comma 1, lettere a e a-bis, modificato dal
-  decreto legislativo n. 208 del 2026, non ancora nel corpus).
+  aggiunta di recente: verificarne la vigenza alla data dei fatti). Nel testo in vigore dal 2 dicembre 2026 la
+  valutazione dei rischi comprende quelli derivanti dall'uso di sistemi di monitoraggio o decisionali automatizzati,
+  in particolare infortuni e rischi psicosociali ed ergonomici, e si valuta l'adeguatezza delle loro garanzie
+  rispetto ai rischi individuati (art. 15 D.Lgs. 81/2008, comma 1, lettere a e a-bis, modificate dal decreto
+  legislativo n. 208 del 2026): per i fatti anteriori leggere il testo previgente.
 - Valutazione dei rischi e documento non delegabili: art. 17 D.Lgs. 81/2008. Oggetto, compresi stress
   lavoro-correlato, gravidanza, genere, età, provenienza e tipologia contrattuale: art. 28 D.Lgs. 81/2008.
   Rielaborazione dopo modifiche organizzative, infortuni significativi o esiti della sorveglianza sanitaria:
@@ -39,6 +39,9 @@ impronte: {"cc:2087": "45cfcb73a809", "cost:32": "40dce5270bde", "cost:41": "e48
 - Obblighi dei lavoratori (osservare le istruzioni, usare i dispositivi, segnalare subito deficienze e pericoli,
   sottoporsi ai controlli sanitari): art. 20 D.Lgs. 81/2008.
 - Informazione e formazione, in orario di lavoro e senza oneri per i lavoratori: artt. 36 e 37 D.Lgs. 81/2008.
+- Operai stagionali agricoli adibiti a lavorazioni generiche e semplici: formazione e addestramento iniziano
+  all'assunzione e si completano entro un termine breve; l'informazione resta preventiva (art. 37 D.Lgs. 81/2008,
+  comma 4-bis, nel testo in vigore dal 24 dicembre 2026; vedi i termini).
 - Pericolo grave e immediato: art. 43 D.Lgs. 81/2008; il lavoratore che si allontana non può subire pregiudizio:
   art. 44 D.Lgs. 81/2008.
 - Appalti: cooperazione, coordinamento, documento sui rischi da interferenze; solidarietà del committente per i
@@ -63,9 +66,9 @@ impronte: {"cc:2087": "45cfcb73a809", "cost:32": "40dce5270bde", "cost:41": "e48
 
 ## Prassi amministrativa
 - Formazione: va avviata alla costituzione del rapporto o all'inizio della somministrazione (art. 37, comma 4,
-  D.Lgs. 81/2008); il nuovo accordo Stato-Regioni ha tolto la possibilità di completarla dopo l'assunzione; solo
-  per imprese turistico-ricettive ed esercizi di somministrazione di alimenti e bevande una legge speciale consente
-  di concluderla entro un termine breve, ma l'avvio resta all'assunzione e l'informazione resta preventiva (art. 36
+  D.Lgs. 81/2008); il nuovo accordo Stato-Regioni ha tolto la possibilità di completarla dopo l'assunzione; per
+  imprese turistico-ricettive ed esercizi di somministrazione di alimenti e bevande una legge speciale consente
+  di concluderla entro un termine breve (per gli operai stagionali agricoli ora provvede l'art. 37, comma 4-bis), ma l'avvio resta all'assunzione e l'informazione resta preventiva (art. 36
   D.Lgs. 81/2008); in ispezione il datore deve esibire attestati o prove a data certa dell'avvio (prenotazione dei
   corsi, richiesta all'organismo paritetico, interlocuzioni con il rappresentante dei lavoratori per la sicurezza),
   altrimenti scatta la prescrizione per violazione dell'art. 37, comma 1 (nota INL del 27 ottobre 2026 sulla
@@ -83,6 +86,7 @@ impronte: {"cc:2087": "45cfcb73a809", "cost:32": "40dce5270bde", "cost:41": "e48
 - Comunicazione telematica degli infortuni entro 48 ore dalla ricezione del certificato medico (art. 18 D.Lgs. 81/2008).
 - Documento di valutazione dei rischi rielaborato entro 30 giorni dalle modifiche, dagli infortuni significativi o dagli esiti della sorveglianza sanitaria (art. 29 D.Lgs. 81/2008).
 - Ricorso contro il giudizio del medico competente entro 30 giorni dalla comunicazione (art. 41 D.Lgs. 81/2008).
+- Operai stagionali agricoli: formazione completata entro 30 giorni dall'assunzione o dall'inizio della somministrazione; per rapporti più brevi, entro un termine proporzionato e comunque prima del 70 per cento delle giornate di prestazione previste (art. 37 D.Lgs. 81/2008, comma 4-bis).
 
 ## Temi di giurisprudenza (da cercare e leggere, senza estremi)
 - Riparto dell'onere della prova nell'azione ex art. 2087 c.c.: danno, nocività dell'ambiente e nesso a carico del

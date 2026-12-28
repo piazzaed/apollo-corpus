@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generato_il": "2026-12-28T10:02Z",
+ "generato_il": "2026-12-28T10:08Z",
  "formato_indice": 2,
  "repo": "piazzaed/apollo-corpus",
  "fonti": {
@@ -3393,15 +3393,15 @@
  "lavoro": {
   "file": {
    "ccnl/accordi.json": {
-    "sha256": "88d52c5304eae0a51218a7969104c44229eec0a623d6addea7efcfefed264e4d",
+    "sha256": "9a5a2c363ece2a6489dc1c70bf109937d71c4213197c029224722ce0a5adeb19",
     "byte": 1615564
    },
    "ccnl/indice.json": {
-    "sha256": "64fdd1cba26c2ea4e5dcab0ba94a8d80e23078cd3a93d7c0dc224c13e62682ce",
-    "byte": 519587
+    "sha256": "5796c426b1e6a611c2af7333a84e32e77285ad963f6a69c3da8d2a1148b8c4c4",
+    "byte": 519597
    },
    "ccnl/novita.json": {
-    "sha256": "6eb3746e4e0b9123b9dba843c68d5e427d93957dc638d1b429b3a6e2be89433c",
+    "sha256": "2bc198188975def97c6f85b1ccf201e76e8896c0fa8790fed745a30f5237dd9b",
     "byte": 22777
    },
    "dati/dati-lavoro.json": {
@@ -3413,7 +3413,7 @@
     "byte": 10818
    },
    "memento/appalto-solidarieta.md": {
-    "sha256": "701b61c2addf253d0608b6f5e186abf828c008b0e1a219b66c509efb34403ef5",
+    "sha256": "dff46633bea2f7a412aadeb508ec66eef2ec656307e5a4e1c5781bf10371de43",
     "byte": 10703
    },
    "memento/apprendistato.md": {
@@ -3461,7 +3461,7 @@
     "byte": 7769
    },
    "memento/danno-differenziale.md": {
-    "sha256": "877326c5f9949c8cf0ee45cff9d9dd878de5045e48084e791ae55952e46b93c9",
+    "sha256": "0865746a4c475e9923b671864359f7497212aa3b503337dc6c962791f4dcee5b",
     "byte": 8617
    },
    "memento/decreto-ingiuntivo-lavoro.md": {
@@ -3481,7 +3481,7 @@
     "byte": 9653
    },
    "memento/discriminazioni-molestie.md": {
-    "sha256": "87379e987ad4e846db5e8d666b29c9e3d1985d2b5b64c35a7f80188dfc19972d",
+    "sha256": "850b6d222225be35d0400886bb85d10f7671307a535ad2214c0eb31f7c7add01",
     "byte": 11384
    },
    "memento/distacco.md": {
@@ -3505,7 +3505,7 @@
     "byte": 14058
    },
    "memento/idoneita-sorveglianza.md": {
-    "sha256": "14194e788315a59ce8aeca8bab903333e16ad33e1de2d90fed2cb58f3f325efe",
+    "sha256": "38252ad5e8fa1adf965678e1e52e55355b05662e2595290a1e2874675fd349c4",
     "byte": 11341
    },
    "memento/impugnazione-licenziamento.md": {
@@ -3513,8 +3513,8 @@
     "byte": 5268
    },
    "memento/indice.json": {
-    "sha256": "123c4ba143aeeac78d9a7f4649d3ecd75a3cca6c4ee84f179c6f6476bafc5cdf",
-    "byte": 96479
+    "sha256": "ccf743dd39112cf1a08712d358423bd6b57271cb494065b664e721fc774944d6",
+    "byte": 96533
    },
    "memento/infortunio-malattia-professionale.md": {
     "sha256": "ee5ecf84a7056f13f76e9203bd87d4f1802d729e18616b08a35b367b1e6841b9",
@@ -3533,7 +3533,7 @@
     "byte": 7231
    },
    "memento/lavoro-domestico.md": {
-    "sha256": "e4b9daabf5df3ad1727f5dfb2c1bb920b48bfba2ac72155db0a2090e7f4a4414",
+    "sha256": "72d8366cf537c5d986203435f3dfa1e6d9785098cee3bea650b9496cfbb02310",
     "byte": 9719
    },
    "memento/lavoro-intermittente.md": {
@@ -3553,8 +3553,8 @@
     "byte": 7628
    },
    "memento/lavoro-piattaforma.md": {
-    "sha256": "122ad26e645b9f6b57d5e1da61a75210c76c5a9d4a9325d10a1dc5a5e635f302",
-    "byte": 14281
+    "sha256": "68e5de5f1e4338b81540f3eba40208b0a575b8a61aceb750d535f9396a138ada",
+    "byte": 14621
    },
    "memento/lavoro-straordinario.md": {
     "sha256": "2eb1d3cd92a712b828ad141c1b819b4ffbb6e1b4f8eadff4ed72b7d95cc6bf81",
@@ -3593,24 +3593,24 @@
     "byte": 16362
    },
    "memento/mansioni-demansionamento.md": {
-    "sha256": "5f0a54b61d97c054af672c0052a009d3ca589f4e9a81c23801757b566c6ba64e",
+    "sha256": "250198216cca5498b2bfc814baeb61ccc48723acf70e8172978fef98290102d3",
     "byte": 10112
    },
    "memento/mansioni-superiori.md": {
-    "sha256": "2419773d83fc9518b4522d08cbf46b0ee453f197a175155c23c123ef07b85051",
+    "sha256": "2f256d4d75f9bce67ab9babafb97bd02cc4810c62935352f69bd312887475563",
     "byte": 8102
    },
    "memento/maternita-paternita.md": {
-    "sha256": "0da51942b1bffd43cec42127399660a91d70f3d43bd7c170b09f28ca1118ab38",
-    "byte": 16962
+    "sha256": "ed444af89fa35f1f331d76aa549d9070adcdeeffa4865499cf33962c61e233ae",
+    "byte": 18427
    },
    "memento/mensilita-aggiuntive.md": {
     "sha256": "9cf4acab323b06d0377806ccd5339546c861601bd52d93c8343dc2a4baeb9855",
     "byte": 7990
    },
    "memento/mobbing-straining.md": {
-    "sha256": "5223a6563c0e0e5445b70e8fee76830f754f025a16d7966f6987e3cf57a99a7e",
-    "byte": 8795
+    "sha256": "3d4545337a97ba0dadeb18ac5fb5beeb8f78823a434aaf8bf5d1d60df04e38e7",
+    "byte": 9055
    },
    "memento/naspi.md": {
     "sha256": "2d880a79e8455bf312f17bd80604abff5cdc1b92b4f2322f3433aea46055bf6f",
@@ -3701,11 +3701,11 @@
     "byte": 7410
    },
    "memento/sicurezza-2087.md": {
-    "sha256": "6e0465df75a33a05d90cef81a47d9cd86b57097568e43568810eea7fff0d648d",
-    "byte": 10991
+    "sha256": "3a9987b643ca5d6f2d1274bdb04c2ce73936fd54123a3e151fcb4d14978cbb39",
+    "byte": 11771
    },
    "memento/socio-lavoratore.md": {
-    "sha256": "af4c87c86a3046f5ed0523b95b3aec8cde74f79c1993981dd301dba7abfb0551",
+    "sha256": "eb81c48dff354fa4ff0698a7f0b0c484e7408348405a2b787630a470ed4466d6",
     "byte": 7857
    },
    "memento/somministrazione.md": {
@@ -3725,7 +3725,7 @@
     "byte": 9923
    },
    "memento/tirocini.md": {
-    "sha256": "5d9c023852a24362a8c7d578ec981fb0fb68401358023112976be24f2d5731f2",
+    "sha256": "f76af76fd2a26a97cc85b58e843bcd0416ad21034f49a5e42abf53dfd891f71f",
     "byte": 7468
    },
    "memento/trasferimento-azienda.md": {
@@ -3749,12 +3749,12 @@
     "byte": 886
    },
    "prassi/indice.json": {
-    "sha256": "fa2b30a7ca4b3f3179bdb465770ffe5faf549d1d416e45133940751aa578e128",
-    "byte": 4499999
+    "sha256": "93e7fcfed8c4c30c99219eeed199b4cb5fc6454fb0580d69ef8e05b069bcdd04",
+    "byte": 4505684
    }
   },
   "descrizione": "stato del triage del memento",
-  "ultimo_triage": "2026-12-22"
+  "ultimo_triage": "2026-12-28"
  },
  "cassazione": {
   "file": {
