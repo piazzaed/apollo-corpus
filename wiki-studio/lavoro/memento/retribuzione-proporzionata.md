@@ -5,11 +5,11 @@ area: "retribuzione"
 istituti: ["retribuzione proporzionata e sufficiente", "salario giusto", "CCNL applicabile", "contratto collettivo leader", "contratti collettivi pirata", "trattamento economico complessivo", "codice alfanumerico unico del CCNL"]
 parole_chiave: ["comparativamente più rappresentative", "contrattazione collettiva", "codice alfanumerico unico", "salario giusto", "trattamento economico complessivo", "dumping contrattuale"]
 norme: ["cost:36", "cost:39", "cc:2099", "cc:2077", "cc:2070", "cc:2103", "dl-62-2026:7", "dl-62-2026:9", "dl-62-2026:10", "dl-62-2026:11", "dl-62-2026:18", "dlgs-81-2015:51", "dlgs-276-2003:29", "l-142-2001:3", "l-300-1970:36", "l-4-1953:1", "dlgs-152-1997:1", "dlgs-104-2022:4", "dl-338-1989:1", "cc:2948", "cc:2113"]
-prassi: ["inl:circolare:2018:3", "inl:circolare:2020:2", "inps:circolare:2021:170", "inps:circolare:2026:72"]
+prassi: ["inl:circolare:2018:3", "inl:circolare:2020:2", "inps:circolare:2021:170", "inps:circolare:2026:72", "inps:messaggio:2026:4354"]
 numeri: []
 stato: "verificata"
-verificato_il: "2026-11-16"
-corpus_al: "2026-11-16T10:00Z"
+verificato_il: "2026-12-29"
+corpus_al: "2026-12-28T10:08Z"
 impronte: {"cost:36": "1ac7dcfcba7a", "cost:39": "0ac5f2ec02c5", "cc:2099": "a8c2e0bce15d", "cc:2077": "9a1c24080d0d", "cc:2070": "5730678cd75d", "cc:2103": "446608f284fd", "dl-62-2026:7": "5815f1ef9243", "dl-62-2026:9": "bb7713138167", "dl-62-2026:10": "d542f244fa52", "dl-62-2026:11": "616409c02775", "dl-62-2026:18": "3a290e066cde", "dlgs-81-2015:51": "9025d7c9d669", "dlgs-276-2003:29": "133dfc2d4199", "l-142-2001:3": "8fcb54335f8e", "l-300-1970:36": "0e8910cb27be", "l-4-1953:1": "28bfbdc754aa", "dlgs-152-1997:1": "494387466111", "dlgs-104-2022:4": "4daf8f515ce7", "dl-338-1989:1": "a79a20c4cc66", "cc:2948": "bc6f9787a72a", "cc:2113": "5151b805b4dc"}
 ---
 # Retribuzione proporzionata e sufficiente e CCNL applicabile — mappa
@@ -100,6 +100,10 @@ impronte: {"cost:36": "1ac7dcfcba7a", "cost:39": "0ac5f2ec02c5", "cc:2099": "a8c
 - Incentivi del D.L. 62/2026 (qui l'incentivo alla stabilizzazione): il datore dichiara di corrispondere un
   trattamento economico individuale non inferiore al trattamento economico complessivo determinato dall'art. 7 del
   decreto, condizione di legittima fruizione del beneficio (circolare INPS n. 72/2026).
+- Misura della rappresentanza sindacale: l'INPS raccoglie con le denunce Uniemens i dati sulle deleghe delle
+  organizzazioni che aderiscono al Testo unico sulla rappresentanza dell'area Confindustria; elenco delle sigle
+  aderenti aggiornato con quattro nuove adesioni dal mese di competenza gennaio 2027. Utile per verificare chi firma
+  il contratto applicato (messaggio INPS n. 4354/2026).
 
 ## Numeri
 - Nessun numero annuale.

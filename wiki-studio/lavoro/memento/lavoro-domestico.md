@@ -8,8 +8,8 @@ norme: ["cc:2240", "cc:2242", "cc:2121", "cc:2243", "cost:36", "cc:2244", "cc:21
 prassi: ["inps:circolare:2026:9", "inps:messaggio:2021:2330", "inps:messaggio:2024:1773", "inps:messaggio:2026:3691"]
 numeri: []
 stato: "verificata"
-verificato_il: "2026-12-28"
-corpus_al: "2026-12-28T10:02Z"
+verificato_il: "2026-12-29"
+corpus_al: "2026-12-28T10:08Z"
 impronte: {"cc:2240": "b3d35f89568a", "cc:2242": "d94edce2f11f", "cc:2121": "77a99a7a8aac", "cc:2243": "3ff040d86814", "cost:36": "1ac7dcfcba7a", "cc:2244": "71c1d186155b", "cc:2118": "ae6b9df54670", "cc:2119": "8018617a3dce", "cc:2120": "36ad7357bea7", "l-297-1982:4": "0dbcba5a2521", "l-297-1982:2": "4c4a91fd059b", "cc:2246": "f032c458b422", "dlgs-151-2001:62": "bbd5bf3b1fc4", "dlgs-151-2015:26": "330296d5632b", "dlgs-151-2001:55": "45f72d9a563b", "dlgs-81-2008:2": "557000a96ae4", "dlgs-104-2022:1": "47ae561b3fb0", "cc:2241": "b47f9cb4f23a", "cc:2948": "bc6f9787a72a", "l-335-1995:3": "8b17222b970a", "l-604-1966:6": "c33ff551d5f6", "l-183-2010:32": "d6ed3efcd9aa", "l-339-1958:1": "4fe58b168f3e", "l-339-1958:5": "155b58742a50", "l-339-1958:7": "198fcd4c2576", "l-339-1958:8": "c2050ca724c7", "l-339-1958:10": "0cde04577e1b", "l-339-1958:16": "8a4c7b261044", "l-108-1990:3": "217e8f17b46b", "l-108-1990:4": "86ff4c47753c"}
 ---
 # Lavoro domestico — mappa

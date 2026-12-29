@@ -2,7 +2,7 @@
  "_meta": {
   "descrizione": "schede del memento lavoro: mappe, non fonti",
   "schede": 82,
-  "aggiornato_il": "2026-12-28"
+  "aggiornato_il": "2026-12-29"
  },
  "schede": {
   "altri-congedi": {
@@ -1023,7 +1023,7 @@
     "inps:messaggio:2026:2540"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-12-28"
+   "verificato_il": "2026-12-29"
   },
   "distacco": {
    "titolo": "Distacco",
@@ -1270,7 +1270,7 @@
     "inail:circolare:2020:34"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-12-28"
+   "verificato_il": "2026-12-29"
   },
   "impugnazione-licenziamento": {
    "titolo": "Impugnazione del licenziamento e decadenze",
@@ -1558,7 +1558,7 @@
     "inps:messaggio:2026:3691"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-12-28"
+   "verificato_il": "2026-12-29"
   },
   "lavoro-intermittente": {
    "titolo": "Lavoro intermittente",
@@ -1815,7 +1815,7 @@
     "minimale_retributivo_giornaliero"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-12-28"
+   "verificato_il": "2026-12-29"
   },
   "lavoro-straordinario": {
    "titolo": "Lavoro straordinario",
@@ -1924,10 +1924,11 @@
     "inps:messaggio:2023:4143",
     "inps:circolare:2021:45",
     "inps:circolare:2022:36",
-    "inps:messaggio:2026:4115"
+    "inps:messaggio:2026:4115",
+    "inps:messaggio:2026:4374"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-12-14"
+   "verificato_il": "2026-12-29"
   },
   "licenziamento-collettivo": {
    "titolo": "Licenziamento collettivo",
@@ -2560,7 +2561,7 @@
     "inps:messaggio:2026:2540"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-12-28"
+   "verificato_il": "2026-12-29"
   },
   "naspi": {
    "titolo": "NASpI",
@@ -3460,10 +3461,11 @@
     "inl:circolare:2018:3",
     "inl:circolare:2020:2",
     "inps:circolare:2021:170",
-    "inps:circolare:2026:72"
+    "inps:circolare:2026:72",
+    "inps:messaggio:2026:4354"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-11-16"
+   "verificato_il": "2026-12-29"
   },
   "rinunce-transazioni": {
    "titolo": "Rinunce e transazioni e sedi protette",
@@ -3733,7 +3735,7 @@
     "inl:nota:2026:0763a6d5"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-12-28"
+   "verificato_il": "2026-12-29"
   },
   "socio-lavoratore": {
    "titolo": "Socio lavoratore di cooperativa",
@@ -3782,7 +3784,7 @@
     "minimale_retributivo_giornaliero"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-12-28"
+   "verificato_il": "2026-12-29"
   },
   "somministrazione": {
    "titolo": "Somministrazione di lavoro",
@@ -3998,7 +4000,7 @@
     "inl:nota:2023:453"
    ],
    "stato": "verificata",
-   "verificato_il": "2026-12-28"
+   "verificato_il": "2026-12-29"
   },
   "trasferimento-azienda": {
    "titolo": "Trasferimento d'azienda",
