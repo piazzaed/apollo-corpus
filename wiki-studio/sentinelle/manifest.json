@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generato_il": "2026-12-28T10:23Z",
+ "generato_il": "2026-12-29T14:01Z",
  "versione_sentinelle": 2,
  "aree": {
   "successioni": {
@@ -65,7 +65,7 @@
      "proprietario": "action"
     },
     "wiki-studio/normativa/competenza-materia-gdp.json": {
-     "sha256": "6275d65ad195438e31037aff9682af25a9ab051297f649cf1135ac364a4f7afd",
+     "sha256": "a1684fc0311c99876f911fe7e57c8732c92f4d47a44f77a87e842d44d43ac00e",
      "byte": 2902,
      "proprietario": "action"
     },
@@ -86,8 +86,8 @@
     }
    },
    "stato": {
-    "ultimo_giro": "2026-12-28",
-    "esito": "ok",
+    "ultimo_giro": "2026-12-29",
+    "esito": "parziale",
     "da_ricontrollare": [
      "dati:competenza-materia-gdp.json"
     ]
@@ -1531,8 +1531,8 @@
      "proprietario": "action"
     },
     "wiki-studio/sentinelle/stato.json": {
-     "sha256": "5d9702376ecc59f0440fe6cb3f7084d2420a920ade0d75fa849c3fd0e5efb734",
-     "byte": 844,
+     "sha256": "0a5b5985d6753e9db8237afb6e3e6ea8b5e723c8f179e2b58e73261f88a70c89",
+     "byte": 850,
      "proprietario": "action"
     },
     "wiki-studio/sentinelle/successioni.json": {
