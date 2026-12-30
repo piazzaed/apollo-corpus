@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generato_il": "2026-12-30T11:05Z",
+ "generato_il": "2026-12-30T11:12Z",
  "versione_sentinelle": 2,
  "aree": {
   "successioni": {
@@ -96,13 +96,13 @@
   "normativa": {
    "file": {
     "wiki-studio/normativa/changelog-riforme.md": {
-     "sha256": "c93496e6f392932d6724aafd6b86cf09867cf476f99eef9e57568cfeec45450b",
-     "byte": 89768,
+     "sha256": "98845ae2050ed73b310df04a2b30feaa96a2e4a1967fa501683047de31440f88",
+     "byte": 90918,
      "proprietario": "action"
     },
     "wiki-studio/normativa/changelog-riforme.meta.json": {
-     "sha256": "9782d2c78f4d77ca04ea12952714ddfe0f6ef1f27d8877e718ee276d24e257b5",
-     "byte": 51902,
+     "sha256": "95d557f0f65871b82bf77e8776832d6ea110173ebbda486ae09c39f92d1c6cee",
+     "byte": 52072,
      "proprietario": "action"
     },
     "wiki-studio/normativa/drift-reports/2026-10-11.md": {
@@ -290,9 +290,14 @@
      "byte": 12424,
      "proprietario": "action"
     },
+    "wiki-studio/normativa/drift-reports/2026-12-30.md": {
+     "sha256": "833355ba5360ee055971ad79536f634f27bef2bcbeb826e1ac29b7350b30fba5",
+     "byte": 12794,
+     "proprietario": "action"
+    },
     "wiki-studio/normativa/sentinella-debito.json": {
-     "sha256": "a2174c58ff35c50905aad80fb98ca9636a8b6cc6411e5f6a36852e45e50635fc",
-     "byte": 154796,
+     "sha256": "3db767ad2fab084a441c868f2af0cc71e5338cb008cf0107bea05b7d337054aa",
+     "byte": 157001,
      "proprietario": "action"
     },
     "wiki-studio/normativa/stato-orientamenti.md": {
@@ -307,7 +312,7 @@
     }
    },
    "stato": {
-    "ultimo_giro": "2026-12-29",
+    "ultimo_giro": "2026-12-30",
     "esito": "ok",
     "da_ricontrollare": [
      "immigrazione_37_2025",
@@ -1536,7 +1541,7 @@
      "proprietario": "action"
     },
     "wiki-studio/sentinelle/stato.json": {
-     "sha256": "ddb4feeaa71299891672d552559617bc07486a50f5bcacfe6abf99f0db7e986c",
+     "sha256": "716fcfe532b3207a35c3e30d3ae28e44b4d4b620ece626068d07fafa5764c0ec",
      "byte": 844,
      "proprietario": "action"
     },
